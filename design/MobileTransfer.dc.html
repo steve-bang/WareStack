@@ -1,0 +1,33 @@
+<!doctype html>
+<html lang="vi">
+<head>
+<meta charset="utf-8">
+<title>Chuyển kho</title>
+<script src="./support.js"></script>
+<link rel="stylesheet" href="ds/warestack/tokens.css">
+<link rel="stylesheet" href="ds/warestack/components/bundle.css">
+<link rel="stylesheet" href="app.css">
+</head>
+<body>
+<x-dc>
+<helmet>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;600;700&display=swap">
+<style>body{margin:0}</style>
+</helmet>
+<div class="m">
+  <header class="m-top">
+    <a href="MobileTasks.dc.html" class="ws-muted" style="text-decoration:none">‹ Việc của tôi</a>
+    <h1>Chuyển kho <span class="nb">CK-2026-0033</span></h1>
+    <span class="ws-muted">Kho Bình Dương → Kho Long An</span>
+  </header>
+  <main class="m-body"><div class="m-card"><div class="row"><span>Trạng thái</span><span><span class="ws-badge" data-tone="info"><i aria-hidden="true">i</i>Đang đóng hàng</span></span></div><div class="row"><span>Dự kiến giao</span><span>27/11/2026</span></div><div class="row"><span>Tổng</span><span>3 dòng · 46 thùng</span></div></div><div class="m-card"><strong>Cần quét trước khi xe chạy</strong><div class="row"><span>Sữa tươi tiệt trùng 1L · L2406A</span><span><span class="ws-badge" data-tone="success"><i aria-hidden="true">✓</i>20 / 20</span></span></div><div class="row"><span>Đường tinh luyện 1kg · L2507A</span><span><span class="ws-badge" data-tone="warning"><i aria-hidden="true">!</i>6 / 10</span></span></div><div class="row"><span>Dầu ăn thực vật 2L · L2510C</span><span><span class="ws-badge" data-tone="neutral"><i aria-hidden="true">•</i>0 / 16</span></span></div></div><div class="ws-qty-msg" style="display:flex;gap:var(--space-2);align-items:center"><span class="ws-badge" data-tone="warning"><i aria-hidden="true">!</i>Thiếu 4 thùng đường</span><span>Quét tiếp hoặc giảm số lượng chuyển.</span></div></main>
+  <div style="padding:var(--space-4);background:var(--surface-200);border-top:1px solid var(--border);display:flex;flex-direction:column;gap:var(--space-2)"><a class="ws-btn" data-size="primary" href="MobileTransfer.dc.html">Quét sản phẩm</a><a class="ws-btn" data-size="mobile" data-variant="ghost" href="MobileTransfer.dc.html">Xe rời kho</a><span class="ws-muted" style="text-align:center">Tồn chỉ giảm khi xe rời kho. Kho nhận quét lại khi hàng tới.</span></div>
+</div>
+</x-dc>
+<script type="text/x-dc" data-dc-script data-props='{"$preview":{"width":390,"height":844}}'>
+class Component extends DCLogic {
+  renderVals() { return {}; }
+}
+</script>
+</body>
+</html>

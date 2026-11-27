@@ -1,0 +1,76 @@
+{
+ "home": {
+  "title": "WareStack: phần mềm quản lý kho theo lô và hạn dùng",
+  "parts": 1
+ },
+ "problems": {
+  "title": "WareStack: những vấn đề kho thường gặp",
+  "parts": 1
+ },
+ "solutions": {
+  "title": "WareStack: giải pháp cho một dòng chảy hàng hóa rõ ràng",
+  "parts": 1
+ },
+ "pricing": {
+  "title": "WareStack: giá",
+  "parts": 1
+ },
+ "about": {
+  "title": "WareStack: về chúng tôi",
+  "parts": 1
+ },
+ "contact": {
+  "title": "WareStack: liên hệ",
+  "parts": 4,
+  "sectionClass": "l3 alt",
+  "sectionId": "dat-lich"
+ },
+ "privacy": {
+  "title": "WareStack: chính sách bảo mật",
+  "parts": 1
+ },
+ "terms": {
+  "title": "WareStack: điều khoản sử dụng",
+  "parts": 1
+ },
+ "security": {
+  "title": "WareStack: bảo mật dữ liệu",
+  "parts": 1
+ },
+ "training": {
+  "title": "WareStack: đào tạo sử dụng",
+  "parts": 1
+ },
+ "training-start": {
+  "title": "WareStack: bài 1, Làm quen màn hình và việc của bạn",
+  "parts": 1
+ },
+ "training-import": {
+  "title": "WareStack: bài 2, Nhập sản phẩm và tồn đầu từ Excel",
+  "parts": 1
+ },
+ "training-receive": {
+  "title": "WareStack: bài 3, Nhận hàng theo đơn mua",
+  "parts": 1
+ },
+ "training-putaway": {
+  "title": "WareStack: bài 4, Cất hàng vào vị trí",
+  "parts": 1
+ },
+ "training-pick": {
+  "title": "WareStack: bài 5, Soạn hàng và đóng gói",
+  "parts": 1
+ },
+ "training-deliver": {
+  "title": "WareStack: bài 6, Giao hàng và nhận hàng khách trả",
+  "parts": 1
+ },
+ "training-count": {
+  "title": "WareStack: bài 7, Kiểm kê từng vị trí",
+  "parts": 1
+ },
+ "training-approve": {
+  "title": "WareStack: bài 8, Duyệt phiếu, đặt ngưỡng và khóa sổ",
+  "parts": 1
+ }
+}

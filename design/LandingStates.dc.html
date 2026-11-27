@@ -1,0 +1,41 @@
+<!doctype html>
+<html lang="vi">
+<head>
+<meta charset="utf-8">
+<title>Trang giới thiệu: trạng thái form đăng ký</title>
+<script src="./support.js"></script>
+<link rel="stylesheet" href="ds/warestack/tokens.css">
+<link rel="stylesheet" href="ds/warestack/components/bundle.css">
+<link rel="stylesheet" href="app.css">
+</head>
+<body>
+<x-dc>
+<helmet>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;600;700&display=swap">
+<style>body{margin:0;background:var(--surface-100);font-family:var(--font-sans);color:var(--ink)}
+.g{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:24px;padding:48px}
+.f{background:var(--surface-200);border:1px solid var(--border);border-radius:12px;padding:28px;display:grid;gap:16px;align-content:start}
+.f h2{margin:0;font:700 20px/28px var(--font-sans)}
+.f p{margin:0;color:var(--ink-muted)}
+.f label{display:grid;gap:6px;font-weight:600;font-size:14px}
+.f .i{min-height:44px;padding:0 12px;border:1px solid var(--border-strong);border-radius:8px;display:flex;align-items:center;font-weight:400;font-size:16px;background:var(--surface-200)}
+.f .i.bad{border:2px solid var(--danger-fg)}
+.f .err{color:var(--danger-fg);font-weight:400}
+.f .dim{opacity:.6}
+.f .ok{width:48px;height:48px;border-radius:50%;background:var(--success-bg);color:var(--success-fg);display:grid;place-items:center;font-size:24px;font-weight:700}
+.t{margin:0;padding:24px 48px 0;font:700 14px/20px var(--font-sans);color:var(--ink-muted)}
+</style>
+</helmet>
+<div class="g">
+<div class="f"><h2>Đang gửi</h2><label>Email công việc<span class="i dim">an.nguyen@anphat.vn</span></label><label>Số điện thoại<span class="i dim">0901 234 567</span></label><span class="ws-btn" aria-disabled="true"><span class="ws-spin" aria-hidden="true"></span> Đang gửi...</span><p>Nút bị khóa để không gửi hai lần. Nếu quá 10 giây, hiện thông báo lỗi kết nối.</p></div>
+<div class="f"><div class="ok" aria-hidden="true">✓</div><h2>Đã nhận đăng ký</h2><p>Chúng tôi đã gửi lời mời tạo tài khoản tới an.nguyen@anphat.vn. Kiểm tra cả thư mục Spam. Thường mất vài phút.</p><a class="ws-btn" href="Register.dc.html">Tạo tài khoản ngay</a><a class="ws-btn" data-variant="secondary" href="#">Đặt lịch xem thử qua Zalo</a></div>
+<div class="f"><h2>Email đã đăng ký</h2><label>Email công việc<span class="i bad">an.nguyen@anphat.vn</span><span class="err" role="alert">Email này đã có tài khoản WareStack. Hãy đăng nhập hoặc đặt lại mật khẩu.</span></label><a class="ws-btn" href="Login.dc.html">Đăng nhập</a><a class="ws-btn" data-variant="ghost" href="ForgotPassword.dc.html">Quên mật khẩu</a></div>
+</div>
+</x-dc>
+<script type="text/x-dc" data-dc-script data-props='{"$preview":{"width":1440,"height":560}}'>
+class Component extends DCLogic {
+  renderVals() { return {}; }
+}
+</script>
+</body>
+</html>

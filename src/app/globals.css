@@ -1,0 +1,31 @@
+@import "../styles/tokens.css";
+@import "../styles/components.css";
+@import "../styles/app.css";
+@import "../styles/ui.css";
+
+*,*::before,*::after{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%}
+body{font-family:var(--font-sans)}
+a{color:inherit}
+.sr-only{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
+:focus-visible{outline:2px solid var(--focus);outline-offset:2px}
+.link{color:var(--accent-text);font-weight:600;text-decoration:none}
+.link:hover{text-decoration:underline}
+.ws-trunc{max-width:320px;overflow:hidden;text-overflow:ellipsis}
+.stack{display:flex;flex-direction:column;gap:var(--space-4)}
+.row-gap{display:flex;flex-wrap:wrap;gap:var(--space-3);align-items:center}
+.line-table input.input,.line-table select.input{min-height:36px;min-width:88px}
+.line-table td{height:auto;padding-top:var(--space-2);padding-bottom:var(--space-2)}
+.sel-native{appearance:auto;min-height:40px;padding:0 var(--space-3);border:1px solid var(--border-strong);border-radius:var(--radius-md);background:var(--surface-200);font:400 14px/22px var(--font-sans);color:var(--ink)}
+.auth{min-height:100vh;display:flex;flex-wrap:wrap;background:var(--surface-100);font-family:var(--font-sans);color:var(--ink)}
+.auth-brand{flex:1 1 420px;background:var(--brand);color:#fff;padding:var(--space-7,56px);display:flex;flex-direction:column;justify-content:space-between;gap:var(--space-6)}
+.auth-brand h2{font:700 32px/42px var(--font-sans);margin:0;max-width:440px}
+.auth-brand p{margin:var(--space-3) 0 0;max-width:440px;color:#c9d6e3;font-size:16px;line-height:26px}
+.auth-form{flex:1 1 420px;display:flex;align-items:center;justify-content:center;padding:var(--space-6)}
+.auth-card{width:100%;max-width:400px;display:flex;flex-direction:column;gap:var(--space-4)}
+.auth-card h1{margin:0;font:700 28px/36px var(--font-sans)}
+.demo-list{display:flex;flex-direction:column;gap:var(--space-2);border:1px dashed var(--border-strong);border-radius:var(--radius-lg);padding:var(--space-3)}
+.demo-list button{all:unset;cursor:pointer;display:flex;justify-content:space-between;gap:var(--space-3);padding:var(--space-2) var(--space-3);border-radius:var(--radius-md)}
+.demo-list button:hover,.demo-list button:focus-visible{background:var(--surface-300)}
+@media (max-width:900px){.sect{grid-template-columns:1fr}}
+@media (prefers-reduced-motion:reduce){*{animation-duration:.01ms!important;transition-duration:.01ms!important}}

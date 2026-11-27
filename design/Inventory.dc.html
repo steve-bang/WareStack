@@ -1,0 +1,61 @@
+<!doctype html>
+<html lang="vi">
+<head>
+<meta charset="utf-8">
+<title>Tồn kho</title>
+<script src="./support.js"></script>
+<link rel="stylesheet" href="ds/warestack/tokens.css">
+<link rel="stylesheet" href="ds/warestack/components/bundle.css">
+<link rel="stylesheet" href="app.css">
+</head>
+<body>
+<x-dc>
+<helmet>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;600;700&display=swap">
+<style>body{margin:0}</style>
+</helmet>
+<div class="app">
+  <aside class="side">
+    <div class="logo"><i></i>WareStack</div>
+    <nav aria-label="Menu chính">
+      <ul class="nav"><li><a href="Main.dc.html"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 11 12 3l9 8v10h-6v-6H9v6H3z"/></svg>Tổng quan</a></li><li><a href="Alerts.dc.html"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3 2 20h20zM12 10v4m0 3v.01"/></svg>Việc cần xử lý<span class="nav-n" aria-label="7 việc chưa xử lý">7</span></a></li><li class="nav-h">Hằng ngày</li><li><a href="Orders.dc.html"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3v12m0 0-4-4m4 4 4-4M4 19h16"/></svg>Nhập kho</a></li><li><a href="Outbound.dc.html"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 15V3m0 0L8 7m4-4 4 4M4 19h16"/></svg>Xuất kho</a></li><li><a href="Transfer.dc.html"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 8h13m0 0-3-3m3 3-3 3M20 16H7m0 0 3-3m-3 3 3 3"/></svg>Chuyển kho</a></li><li><a href="CountCreate.dc.html"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9 4h6l1 2h3v14H5V6h3zM9 13l2 2 4-4"/></svg>Kiểm kê</a></li><li><a href="Inventory.dc.html" aria-current="page"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m3 7 9-4 9 4-9 4zM3 7v10l9 4 9-4V7"/></svg>Tồn kho</a></li><li class="nav-h">Kho</li><li><a href="Locations.dc.html"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 21s7-6 7-11a7 7 0 0 0-14 0c0 5 7 11 7 11zM12 12a2 2 0 1 0 0-4 2 2 0 0 0 0 4z"/></svg>Kho và vị trí</a></li><li><a href="ShiftHandover.dc.html"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 7v5l3 2M21 12a9 9 0 1 1-3-6.7M21 4v5h-5"/></svg>Bàn giao ca</a></li><li class="nav-h">Đối tác</li><li><a href="Suppliers.dc.html"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 17V7h11v10M14 10h4l3 3v4h-7M7 20a1.5 1.5 0 1 0 0-3 1.5 1.5 0 0 0 0 3zM17 20a1.5 1.5 0 1 0 0-3 1.5 1.5 0 0 0 0 3z"/></svg>Nhà cung cấp</a></li><li><a href="Customers.dc.html"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M16 11a3 3 0 1 0 0-6 3 3 0 0 0 0 6zM8 12a3 3 0 1 0 0-6 3 3 0 0 0 0 6zM2 20c0-3 3-5 6-5s6 2 6 5M14 15c3 0 8 1 8 5"/></svg>Khách hàng</a></li><li class="nav-h">Quản lý</li><li><a href="Products.dc.html"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 4h11a3 3 0 0 1 3 3v13H8a3 3 0 0 1-3-3zM5 17a3 3 0 0 1 3-3h11"/></svg>Danh mục</a></li><li><a href="Report.dc.html"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20V10m6 10V4m6 16v-7m4 7H2"/></svg>Báo cáo</a></li></ul>
+    </nav>
+    <ul class="nav push"><li><a href="Profile.dc.html"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="3"/><path d="M12 2v3m0 14v3M2 12h3m14 0h3M5 5l2 2m10 10 2 2M19 5l-2 2M7 17l-2 2"/></svg>Cài đặt</a></li></ul>
+  </aside>
+  <div class="main">
+    <header class="topbar">
+      <span class="select">Kho Bình Dương<svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg></span>
+      <a class="search" href="Search.dc.html"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m20 20-4-4"/></svg>Tìm SKU, số chứng từ, lô<kbd>Ctrl K</kbd></a>
+      <a class="iconbtn" href="NotifCenter.dc.html" aria-label="Thông báo, 7 chưa đọc"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 9a6 6 0 0 1 12 0c0 6 2 7 2 7H4s2-1 2-7M10 20a2 2 0 0 0 4 0"/></svg><b>7</b></a>
+      <div class="user"><span class="avatar" aria-hidden="true">LK</span><div><strong>Lê Minh Khoa</strong><br><span class="ws-muted">Quản lý kho</span></div></div>
+    </header>
+    <main class="content">
+      <div class="page-h">
+        <div><h1>Tồn kho theo lô</h1><p>Kho Bình Dương · 1.284 lô · Cập nhật lúc 14:32</p></div>
+        <div class="toolbar"><a class="ws-btn" data-variant="secondary" href="Inventory.dc.html">Xuất Excel</a><a class="ws-btn" data-variant="secondary" href="QualityHold.dc.html">Hàng tạm giữ</a><a class="ws-btn" data-variant="secondary" href="UnitConvert.dc.html">Mở thùng</a><a class="ws-btn" data-variant="secondary" href="LocationMove.dc.html">Chuyển vị trí</a><a class="ws-btn" href="Adjustment.dc.html">Điều chỉnh tồn</a></div>
+      </div>
+      <div class="toolbar" role="group" aria-label="Bộ lọc đang áp dụng">
+        <span class="chip" aria-pressed="true">Hết hạn trong 60 ngày ✕</span>
+        <span class="chip" aria-pressed="false">Khu A</span><span class="chip" aria-pressed="false">Khu B</span><span class="chip" aria-pressed="false">Tạm giữ chất lượng</span>
+        <a class="ws-btn" data-variant="ghost" href="Inventory.dc.html">Xóa bộ lọc</a>
+        <span class="ws-muted" style="margin-left:auto">Mật độ</span><span class="chip" aria-pressed="false">Gọn</span><span class="chip" aria-pressed="true">Chuẩn</span><span class="chip" aria-pressed="false">Thoải mái</span>
+      </div>
+      <div class="notice" style="background:var(--info-bg);color:var(--info-fg)"><span>Chưa tính trong bảng: 50 thùng sữa L2406A và 100 bao gạo L2503F đang vận chuyển sang Kho Long An (CK-2026-0031). <a href="TransferDetail.dc.html" style="color:var(--accent-text);font-weight:600">Xem phiếu</a></span></div><div class="bulk"><span>2 lô đã chọn</span><a class="ws-btn" data-variant="secondary" href="TransferCreate.dc.html">Chuyển kho</a><a class="ws-btn" data-variant="secondary" href="QualityHold.dc.html">Tạm giữ chất lượng</a><a class="ws-btn" data-variant="secondary" href="Disposal.dc.html">Xuất hủy</a><a class="ws-btn" data-variant="ghost" href="Inventory.dc.html">Bỏ chọn</a></div>
+      <div class="ws-table-wrap">
+        <table class="ws-table" data-density="standard">
+          <thead><tr><th></th><th>SKU</th><th>Tên sản phẩm</th><th>Lô</th><th>Vị trí</th><th>Hạn dùng, gần nhất trước ↑</th><th class="num">Tồn</th><th class="num">Giữ</th><th class="num">Khả dụng</th><th>ĐVT</th></tr></thead>
+          <tbody><tr aria-selected=true><td><input type="checkbox" checked aria-label="Chọn SKU-0533"></td><td><a href="StockCard.dc.html" style="color:var(--accent-text);font-weight:600">SKU-0533</a></td><td class="ws-trunc" title="Mì gói tôm chua cay 75g" style="max-width:190px">Mì gói tôm chua cay 75g</td><td><a href="LotDetail.dc.html" style="color:var(--accent-text);font-weight:600">L2501B</a></td><td>A2-03-1</td><td><span class="life" data-tone="expired"><i style="--p:100%"></i><b>Hết hạn 100 ngày</b><small>18/08/2026</small></span></td><td class="num">412</td><td class="num">0</td><td class="num"><span class="ws-badge" data-tone="danger" title="Lô hết hạn, không xuất được"><i aria-hidden="true">✕</i>Khóa</span> <strong>0</strong></td><td>Thùng</td></tr><tr aria-selected=true><td><input type="checkbox" checked aria-label="Chọn SKU-0418"></td><td><a href="StockCard.dc.html" style="color:var(--accent-text);font-weight:600">SKU-0418</a></td><td class="ws-trunc" title="Nước tương đậu nành 500ml, chai thủy tinh, nắp vặn loại lớn" style="max-width:190px">Nước tương đậu nành 500ml, chai thủy tinh, nắp vặn loại lớn</td><td><a href="LotDetail.dc.html" style="color:var(--accent-text);font-weight:600">L2405C</a></td><td>B1-07-2</td><td><span class="life" data-tone="warn"><i style="--p:9%"></i><b>Còn 34 ngày</b><small>30/12/2026</small></span></td><td class="num">86</td><td class="num">46</td><td class="num"><strong>40</strong></td><td>Thùng</td></tr><tr><td><input type="checkbox" aria-label="Chọn SKU-0722"></td><td><a href="StockCard.dc.html" style="color:var(--accent-text);font-weight:600">SKU-0722</a></td><td class="ws-trunc" title="Gạo thơm ST25 5kg" style="max-width:190px">Gạo thơm ST25 5kg</td><td><a href="LotDetail.dc.html" style="color:var(--accent-text);font-weight:600">L2503F</a></td><td>A3-04-2</td><td><span class="life" data-tone="ok"><i style="--p:27%"></i><b>Còn 3 tháng</b><small>05/03/2027</small></span></td><td class="num">930</td><td class="num">120</td><td class="num"><strong>810</strong></td><td>Bao</td></tr><tr><td><input type="checkbox" aria-label="Chọn SKU-0412"></td><td><a href="StockCard.dc.html" style="color:var(--accent-text);font-weight:600">SKU-0412</a></td><td class="ws-trunc" title="Sữa tươi tiệt trùng 1L" style="max-width:190px">Sữa tươi tiệt trùng 1L</td><td><a href="LotDetail.dc.html" style="color:var(--accent-text);font-weight:600">L2406A</a></td><td>A1-02-3</td><td><span class="life" data-tone="ok"><i style="--p:29%"></i><b>Còn 3 tháng</b><small>12/03/2027</small></span></td><td class="num">1.240</td><td class="num">200</td><td class="num"><strong>1.040</strong></td><td>Thùng</td></tr><tr><td><input type="checkbox" aria-label="Chọn SKU-0815"></td><td><a href="StockCard.dc.html" style="color:var(--accent-text);font-weight:600">SKU-0815</a></td><td class="ws-trunc" title="Nước mắm cá cơm 650ml" style="max-width:190px">Nước mắm cá cơm 650ml</td><td><a href="LotDetail.dc.html" style="color:var(--accent-text);font-weight:600">L2408B</a></td><td>B1-02-1</td><td><span class="life" data-tone="ok"><i style="--p:55%"></i><b>Còn 6 tháng</b><small>14/06/2027</small></span></td><td class="num">274</td><td class="num">30</td><td class="num"><strong>244</strong></td><td>Thùng</td></tr><tr><td><input type="checkbox" aria-label="Chọn SKU-0601"></td><td><a href="StockCard.dc.html" style="color:var(--accent-text);font-weight:600">SKU-0601</a></td><td class="ws-trunc" title="Dầu ăn thực vật 2L" style="max-width:190px">Dầu ăn thực vật 2L <span class="ws-badge" data-tone="warning"><i aria-hidden="true">!</i>Tạm giữ chất lượng</span></td><td><a href="LotDetail.dc.html" style="color:var(--accent-text);font-weight:600">L2409D</a></td><td>B2-01-1</td><td><span class="life" data-tone="ok"><i style="--p:78%"></i><b>Còn 9 tháng</b><small>05/09/2027</small></span></td><td class="num">58</td><td class="num">10</td><td class="num"><strong>48</strong></td><td>Chai</td></tr><tr><td><input type="checkbox" aria-label="Chọn SKU-0903"></td><td><a href="StockCard.dc.html" style="color:var(--accent-text);font-weight:600">SKU-0903</a></td><td class="ws-trunc" title="Đường tinh luyện 1kg" style="max-width:190px">Đường tinh luyện 1kg</td><td><a href="LotDetail.dc.html" style="color:var(--accent-text);font-weight:600">L2507A</a></td><td>A3-01-1</td><td><span class="life" data-tone="ok"><i style="--p:93%"></i><b>Còn 11 tháng</b><small>02/11/2027</small></span></td><td class="num">1.560</td><td class="num">0</td><td class="num"><strong>1.560</strong></td><td>Thùng</td></tr><tr><td><input type="checkbox" aria-label="Chọn SKU-0977"></td><td><a href="StockCard.dc.html" style="color:var(--accent-text);font-weight:600">SKU-0977</a></td><td class="ws-trunc" title="Bột giặt hương hoa 3kg" style="max-width:190px">Bột giặt hương hoa 3kg</td><td><a href="LotDetail.dc.html" style="color:var(--accent-text);font-weight:600">L2412C</a></td><td>C1-05-2</td><td><span class="ws-muted">Không có hạn dùng</span></td><td class="num">198</td><td class="num">24</td><td class="num"><strong>174</strong></td><td>Túi</td></tr></tbody>
+        </table>
+      </div>
+      <div class="pager"><span>Hiển thị 1 đến 8 trong 1.284 lô. Cột giá vốn chỉ hiện với người có quyền xem giá vốn.</span><div class="toolbar"><a class="ws-btn" data-variant="secondary" href="Inventory.dc.html">Trang trước</a><a class="ws-btn" data-variant="secondary" href="Inventory.dc.html">Trang sau</a></div></div>
+    </main>
+  </div>
+</div>
+</x-dc>
+<script type="text/x-dc" data-dc-script data-props='{"$preview":{"width":1440,"height":900}}'>
+class Component extends DCLogic {
+  renderVals() { return {}; }
+}
+</script>
+</body>
+</html>

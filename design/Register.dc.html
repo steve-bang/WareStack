@@ -1,0 +1,51 @@
+<!doctype html>
+<html lang="vi">
+<head>
+<meta charset="utf-8">
+<title>Đăng ký doanh nghiệp</title>
+<script src="./support.js"></script>
+<link rel="stylesheet" href="ds/warestack/tokens.css">
+<link rel="stylesheet" href="ds/warestack/components/bundle.css">
+<link rel="stylesheet" href="app.css">
+</head>
+<body>
+<x-dc>
+<helmet>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;600;700&display=swap">
+<style>body{margin:0}.rules{list-style:none;margin:0;padding:0;display:flex;flex-direction:column;gap:var(--space-1)}.rules li{display:flex;gap:var(--space-2);align-items:center}</style>
+</helmet>
+<div class="app" style="justify-content:center">
+  <div class="content" style="flex:1 1 auto;width:100%;max-width:720px;padding:var(--space-6) var(--space-5)">
+    <div class="logo"><i></i>WareStack</div>
+    <div class="page-h"><div><h1>Tạo tài khoản cho doanh nghiệp</h1><p>Bạn sẽ là chủ tài khoản. Sau đó bạn mời nhân viên và phân quyền.</p></div></div>
+    <form class="card" onsubmit="return false">
+      <h2>Thông tin doanh nghiệp</h2>
+      <div class="form-grid">
+        <div class="field"><label for="cty">Tên doanh nghiệp</label><input class="input" id="cty" value="Công ty TNHH Phân Phối ABC" /></div>
+        <div class="field"><label for="mst">Mã số thuế</label><input class="input" id="mst" value="0312345678" /><span class="hint">10 hoặc 13 chữ số.</span></div>
+      </div>
+      <h2>Tài khoản chủ sở hữu</h2>
+      <div class="form-grid">
+        <div class="field"><label for="ten">Họ và tên</label><input class="input" id="ten" value="Nguyễn Văn Phúc" /></div>
+        <div class="field"><label for="sdt">Số điện thoại</label><input class="input" id="sdt" value="0901 234 567" /></div>
+        <div class="field"><label for="mail">Email đăng nhập</label><input class="input" id="mail" type="email" value="phuc@congtyabc.vn" /><span class="hint">Chúng tôi gửi email xác nhận tới địa chỉ này.</span></div>
+        <div class="field"><label for="mk">Mật khẩu</label><input class="input" id="mk" type="password" value="Kho2026abc" /></div>
+      </div>
+      <ul class="rules" aria-label="Yêu cầu mật khẩu">
+        <li><span class="ws-badge" data-tone="success"><i aria-hidden="true">✓</i>Đạt</span>Ít nhất 10 ký tự</li>
+        <li><span class="ws-badge" data-tone="success"><i aria-hidden="true">✓</i>Đạt</span>Có chữ hoa và chữ thường</li>
+        <li><span class="ws-badge" data-tone="warning"><i aria-hidden="true">!</i>Chưa đạt</span>Có ít nhất một ký tự đặc biệt</li>
+      </ul>
+      <label style="display:flex;gap:var(--space-2);align-items:flex-start"><input type="checkbox" checked style="margin-top:4px"> <span>Tôi đồng ý với <a href="Register.dc.html" style="color:var(--accent-text);font-weight:600">Điều khoản sử dụng</a> và <a href="Register.dc.html" style="color:var(--accent-text);font-weight:600">Chính sách bảo mật</a>.</span></label>
+      <div class="toolbar" style="justify-content:space-between"><a class="ws-btn" data-variant="ghost" href="Login.dc.html">Đã có tài khoản? Đăng nhập</a><a class="ws-btn" href="VerifyEmail.dc.html">Tạo tài khoản</a></div>
+    </form>
+  </div>
+</div>
+</x-dc>
+<script type="text/x-dc" data-dc-script data-props='{"$preview":{"width":1440,"height":900}}'>
+class Component extends DCLogic {
+  renderVals() { return {}; }
+}
+</script>
+</body>
+</html>

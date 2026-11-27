@@ -1,0 +1,33 @@
+<!doctype html>
+<html lang="vi">
+<head>
+<meta charset="utf-8">
+<title>Nhiệt độ khi nhận (di động)</title>
+<script src="./support.js"></script>
+<link rel="stylesheet" href="ds/warestack/tokens.css">
+<link rel="stylesheet" href="ds/warestack/components/bundle.css">
+<link rel="stylesheet" href="app.css">
+</head>
+<body>
+<x-dc>
+<helmet>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;600;700&display=swap">
+<style>body{margin:0}</style>
+</helmet>
+<div class="m">
+  <header class="m-top">
+    <a href="MobileTasks.dc.html" class="ws-muted" style="text-decoration:none">‹ Tồn kho</a>
+    <h1>Nhiệt độ khi nhận</h1>
+    <span class="ws-muted">Hàng cần bảo quản mát</span>
+  </header>
+  <main class="m-body"><div class="m-card"><strong>Sữa chua uống men sống 100ml</strong><span class="ws-muted">SKU-0415 · Lô L2406B · PNK-2026-0392 · 120 thùng</span><div class="row"><span>Yêu cầu</span><span><strong>2 đến 8 °C</strong></span></div><div class="field"><label>Nhiệt độ lõi đo bằng đầu dò (°C)</label><input class="input" inputmode="decimal" value="9,8" style="font-size:24px;min-height:56px"></div><div class="row"><span>Chờ ở khu nhận</span><span><span class="ws-badge" data-tone="warning"><i aria-hidden="true">!</i>22 trên 30 phút</span></span></div></div><div style="display:flex;padding:var(--space-3);border-radius:var(--radius-md);background:var(--danger-bg);color:var(--danger-fg);font-weight:600">Ngoài khoảng cho phép. Không cất vào kho. Giữ ở khu chờ và báo Quản lý kho.</div><span class="ws-muted">Đo ở giữa thùng, không đo bề mặt. Đo lại nếu nghi sai.</span></main>
+  <div style="padding:var(--space-4);background:var(--surface-200);border-top:1px solid var(--border);display:flex;flex-direction:column;gap:var(--space-2)"><a class="ws-btn" data-size="primary" href="MobileTemp.dc.html">Giữ lại để kiểm tra chất lượng</a><a class="ws-btn" data-size="mobile" data-variant="ghost" href="MobileTasks.dc.html">Đo lại</a></div>
+</div>
+</x-dc>
+<script type="text/x-dc" data-dc-script data-props='{"$preview":{"width":390,"height":844}}'>
+class Component extends DCLogic {
+  renderVals() { return {}; }
+}
+</script>
+</body>
+</html>

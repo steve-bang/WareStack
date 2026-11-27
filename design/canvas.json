@@ -1,0 +1,2416 @@
+{
+ "v": 3,
+ "attachments": {},
+ "boards": {
+  "Landing.dc.html": {
+   "expand": "fill",
+   "h": 6136,
+   "title": "Trang giới thiệu sản phẩm (1440)",
+   "w": 1440,
+   "x": 0,
+   "y": 200
+  },
+  "LandingStates.dc.html": {
+   "h": 560,
+   "title": "Trang giới thiệu: trạng thái form đăng ký",
+   "w": 1440,
+   "x": 1560,
+   "y": 200
+  },
+  "Problems.dc.html": {
+   "h": 5014,
+   "title": "Trang Vấn đề (1440)",
+   "w": 1440,
+   "x": 3120,
+   "y": 200
+  },
+  "Solutions.dc.html": {
+   "h": 5308,
+   "title": "Trang Giải pháp (1440)",
+   "w": 1440,
+   "x": 0,
+   "y": 6456
+  },
+  "About.dc.html": {
+   "x": 1560,
+   "y": 6456,
+   "w": 1440,
+   "h": 4291,
+   "title": "Về chúng tôi"
+  },
+  "Pricing.dc.html": {
+   "x": 3120,
+   "y": 6456,
+   "w": 1440,
+   "h": 3526,
+   "title": "Giá"
+  },
+  "Contact.dc.html": {
+   "x": 0,
+   "y": 11884,
+   "w": 1440,
+   "h": 3012,
+   "title": "Liên hệ"
+  },
+  "Privacy.dc.html": {
+   "x": 1560,
+   "y": 11884,
+   "w": 1440,
+   "h": 2189,
+   "title": "Chính sách bảo mật"
+  },
+  "Terms.dc.html": {
+   "x": 3120,
+   "y": 11884,
+   "w": 1440,
+   "h": 2037,
+   "title": "Điều khoản sử dụng"
+  },
+  "SecurityData.dc.html": {
+   "x": 0,
+   "y": 15016,
+   "w": 1440,
+   "h": 3729,
+   "title": "Bảo mật dữ liệu (web)"
+  },
+  "ContactStates.dc.html": {
+   "x": 1560,
+   "y": 15016,
+   "w": 1440,
+   "h": 1315,
+   "title": "Liên hệ: trạng thái form"
+  },
+  "Training.dc.html": {
+   "h": 3332,
+   "title": "Trang Đào tạo (1440)",
+   "w": 1440,
+   "x": 3120,
+   "y": 15016
+  },
+  "TrainingStart.dc.html": {
+   "h": 3296,
+   "title": "Bài 1: Làm quen (1440)",
+   "w": 1440,
+   "x": 0,
+   "y": 18865
+  },
+  "TrainingImport.dc.html": {
+   "h": 6025,
+   "title": "Bài 2: Nhập sản phẩm và tồn đầu từ Excel (1440)",
+   "w": 1440,
+   "x": 1560,
+   "y": 18865
+  },
+  "TrainingReceive.dc.html": {
+   "h": 3623,
+   "title": "Bài 3: Nhận hàng (1440)",
+   "w": 1440,
+   "x": 3120,
+   "y": 18865
+  },
+  "TrainingPutaway.dc.html": {
+   "h": 4372,
+   "title": "Bài 4: Cất hàng (1440)",
+   "w": 1440,
+   "x": 0,
+   "y": 25010
+  },
+  "TrainingPick.dc.html": {
+   "h": 5372,
+   "title": "Bài 5: Soạn và đóng gói (1440)",
+   "w": 1440,
+   "x": 1560,
+   "y": 25010
+  },
+  "TrainingDeliver.dc.html": {
+   "h": 4382,
+   "title": "Bài 6: Giao và khách trả (1440)",
+   "w": 1440,
+   "x": 3120,
+   "y": 25010
+  },
+  "TrainingCount.dc.html": {
+   "h": 4699,
+   "title": "Bài 7: Kiểm kê (1440)",
+   "w": 1440,
+   "x": 0,
+   "y": 30502
+  },
+  "TrainingApprove.dc.html": {
+   "h": 4465,
+   "title": "Bài 8: Duyệt, ngưỡng, khóa sổ (1440)",
+   "w": 1440,
+   "x": 1560,
+   "y": 30502
+  },
+  "LandingTabletL.dc.html": {
+   "h": 6320,
+   "title": "Trang giới thiệu (tablet ngang 1024)",
+   "w": 1024,
+   "x": 0,
+   "y": 35321
+  },
+  "LandingTabletP.dc.html": {
+   "h": 7873,
+   "title": "Trang giới thiệu (tablet đứng 768)",
+   "w": 768,
+   "x": 0,
+   "y": 41761
+  },
+  "ProblemsTabletP.dc.html": {
+   "h": 6136,
+   "title": "Trang Vấn đề (tablet đứng 768)",
+   "w": 768,
+   "x": 888,
+   "y": 41761
+  },
+  "SolutionsTabletP.dc.html": {
+   "h": 7058,
+   "title": "Trang Giải pháp (tablet đứng 768)",
+   "w": 768,
+   "x": 1776,
+   "y": 41761
+  },
+  "AboutTabletP.dc.html": {
+   "x": 2664,
+   "y": 41761,
+   "w": 768,
+   "h": 5490,
+   "title": "Về chúng tôi (tablet đứng 768)"
+  },
+  "PricingTabletP.dc.html": {
+   "x": 0,
+   "y": 49754,
+   "w": 768,
+   "h": 4065,
+   "title": "Giá (tablet đứng 768)"
+  },
+  "ContactTabletP.dc.html": {
+   "x": 888,
+   "y": 49754,
+   "w": 768,
+   "h": 4254,
+   "title": "Liên hệ (tablet đứng 768)"
+  },
+  "PrivacyTabletP.dc.html": {
+   "x": 1776,
+   "y": 49754,
+   "w": 768,
+   "h": 2579,
+   "title": "Chính sách bảo mật (tablet đứng 768)"
+  },
+  "TermsTabletP.dc.html": {
+   "x": 2664,
+   "y": 49754,
+   "w": 768,
+   "h": 2427,
+   "title": "Điều khoản sử dụng (tablet đứng 768)"
+  },
+  "SecurityDataTabletP.dc.html": {
+   "x": 0,
+   "y": 54128,
+   "w": 768,
+   "h": 4015,
+   "title": "Bảo mật dữ liệu (web) (tablet đứng 768)"
+  },
+  "TrainingTabletP.dc.html": {
+   "h": 4851,
+   "title": "Trang Đào tạo (tablet đứng 768)",
+   "w": 768,
+   "x": 888,
+   "y": 54128
+  },
+  "TrainingReceiveTabletP.dc.html": {
+   "h": 3674,
+   "title": "Bài 3: Nhận hàng (tablet đứng 768)",
+   "w": 768,
+   "x": 1776,
+   "y": 54128
+  },
+  "LandingMobile.dc.html": {
+   "h": 9486,
+   "title": "Trang giới thiệu (điện thoại 390)",
+   "w": 390,
+   "x": 0,
+   "y": 59099
+  },
+  "ProblemsMobile.dc.html": {
+   "h": 7436,
+   "title": "Trang Vấn đề (điện thoại 390)",
+   "w": 390,
+   "x": 510,
+   "y": 59099
+  },
+  "SolutionsMobile.dc.html": {
+   "h": 8400,
+   "title": "Trang Giải pháp (điện thoại 390)",
+   "w": 390,
+   "x": 1020,
+   "y": 59099
+  },
+  "AboutMobile.dc.html": {
+   "x": 1530,
+   "y": 59099,
+   "w": 390,
+   "h": 6646,
+   "title": "Về chúng tôi (điện thoại 390)"
+  },
+  "PricingMobile.dc.html": {
+   "x": 2040,
+   "y": 59099,
+   "w": 390,
+   "h": 4809,
+   "title": "Giá (điện thoại 390)"
+  },
+  "ContactMobile.dc.html": {
+   "x": 2550,
+   "y": 59099,
+   "w": 390,
+   "h": 4830,
+   "title": "Liên hệ (điện thoại 390)"
+  },
+  "PrivacyMobile.dc.html": {
+   "x": 3060,
+   "y": 59099,
+   "w": 390,
+   "h": 3467,
+   "title": "Chính sách bảo mật (điện thoại 390)"
+  },
+  "TermsMobile.dc.html": {
+   "x": 3570,
+   "y": 59099,
+   "w": 390,
+   "h": 3031,
+   "title": "Điều khoản sử dụng (điện thoại 390)"
+  },
+  "SecurityDataMobile.dc.html": {
+   "x": 4080,
+   "y": 59099,
+   "w": 390,
+   "h": 5175,
+   "title": "Bảo mật dữ liệu (web) (điện thoại 390)"
+  },
+  "TrainingMobile.dc.html": {
+   "h": 6764,
+   "title": "Trang Đào tạo (điện thoại 390)",
+   "w": 390,
+   "x": 4590,
+   "y": 59099
+  },
+  "TrainingReceiveMobile.dc.html": {
+   "h": 4733,
+   "title": "Bài 3: Nhận hàng (điện thoại 390)",
+   "w": 390,
+   "x": 0,
+   "y": 68705
+  },
+  "Login.dc.html": {
+   "expand": "fill",
+   "h": 760,
+   "title": "Đăng nhập",
+   "w": 1440,
+   "x": 0,
+   "y": 73958
+  },
+  "Register.dc.html": {
+   "expand": "fill",
+   "h": 900,
+   "title": "Đăng ký doanh nghiệp",
+   "w": 1440,
+   "x": 1560,
+   "y": 73958
+  },
+  "VerifyEmail.dc.html": {
+   "expand": "fill",
+   "h": 760,
+   "title": "Xác nhận email",
+   "w": 1440,
+   "x": 3120,
+   "y": 73958
+  },
+  "ForgotPassword.dc.html": {
+   "expand": "fill",
+   "h": 760,
+   "title": "Quên mật khẩu",
+   "w": 1440,
+   "x": 0,
+   "y": 74978
+  },
+  "Onboarding.dc.html": {
+   "expand": "fill",
+   "h": 820,
+   "title": "Onboarding doanh nghiệp mới",
+   "w": 1440,
+   "x": 1560,
+   "y": 74978
+  },
+  "Main.dc.html": {
+   "expand": "fill",
+   "h": 1220,
+   "title": "Tổng quan quản lý kho",
+   "w": 1440,
+   "x": 0,
+   "y": 76318
+  },
+  "MainAll.dc.html": {
+   "h": 1480,
+   "title": "Tổng quan tất cả kho",
+   "w": 1440,
+   "x": 1560,
+   "y": 76318
+  },
+  "DirectorDash.dc.html": {
+   "expand": "fill",
+   "h": 1000,
+   "title": "Tổng quan giám đốc",
+   "w": 1440,
+   "x": 3120,
+   "y": 76318
+  },
+  "AccountantDash.dc.html": {
+   "expand": "fill",
+   "h": 1040,
+   "title": "Tổng quan kế toán",
+   "w": 1440,
+   "x": 0,
+   "y": 77918
+  },
+  "Alerts.dc.html": {
+   "expand": "fill",
+   "h": 800,
+   "title": "Việc cần xử lý",
+   "w": 1440,
+   "x": 1560,
+   "y": 77918
+  },
+  "NotifCenter.dc.html": {
+   "expand": "fill",
+   "h": 1012,
+   "title": "Trung tâm thông báo",
+   "w": 1440,
+   "x": 3120,
+   "y": 77918
+  },
+  "Search.dc.html": {
+   "expand": "fill",
+   "h": 900,
+   "title": "Tìm kiếm toàn cục (Ctrl K)",
+   "w": 1440,
+   "x": 0,
+   "y": 79078
+  },
+  "Inventory.dc.html": {
+   "expand": "fill",
+   "h": 920,
+   "title": "Danh sách tồn kho",
+   "w": 1440,
+   "x": 0,
+   "y": 80498
+  },
+  "InventoryAll.dc.html": {
+   "h": 900,
+   "title": "Tồn kho tất cả kho",
+   "w": 1440,
+   "x": 1560,
+   "y": 80498
+  },
+  "StockCard.dc.html": {
+   "expand": "fill",
+   "h": 700,
+   "title": "Thẻ kho",
+   "w": 1440,
+   "x": 3120,
+   "y": 80498
+  },
+  "LotDetail.dc.html": {
+   "expand": "fill",
+   "h": 800,
+   "title": "Chi tiết lô",
+   "w": 1440,
+   "x": 0,
+   "y": 81538
+  },
+  "QualityHold.dc.html": {
+   "expand": "fill",
+   "h": 900,
+   "title": "Hàng tạm giữ chất lượng",
+   "w": 1440,
+   "x": 1560,
+   "y": 81538
+  },
+  "Reorder.dc.html": {
+   "expand": "fill",
+   "h": 900,
+   "title": "Mức tồn tối thiểu và đề xuất đặt hàng",
+   "w": 1440,
+   "x": 3120,
+   "y": 81538
+  },
+  "UnitConvert.dc.html": {
+   "h": 1040,
+   "title": "Mở thùng, đổi đơn vị",
+   "w": 1440,
+   "x": 0,
+   "y": 82558
+  },
+  "Allocation.dc.html": {
+   "h": 1060,
+   "title": "Phân bổ hàng khi thiếu tồn",
+   "w": 1440,
+   "x": 1560,
+   "y": 82558
+  },
+  "ZoneConditions.dc.html": {
+   "h": 920,
+   "title": "Điều kiện bảo quản của khu",
+   "w": 1440,
+   "x": 3120,
+   "y": 82558
+  },
+  "TempMonitor.dc.html": {
+   "h": 1140,
+   "title": "Nhiệt độ khu mát",
+   "w": 1440,
+   "x": 0,
+   "y": 83738
+  },
+  "ShiftHandover.dc.html": {
+   "h": 930,
+   "title": "Bàn giao ca",
+   "w": 1440,
+   "x": 1560,
+   "y": 83738
+  },
+  "LocationMove.dc.html": {
+   "h": 1060,
+   "title": "Chuyển vị trí trong kho",
+   "w": 1440,
+   "x": 3120,
+   "y": 83738
+  },
+  "Orders.dc.html": {
+   "expand": "fill",
+   "h": 900,
+   "title": "Đơn mua",
+   "w": 1440,
+   "x": 0,
+   "y": 85398
+  },
+  "OrderDetail.dc.html": {
+   "expand": "fill",
+   "h": 1140,
+   "title": "Chi tiết đơn mua",
+   "w": 1440,
+   "x": 1560,
+   "y": 85398
+  },
+  "DocForm.dc.html": {
+   "expand": "fill",
+   "h": 1380,
+   "title": "Tạo đơn mua",
+   "w": 1440,
+   "x": 3120,
+   "y": 85398
+  },
+  "ClosePO.dc.html": {
+   "h": 900,
+   "title": "Đóng đơn mua thiếu hàng",
+   "w": 1440,
+   "x": 0,
+   "y": 86898
+  },
+  "ReceiptList.dc.html": {
+   "expand": "fill",
+   "h": 900,
+   "title": "Phiếu nhập",
+   "w": 1440,
+   "x": 1560,
+   "y": 86898
+  },
+  "Receipt.dc.html": {
+   "expand": "fill",
+   "h": 1820,
+   "title": "Phiếu nhập kho chờ duyệt",
+   "w": 1440,
+   "x": 3120,
+   "y": 86898
+  },
+  "ReceiptCreate.dc.html": {
+   "expand": "fill",
+   "h": 1510,
+   "title": "Nhận hàng theo đơn",
+   "w": 1440,
+   "x": 0,
+   "y": 88838
+  },
+  "ReceiptOther.dc.html": {
+   "expand": "fill",
+   "h": 1070,
+   "title": "Nhập không qua đơn mua",
+   "w": 1440,
+   "x": 1560,
+   "y": 88838
+  },
+  "OpeningStock.dc.html": {
+   "x": 3120,
+   "y": 88838,
+   "w": 1440,
+   "h": 979,
+   "title": "Nhập tồn đầu từ Excel: chọn tệp"
+  },
+  "OpeningStockCheck.dc.html": {
+   "x": 0,
+   "y": 90468,
+   "w": 1440,
+   "h": 1082,
+   "title": "Nhập tồn đầu từ Excel: kiểm tra"
+  },
+  "OpeningStockDone.dc.html": {
+   "x": 1560,
+   "y": 90468,
+   "w": 1440,
+   "h": 940,
+   "title": "Phiếu nhập đầu kỳ: đã gửi duyệt"
+  },
+  "StatesOpeningStock.dc.html": {
+   "x": 3120,
+   "y": 90468,
+   "w": 1440,
+   "h": 1160,
+   "title": "Trạng thái: Nhập tồn đầu"
+  },
+  "Putaway.dc.html": {
+   "h": 900,
+   "title": "Cất hàng vào vị trí",
+   "w": 1440,
+   "x": 0,
+   "y": 91748
+  },
+  "SupplierReturnList.dc.html": {
+   "expand": "fill",
+   "h": 900,
+   "title": "Trả hàng NCC: danh sách",
+   "w": 1440,
+   "x": 1560,
+   "y": 91748
+  },
+  "SupplierReturn.dc.html": {
+   "h": 960,
+   "title": "Trả hàng NCC: tạo phiếu",
+   "w": 1440,
+   "x": 3120,
+   "y": 91748
+  },
+  "SupplierSend.dc.html": {
+   "expand": "fill",
+   "h": 1250,
+   "title": "Gửi đơn mua cho nhà cung cấp",
+   "w": 1440,
+   "x": 0,
+   "y": 92828
+  },
+  "SalesOrders.dc.html": {
+   "h": 900,
+   "title": "Đơn bán",
+   "w": 1440,
+   "x": 0,
+   "y": 94598
+  },
+  "SalesOrderDetail.dc.html": {
+   "expand": "fill",
+   "h": 900,
+   "title": "Chi tiết đơn bán",
+   "w": 1440,
+   "x": 1560,
+   "y": 94598
+  },
+  "SalesOrderForm.dc.html": {
+   "expand": "fill",
+   "h": 1160,
+   "title": "Tạo đơn bán",
+   "w": 1440,
+   "x": 3120,
+   "y": 94598
+  },
+  "SalesOrderCancel.dc.html": {
+   "expand": "fill",
+   "h": 900,
+   "title": "Hủy đơn bán",
+   "w": 1440,
+   "x": 0,
+   "y": 95878
+  },
+  "PickWaveList.dc.html": {
+   "expand": "fill",
+   "h": 900,
+   "title": "Đợt soạn: danh sách",
+   "w": 1440,
+   "x": 1560,
+   "y": 95878
+  },
+  "PickWave.dc.html": {
+   "h": 850,
+   "title": "Đợt soạn: chi tiết",
+   "w": 1440,
+   "x": 3120,
+   "y": 95878
+  },
+  "PackingList.dc.html": {
+   "expand": "fill",
+   "h": 900,
+   "title": "Đóng gói: danh sách",
+   "w": 1440,
+   "x": 0,
+   "y": 96898
+  },
+  "Packing.dc.html": {
+   "h": 1120,
+   "title": "Đóng gói: chi tiết",
+   "w": 1440,
+   "x": 1560,
+   "y": 96898
+  },
+  "PackingMulti.dc.html": {
+   "expand": "fill",
+   "h": 900,
+   "title": "Đóng gói nhiều kiện",
+   "w": 1440,
+   "x": 3120,
+   "y": 96898
+  },
+  "Delivery.dc.html": {
+   "h": 1260,
+   "title": "Giao hàng và thu tiền",
+   "w": 1440,
+   "x": 0,
+   "y": 98138
+  },
+  "Outbound.dc.html": {
+   "expand": "fill",
+   "h": 900,
+   "title": "Phiếu xuất kho",
+   "w": 1440,
+   "x": 1560,
+   "y": 98138
+  },
+  "OutboundDetail.dc.html": {
+   "expand": "fill",
+   "h": 1090,
+   "title": "Phiếu xuất: thiếu tồn",
+   "w": 1440,
+   "x": 3120,
+   "y": 98138
+  },
+  "OutboundOther.dc.html": {
+   "expand": "fill",
+   "h": 1220,
+   "title": "Xuất không qua đơn bán",
+   "w": 1440,
+   "x": 0,
+   "y": 99518
+  },
+  "ReturnList.dc.html": {
+   "expand": "fill",
+   "h": 900,
+   "title": "Khách trả hàng",
+   "w": 1440,
+   "x": 1560,
+   "y": 99518
+  },
+  "Returns.dc.html": {
+   "expand": "fill",
+   "h": 700,
+   "title": "Khách trả hàng",
+   "w": 1440,
+   "x": 3120,
+   "y": 99518
+  },
+  "Transfer.dc.html": {
+   "expand": "fill",
+   "h": 900,
+   "title": "Chuyển kho",
+   "w": 1440,
+   "x": 0,
+   "y": 101258
+  },
+  "TransferCreate.dc.html": {
+   "expand": "fill",
+   "h": 920,
+   "title": "Tạo phiếu chuyển kho",
+   "w": 1440,
+   "x": 1560,
+   "y": 101258
+  },
+  "TransferDetail.dc.html": {
+   "expand": "fill",
+   "h": 900,
+   "title": "Phiếu chuyển: kho gửi xem",
+   "w": 1440,
+   "x": 3120,
+   "y": 101258
+  },
+  "TransferSend.dc.html": {
+   "expand": "fill",
+   "h": 1020,
+   "title": "Xuất kho gửi",
+   "w": 1440,
+   "x": 0,
+   "y": 102298
+  },
+  "TransferReceive.dc.html": {
+   "expand": "fill",
+   "h": 920,
+   "title": "Nhận hàng chuyển kho",
+   "w": 1440,
+   "x": 1560,
+   "y": 102298
+  },
+  "TransferVariance.dc.html": {
+   "h": 1040,
+   "title": "Chuyển kho: nhận lệch chờ xử lý",
+   "w": 1440,
+   "x": 3120,
+   "y": 102298
+  },
+  "CountCreate.dc.html": {
+   "expand": "fill",
+   "h": 1570,
+   "title": "Tạo đợt kiểm kê",
+   "w": 1440,
+   "x": 0,
+   "y": 103858
+  },
+  "CountReview.dc.html": {
+   "expand": "fill",
+   "h": 800,
+   "title": "Duyệt kiểm kê",
+   "w": 1440,
+   "x": 1560,
+   "y": 103858
+  },
+  "Adjustment.dc.html": {
+   "expand": "fill",
+   "h": 800,
+   "title": "Điều chỉnh tồn",
+   "w": 1440,
+   "x": 3120,
+   "y": 103858
+  },
+  "Disposal.dc.html": {
+   "expand": "fill",
+   "h": 950,
+   "title": "Phiếu hủy hàng hết hạn",
+   "w": 1440,
+   "x": 0,
+   "y": 105548
+  },
+  "Reverse.dc.html": {
+   "expand": "fill",
+   "h": 900,
+   "title": "Đảo chiều phiếu",
+   "w": 1440,
+   "x": 1560,
+   "y": 105548
+  },
+  "Locations.dc.html": {
+   "expand": "fill",
+   "h": 1200,
+   "title": "Kho và vị trí",
+   "w": 1440,
+   "x": 0,
+   "y": 107018
+  },
+  "LocationsEmpty.dc.html": {
+   "x": 1560,
+   "y": 107018,
+   "w": 1440,
+   "h": 1040,
+   "title": "Kho và vị trí: chưa có cấu trúc"
+  },
+  "LocationAdd.dc.html": {
+   "x": 3120,
+   "y": 107018,
+   "w": 1440,
+   "h": 1200,
+   "title": "Thêm vị trí"
+  },
+  "LocationBulk.dc.html": {
+   "x": 0,
+   "y": 108338,
+   "w": 1440,
+   "h": 1110,
+   "title": "Thêm vị trí hàng loạt"
+  },
+  "LocationDetail.dc.html": {
+   "x": 1560,
+   "y": 108338,
+   "w": 1440,
+   "h": 1370,
+   "title": "Chi tiết vị trí"
+  },
+  "LocationEdit.dc.html": {
+   "h": 1260,
+   "title": "Sửa vị trí",
+   "w": 1440,
+   "x": 3120,
+   "y": 108338
+  },
+  "LocationStructure.dc.html": {
+   "x": 0,
+   "y": 109828,
+   "w": 1440,
+   "h": 1390,
+   "title": "Cấu hình cấu trúc kho"
+  },
+  "LocationTemplateFloor.dc.html": {
+   "h": 1130,
+   "title": "Mẫu kho pallet sàn",
+   "w": 1440,
+   "x": 1560,
+   "y": 109828,
+   "expand": "fill"
+  },
+  "LocationsFloor.dc.html": {
+   "h": 1150,
+   "title": "Sơ đồ sàn pallet",
+   "w": 1440,
+   "x": 3120,
+   "y": 109828,
+   "expand": "fill"
+  },
+  "Suppliers.dc.html": {
+   "expand": "fill",
+   "h": 900,
+   "title": "Nhà cung cấp",
+   "w": 1440,
+   "x": 0,
+   "y": 111738
+  },
+  "SupplierForm.dc.html": {
+   "expand": "fill",
+   "h": 1700,
+   "title": "Thêm nhà cung cấp",
+   "w": 1440,
+   "x": 1560,
+   "y": 111738
+  },
+  "SupplierDetail.dc.html": {
+   "expand": "fill",
+   "h": 1000,
+   "title": "Hồ sơ nhà cung cấp: Tổng quan",
+   "w": 1440,
+   "x": 3120,
+   "y": 111738
+  },
+  "SupplierDetailOrders.dc.html": {
+   "expand": "fill",
+   "h": 900,
+   "title": "Hồ sơ nhà cung cấp: Đơn mua",
+   "w": 1440,
+   "x": 0,
+   "y": 113558
+  },
+  "SupplierDetailReceipts.dc.html": {
+   "expand": "fill",
+   "h": 1000,
+   "title": "Hồ sơ nhà cung cấp: Phiếu nhập và trả hàng",
+   "w": 1440,
+   "x": 1560,
+   "y": 113558
+  },
+  "SupplierDetailDebt.dc.html": {
+   "expand": "fill",
+   "h": 900,
+   "title": "Hồ sơ nhà cung cấp: Công nợ",
+   "w": 1440,
+   "x": 3120,
+   "y": 113558
+  },
+  "SupplierPrices.dc.html": {
+   "expand": "fill",
+   "h": 900,
+   "title": "Hồ sơ nhà cung cấp: Bảng giá",
+   "w": 1440,
+   "x": 0,
+   "y": 114678
+  },
+  "SupplierScore.dc.html": {
+   "h": 1560,
+   "title": "Hồ sơ nhà cung cấp: Đánh giá",
+   "w": 1440,
+   "x": 1560,
+   "y": 114678
+  },
+  "SupplierImport.dc.html": {
+   "expand": "fill",
+   "h": 900,
+   "title": "Nhập nhà cung cấp từ Excel",
+   "w": 1440,
+   "x": 3120,
+   "y": 114678
+  },
+  "SupplierStop.dc.html": {
+   "expand": "fill",
+   "h": 900,
+   "title": "Ngừng giao dịch nhà cung cấp",
+   "w": 1440,
+   "x": 0,
+   "y": 116358
+  },
+  "Products.dc.html": {
+   "expand": "fill",
+   "h": 900,
+   "title": "Danh mục: Sản phẩm",
+   "w": 1440,
+   "x": 0,
+   "y": 117778
+  },
+  "ProductsSelected.dc.html": {
+   "expand": "fill",
+   "h": 900,
+   "title": "Danh mục: chọn nhiều sản phẩm",
+   "w": 1440,
+   "x": 1560,
+   "y": 117778
+  },
+  "ProductForm.dc.html": {
+   "expand": "fill",
+   "h": 2160,
+   "title": "Thêm sản phẩm",
+   "w": 1440,
+   "x": 3120,
+   "y": 117778
+  },
+  "ProductDetail.dc.html": {
+   "expand": "fill",
+   "h": 900,
+   "title": "Hồ sơ sản phẩm: Tổng quan",
+   "w": 1440,
+   "x": 0,
+   "y": 120058
+  },
+  "ProductStock.dc.html": {
+   "expand": "fill",
+   "h": 900,
+   "title": "Hồ sơ sản phẩm: Tồn và lô",
+   "w": 1440,
+   "x": 1560,
+   "y": 120058
+  },
+  "ProductSuppliers.dc.html": {
+   "expand": "fill",
+   "h": 1100,
+   "title": "Hồ sơ sản phẩm: Nhà cung cấp và giá mua",
+   "w": 1440,
+   "x": 3120,
+   "y": 120058
+  },
+  "ProductHistory.dc.html": {
+   "expand": "fill",
+   "h": 900,
+   "title": "Hồ sơ sản phẩm: Lịch sử",
+   "w": 1440,
+   "x": 0,
+   "y": 121278
+  },
+  "ProductEdit.dc.html": {
+   "expand": "fill",
+   "h": 2400,
+   "title": "Sửa sản phẩm",
+   "w": 1440,
+   "x": 1560,
+   "y": 121278
+  },
+  "ProductStop.dc.html": {
+   "expand": "fill",
+   "h": 900,
+   "title": "Ngừng kinh doanh sản phẩm",
+   "w": 1440,
+   "x": 3120,
+   "y": 121278
+  },
+  "ProductCategories.dc.html": {
+   "expand": "fill",
+   "h": 900,
+   "title": "Danh mục: Nhóm hàng",
+   "w": 1440,
+   "x": 0,
+   "y": 123798
+  },
+  "ProductCategoryForm.dc.html": {
+   "expand": "fill",
+   "h": 900,
+   "title": "Thêm nhóm hàng",
+   "w": 1440,
+   "x": 1560,
+   "y": 123798
+  },
+  "ProductCategoryStop.dc.html": {
+   "expand": "fill",
+   "h": 900,
+   "title": "Ngừng dùng nhóm hàng",
+   "w": 1440,
+   "x": 3120,
+   "y": 123798
+  },
+  "ProductUnits.dc.html": {
+   "expand": "fill",
+   "h": 900,
+   "title": "Danh mục: Đơn vị tính",
+   "w": 1440,
+   "x": 0,
+   "y": 124818
+  },
+  "ProductUnitForm.dc.html": {
+   "expand": "fill",
+   "h": 900,
+   "title": "Thêm đơn vị tính",
+   "w": 1440,
+   "x": 1560,
+   "y": 124818
+  },
+  "ProductUnitStop.dc.html": {
+   "expand": "fill",
+   "h": 900,
+   "title": "Ngừng dùng đơn vị tính",
+   "w": 1440,
+   "x": 3120,
+   "y": 124818
+  },
+  "ImportExcel.dc.html": {
+   "expand": "fill",
+   "h": 900,
+   "title": "Nhập Excel: xem trước và sửa lỗi",
+   "w": 1440,
+   "x": 0,
+   "y": 125838
+  },
+  "ImportExcelUpdate.dc.html": {
+   "expand": "fill",
+   "h": 900,
+   "title": "Nhập Excel: cập nhật theo SKU",
+   "w": 1440,
+   "x": 1560,
+   "y": 125838
+  },
+  "Customers.dc.html": {
+   "expand": "fill",
+   "h": 900,
+   "title": "Khách hàng",
+   "w": 1440,
+   "x": 0,
+   "y": 127258
+  },
+  "Debts.dc.html": {
+   "h": 950,
+   "title": "Công nợ",
+   "w": 1440,
+   "x": 1560,
+   "y": 127258
+  },
+  "Report.dc.html": {
+   "expand": "fill",
+   "h": 1000,
+   "title": "Báo cáo nhập xuất tồn",
+   "w": 1440,
+   "x": 3120,
+   "y": 127258
+  },
+  "ReportValue.dc.html": {
+   "expand": "fill",
+   "h": 800,
+   "title": "Báo cáo giá trị tồn",
+   "w": 1440,
+   "x": 0,
+   "y": 128378
+  },
+  "ReportLow.dc.html": {
+   "expand": "fill",
+   "h": 800,
+   "title": "Báo cáo tồn thấp",
+   "w": 1440,
+   "x": 1560,
+   "y": 128378
+  },
+  "ReportExpiry.dc.html": {
+   "expand": "fill",
+   "h": 800,
+   "title": "Báo cáo hạn dùng",
+   "w": 1440,
+   "x": 3120,
+   "y": 128378
+  },
+  "ReportAging.dc.html": {
+   "h": 900,
+   "title": "Tuổi tồn",
+   "w": 1440,
+   "x": 0,
+   "y": 129298
+  },
+  "ReportLoss.dc.html": {
+   "h": 900,
+   "title": "Hao hụt và hủy",
+   "w": 1440,
+   "x": 1560,
+   "y": 129298
+  },
+  "Productivity.dc.html": {
+   "h": 900,
+   "title": "Năng suất theo nhân viên",
+   "w": 1440,
+   "x": 3120,
+   "y": 129298
+  },
+  "Users.dc.html": {
+   "expand": "fill",
+   "h": 900,
+   "title": "Người dùng",
+   "w": 1440,
+   "x": 0,
+   "y": 130718
+  },
+  "UserEdit.dc.html": {
+   "expand": "fill",
+   "x": 1560,
+   "y": 130718,
+   "w": 1440,
+   "h": 1000,
+   "title": "Cài đặt: Sửa người dùng"
+  },
+  "UserLock.dc.html": {
+   "expand": "fill",
+   "x": 3120,
+   "y": 130718,
+   "w": 1440,
+   "h": 930,
+   "title": "Cài đặt: Khóa tài khoản"
+  },
+  "InviteDrawer.dc.html": {
+   "expand": "fill",
+   "h": 650,
+   "title": "Ngăn kéo mời nhân viên",
+   "w": 1440,
+   "x": 0,
+   "y": 131838
+  },
+  "Permissions.dc.html": {
+   "expand": "fill",
+   "h": 1690,
+   "title": "Ma trận phân quyền",
+   "w": 1440,
+   "x": 1560,
+   "y": 131838
+  },
+  "RoleForm.dc.html": {
+   "expand": "fill",
+   "x": 3120,
+   "y": 131838,
+   "w": 1440,
+   "h": 1380,
+   "title": "Cài đặt: Tạo vai trò"
+  },
+  "RoleMenus.dc.html": {
+   "expand": "fill",
+   "x": 0,
+   "y": 133648,
+   "w": 1440,
+   "h": 1500,
+   "title": "Cài đặt: Menu theo vai trò"
+  },
+  "Security.dc.html": {
+   "expand": "fill",
+   "x": 1560,
+   "y": 133648,
+   "w": 1440,
+   "h": 1010,
+   "title": "Cài đặt: Bảo mật"
+  },
+  "TwoFactorSetup.dc.html": {
+   "expand": "fill",
+   "x": 3120,
+   "y": 133648,
+   "w": 1440,
+   "h": 1000,
+   "title": "Hồ sơ: Bật bảo mật 2 bước"
+  },
+  "AuditLog.dc.html": {
+   "expand": "fill",
+   "h": 800,
+   "title": "Nhật ký hoạt động",
+   "w": 1440,
+   "x": 0,
+   "y": 135268
+  },
+  "PolicySettings.dc.html": {
+   "h": 3450,
+   "title": "Chính sách kho",
+   "w": 1440,
+   "x": 0,
+   "y": 136588
+  },
+  "PolicyConfirm.dc.html": {
+   "h": 3450,
+   "title": "Chính sách kho: xác nhận khi đổi",
+   "w": 1440,
+   "x": 1560,
+   "y": 136588
+  },
+  "ApprovalPolicy.dc.html": {
+   "expand": "fill",
+   "h": 1020,
+   "title": "Chính sách duyệt",
+   "w": 1440,
+   "x": 3120,
+   "y": 136588
+  },
+  "ApprovalPolicyEdit.dc.html": {
+   "expand": "fill",
+   "x": 0,
+   "y": 140158,
+   "w": 1440,
+   "h": 1000,
+   "title": "Cài đặt: Sửa chính sách duyệt"
+  },
+  "PeriodLock.dc.html": {
+   "expand": "fill",
+   "h": 800,
+   "title": "Khóa kỳ kế toán",
+   "w": 1440,
+   "x": 1560,
+   "y": 140158
+  },
+  "PeriodLockReady.dc.html": {
+   "expand": "fill",
+   "x": 3120,
+   "y": 140158,
+   "w": 1440,
+   "h": 900,
+   "title": "Cài đặt: Xác nhận khóa kỳ"
+  },
+  "PeriodLockConfirm.dc.html": {
+   "expand": "fill",
+   "x": 0,
+   "y": 141278,
+   "w": 1440,
+   "h": 900,
+   "title": "Cài đặt: Khóa kỳ bị chặn"
+  },
+  "PeriodUnlock.dc.html": {
+   "expand": "fill",
+   "x": 1560,
+   "y": 141278,
+   "w": 1440,
+   "h": 900,
+   "title": "Cài đặt: Mở khóa kỳ"
+  },
+  "Warehouses.dc.html": {
+   "expand": "fill",
+   "x": 3120,
+   "y": 141278,
+   "w": 1440,
+   "h": 1000,
+   "title": "Cài đặt: Kho"
+  },
+  "WarehouseForm.dc.html": {
+   "expand": "fill",
+   "x": 0,
+   "y": 142398,
+   "w": 1440,
+   "h": 1000,
+   "title": "Cài đặt: Thêm kho"
+  },
+  "WarehouseStop.dc.html": {
+   "expand": "fill",
+   "x": 1560,
+   "y": 142398,
+   "w": 1440,
+   "h": 900,
+   "title": "Cài đặt: Ngừng kho"
+  },
+  "CompanySettings.dc.html": {
+   "h": 1680,
+   "title": "Thông tin công ty",
+   "w": 1440,
+   "x": 3120,
+   "y": 142398
+  },
+  "EInvoice.dc.html": {
+   "h": 800,
+   "title": "Hóa đơn điện tử",
+   "w": 1440,
+   "x": 0,
+   "y": 144198
+  },
+  "Billing.dc.html": {
+   "expand": "fill",
+   "h": 700,
+   "title": "Gói dịch vụ",
+   "w": 1440,
+   "x": 1560,
+   "y": 144198
+  },
+  "Notifications.dc.html": {
+   "expand": "fill",
+   "h": 700,
+   "title": "Cài đặt thông báo",
+   "w": 1440,
+   "x": 3120,
+   "y": 144198
+  },
+  "Profile.dc.html": {
+   "expand": "fill",
+   "h": 1212,
+   "title": "Hồ sơ của tôi",
+   "w": 1440,
+   "x": 0,
+   "y": 145118
+  },
+  "PrintCenter.dc.html": {
+   "h": 1400,
+   "title": "In ấn và tem nhãn",
+   "w": 1440,
+   "x": 1560,
+   "y": 145118
+  },
+  "PrintPick.dc.html": {
+   "h": 1180,
+   "title": "Bản in: Danh sách soạn hàng",
+   "w": 860,
+   "x": 0,
+   "y": 147038
+  },
+  "PrintDelivery.dc.html": {
+   "h": 1180,
+   "title": "Bản in: Phiếu giao hàng",
+   "w": 860,
+   "x": 980,
+   "y": 147038
+  },
+  "PrintCount.dc.html": {
+   "h": 1180,
+   "title": "Bản in: Biên bản kiểm kê",
+   "w": 860,
+   "x": 1960,
+   "y": 147038
+  },
+  "PrintLocationLabels.dc.html": {
+   "h": 1180,
+   "title": "Bản in: Nhãn vị trí QR",
+   "w": 860,
+   "x": 2940,
+   "y": 147038
+  },
+  "PrintLotLabels.dc.html": {
+   "h": 1180,
+   "title": "Nhãn lô và pallet",
+   "w": 860,
+   "x": 0,
+   "y": 148338
+  },
+  "PrintTransfer.dc.html": {
+   "expand": "fill",
+   "h": 1190,
+   "title": "Bản in: phiếu giao nhận chuyển kho",
+   "w": 1440,
+   "x": 0,
+   "y": 149638
+  },
+  "MobileTasks.dc.html": {
+   "h": 844,
+   "title": "Điện thoại: Việc của tôi",
+   "w": 390,
+   "x": 0,
+   "y": 151348
+  },
+  "MobileScan.dc.html": {
+   "h": 844,
+   "title": "Điện thoại: Quét mã",
+   "w": 390,
+   "x": 510,
+   "y": 151348
+  },
+  "MobileCamera.dc.html": {
+   "h": 844,
+   "title": "Điện thoại: Quét bằng camera",
+   "w": 390,
+   "x": 1020,
+   "y": 151348
+  },
+  "MobileReceive.dc.html": {
+   "h": 844,
+   "is_interactive": true,
+   "title": "Điện thoại: Nhận hàng",
+   "w": 390,
+   "x": 1530,
+   "y": 151348
+  },
+  "MobilePutaway.dc.html": {
+   "h": 844,
+   "title": "Điện thoại: Cất hàng",
+   "w": 390,
+   "x": 2040,
+   "y": 151348
+  },
+  "MobilePutawayFloor.dc.html": {
+   "h": 844,
+   "title": "Cất pallet vào ô sàn",
+   "w": 390,
+   "x": 2550,
+   "y": 151348
+  },
+  "MobilePick.dc.html": {
+   "h": 844,
+   "title": "Điện thoại: Soạn hàng",
+   "w": 390,
+   "x": 3060,
+   "y": 151348
+  },
+  "MobilePickShort.dc.html": {
+   "h": 844,
+   "title": "Soạn hàng: báo thiếu",
+   "w": 390,
+   "x": 3570,
+   "y": 151348
+  },
+  "MobilePickWrongLot.dc.html": {
+   "h": 844,
+   "title": "Soạn hàng: quét sai lô",
+   "w": 390,
+   "x": 4080,
+   "y": 151348
+  },
+  "MobileDeliver.dc.html": {
+   "h": 844,
+   "title": "Tài xế: giao hàng",
+   "w": 390,
+   "x": 4590,
+   "y": 151348
+  },
+  "MobileDeliverFail.dc.html": {
+   "h": 844,
+   "title": "Tài xế: giao không thành",
+   "w": 390,
+   "x": 0,
+   "y": 152312
+  },
+  "MobileOrders.dc.html": {
+   "h": 844,
+   "title": "Điện thoại: Chọn đơn mua",
+   "w": 390,
+   "x": 510,
+   "y": 152312
+  },
+  "MobileReturn.dc.html": {
+   "h": 844,
+   "title": "Điện thoại: Khách trả hàng",
+   "w": 390,
+   "x": 1020,
+   "y": 152312
+  },
+  "MobileMove.dc.html": {
+   "h": 844,
+   "title": "Chuyển vị trí (di động)",
+   "w": 390,
+   "x": 1530,
+   "y": 152312
+  },
+  "MobileCount.dc.html": {
+   "h": 844,
+   "is_interactive": true,
+   "title": "Điện thoại: Kiểm kê mù",
+   "w": 390,
+   "x": 2040,
+   "y": 152312
+  },
+  "MobileAdjust.dc.html": {
+   "h": 844,
+   "title": "Điện thoại: Điều chỉnh tồn",
+   "w": 390,
+   "x": 2550,
+   "y": 152312
+  },
+  "MobileLot.dc.html": {
+   "h": 844,
+   "title": "Điện thoại: Lô và hạn dùng",
+   "w": 390,
+   "x": 3060,
+   "y": 152312
+  },
+  "MobileStock.dc.html": {
+   "h": 844,
+   "title": "Điện thoại: Tồn kho",
+   "w": 390,
+   "x": 3570,
+   "y": 152312
+  },
+  "MobileTemp.dc.html": {
+   "h": 844,
+   "title": "Nhiệt độ khi nhận (di động)",
+   "w": 390,
+   "x": 4080,
+   "y": 152312
+  },
+  "MobileOpenBox.dc.html": {
+   "h": 844,
+   "title": "Mở thùng (di động)",
+   "w": 390,
+   "x": 4590,
+   "y": 152312
+  },
+  "MobileTransfer.dc.html": {
+   "h": 844,
+   "title": "Điện thoại: Chuyển kho",
+   "w": 390,
+   "x": 0,
+   "y": 153276
+  },
+  "MobileTransferReceive.dc.html": {
+   "h": 844,
+   "title": "Điện thoại: nhận hàng chuyển kho",
+   "w": 390,
+   "x": 510,
+   "y": 153276
+  },
+  "MobileTransferVariance.dc.html": {
+   "h": 844,
+   "title": "Điện thoại: nhận lệch chuyển kho",
+   "w": 390,
+   "x": 1020,
+   "y": 153276
+  },
+  "MobileApprove.dc.html": {
+   "h": 844,
+   "title": "Điện thoại: Duyệt chứng từ",
+   "w": 390,
+   "x": 1530,
+   "y": 153276
+  },
+  "MobileOffline.dc.html": {
+   "h": 844,
+   "title": "Điện thoại: Mất mạng",
+   "w": 390,
+   "x": 2040,
+   "y": 153276
+  },
+  "MobileProfile.dc.html": {
+   "h": 844,
+   "title": "Điện thoại: Tôi",
+   "w": 390,
+   "x": 2550,
+   "y": 153276
+  },
+  "LaptopMain.dc.html": {
+   "h": 800,
+   "title": "Tổng quan (laptop 1280)",
+   "w": 1280,
+   "x": 0,
+   "y": 154640
+  },
+  "LaptopInventory.dc.html": {
+   "h": 800,
+   "title": "Tồn kho (laptop 1280)",
+   "w": 1280,
+   "x": 1400,
+   "y": 154640
+  },
+  "LaptopOrders.dc.html": {
+   "h": 800,
+   "title": "Đơn mua (laptop 1280)",
+   "w": 1280,
+   "x": 2800,
+   "y": 154640
+  },
+  "LaptopReceiptCreate.dc.html": {
+   "h": 800,
+   "title": "Tạo phiếu nhập (laptop 1280)",
+   "w": 1280,
+   "x": 0,
+   "y": 155560
+  },
+  "LaptopUsers.dc.html": {
+   "h": 800,
+   "title": "Người dùng (laptop 1280)",
+   "w": 1280,
+   "x": 1400,
+   "y": 155560
+  },
+  "LaptopLocations.dc.html": {
+   "h": 800,
+   "title": "Kho và vị trí (laptop 1280)",
+   "w": 1280,
+   "x": 2800,
+   "y": 155560
+  },
+  "LaptopOpeningStock.dc.html": {
+   "x": 0,
+   "y": 156480,
+   "w": 1280,
+   "h": 923,
+   "title": "Nhập tồn đầu: chọn tệp (laptop 1280)"
+  },
+  "LaptopOpeningStockCheck.dc.html": {
+   "x": 1400,
+   "y": 156480,
+   "w": 1280,
+   "h": 1026,
+   "title": "Nhập tồn đầu: kiểm tra (laptop 1280)"
+  },
+  "LaptopOpeningStockDone.dc.html": {
+   "x": 2800,
+   "y": 156480,
+   "w": 1280,
+   "h": 904,
+   "title": "Phiếu nhập đầu kỳ: đã gửi duyệt (laptop 1280)"
+  },
+  "TabletPick.dc.html": {
+   "h": 768,
+   "title": "Máy tính bảng: Soạn hàng",
+   "w": 1024,
+   "x": 0,
+   "y": 158026
+  },
+  "TabletLMain.dc.html": {
+   "h": 768,
+   "title": "Tổng quan (tablet ngang 1024)",
+   "w": 1024,
+   "x": 1144,
+   "y": 158026
+  },
+  "TabletLInventory.dc.html": {
+   "h": 768,
+   "title": "Tồn kho (tablet ngang 1024)",
+   "w": 1024,
+   "x": 2288,
+   "y": 158026
+  },
+  "TabletLReceipt.dc.html": {
+   "h": 768,
+   "title": "Phiếu nhập (tablet ngang 1024)",
+   "w": 1024,
+   "x": 0,
+   "y": 158914
+  },
+  "TabletLLocations.dc.html": {
+   "h": 768,
+   "title": "Kho và vị trí (tablet ngang 1024)",
+   "w": 1024,
+   "x": 1144,
+   "y": 158914
+  },
+  "TabletLOpeningStock.dc.html": {
+   "x": 2288,
+   "y": 158914,
+   "w": 1024,
+   "h": 967,
+   "title": "Nhập tồn đầu: chọn tệp (tablet ngang 1024)"
+  },
+  "TabletLOpeningStockCheck.dc.html": {
+   "x": 0,
+   "y": 160001,
+   "w": 1024,
+   "h": 1070,
+   "title": "Nhập tồn đầu: kiểm tra (tablet ngang 1024)"
+  },
+  "TabletLOpeningStockDone.dc.html": {
+   "x": 1144,
+   "y": 160001,
+   "w": 1024,
+   "h": 819,
+   "title": "Phiếu nhập đầu kỳ: đã gửi duyệt (tablet ngang 1024)"
+  },
+  "TabletPMain.dc.html": {
+   "h": 1024,
+   "title": "Tổng quan (tablet đứng 768)",
+   "w": 768,
+   "x": 0,
+   "y": 161591
+  },
+  "TabletPMenu.dc.html": {
+   "h": 1024,
+   "title": "Menu mở (tablet đứng 768)",
+   "w": 768,
+   "x": 888,
+   "y": 161591
+  },
+  "TabletPInventory.dc.html": {
+   "h": 1024,
+   "title": "Tồn kho (tablet đứng 768)",
+   "w": 768,
+   "x": 1776,
+   "y": 161591
+  },
+  "TabletPOrders.dc.html": {
+   "h": 1024,
+   "title": "Đơn mua (tablet đứng 768)",
+   "w": 768,
+   "x": 2664,
+   "y": 161591
+  },
+  "TabletPUsers.dc.html": {
+   "h": 1024,
+   "title": "Người dùng (tablet đứng 768)",
+   "w": 768,
+   "x": 0,
+   "y": 162735
+  },
+  "TabletPPrintPick.dc.html": {
+   "h": 1024,
+   "title": "Bản in: Phiếu lấy hàng (tablet đứng 768)",
+   "w": 768,
+   "x": 888,
+   "y": 162735
+  },
+  "TabletPPrintDelivery.dc.html": {
+   "h": 1024,
+   "title": "Bản in: Phiếu giao hàng (tablet đứng 768)",
+   "w": 768,
+   "x": 1776,
+   "y": 162735
+  },
+  "TabletPPrintLotLabels.dc.html": {
+   "h": 1024,
+   "title": "Bản in: Nhãn lô và pallet (tablet đứng 768)",
+   "w": 768,
+   "x": 2664,
+   "y": 162735
+  },
+  "TabletPOpeningStock.dc.html": {
+   "x": 0,
+   "y": 163879,
+   "w": 768,
+   "h": 1447,
+   "title": "Nhập tồn đầu: chọn tệp (tablet đứng 768)"
+  },
+  "TabletPOpeningStockCheck.dc.html": {
+   "x": 888,
+   "y": 163879,
+   "w": 768,
+   "h": 1148,
+   "title": "Nhập tồn đầu: kiểm tra (tablet đứng 768)"
+  },
+  "TabletPOpeningStockDone.dc.html": {
+   "x": 1776,
+   "y": 163879,
+   "w": 768,
+   "h": 1205,
+   "title": "Phiếu nhập đầu kỳ: đã gửi duyệt (tablet đứng 768)"
+  },
+  "Themes.dc.html": {
+   "expand": "fill",
+   "h": 900,
+   "title": "Ba chủ đề màu",
+   "w": 1440,
+   "x": 0,
+   "y": 165846
+  },
+  "Error403.dc.html": {
+   "expand": "fill",
+   "h": 600,
+   "title": "Lỗi 403",
+   "w": 1440,
+   "x": 1560,
+   "y": 165846
+  },
+  "Error404.dc.html": {
+   "expand": "fill",
+   "h": 600,
+   "title": "Lỗi 404",
+   "w": 1440,
+   "x": 3120,
+   "y": 165846
+  },
+  "States.dc.html": {
+   "expand": "fill",
+   "h": 1180,
+   "title": "Các trạng thái giao diện",
+   "w": 1440,
+   "x": 0,
+   "y": 166866
+  },
+  "StatesCatalog.dc.html": {
+   "h": 1360,
+   "title": "Trạng thái: danh mục, kiểm kê, tài khoản",
+   "w": 1440,
+   "x": 1560,
+   "y": 166866
+  },
+  "StatesLocations.dc.html": {
+   "h": 1670,
+   "title": "Trạng thái: Kho và vị trí",
+   "w": 1440,
+   "x": 3120,
+   "y": 166866
+  },
+  "StatesLocations2.dc.html": {
+   "expand": "fill",
+   "h": 1250,
+   "title": "Trạng thái: Vị trí hàng loạt, chi tiết, cấu trúc",
+   "w": 1440,
+   "x": 0,
+   "y": 168656
+  },
+  "StatesMove.dc.html": {
+   "h": 960,
+   "title": "Trạng thái: Chuyển vị trí",
+   "w": 1440,
+   "x": 1560,
+   "y": 168656
+  },
+  "StatesNhapKho.dc.html": {
+   "expand": "fill",
+   "h": 2190,
+   "title": "Trạng thái: Nhập kho mới",
+   "w": 1440,
+   "x": 3120,
+   "y": 168656
+  },
+  "StatesOps.dc.html": {
+   "h": 1160,
+   "title": "Trạng thái: Thao tác kho mới",
+   "w": 1440,
+   "x": 0,
+   "y": 170966
+  },
+  "StatesOutbound.dc.html": {
+   "h": 1370,
+   "title": "Trạng thái: bán hàng, giao hàng, tài chính",
+   "w": 1440,
+   "x": 1560,
+   "y": 170966
+  },
+  "StatesPolicy.dc.html": {
+   "h": 1000,
+   "title": "Trạng thái: Chính sách kho",
+   "w": 1440,
+   "x": 3120,
+   "y": 170966
+  },
+  "StatesProduct.dc.html": {
+   "expand": "fill",
+   "h": 2300,
+   "title": "Trạng thái: Danh mục sản phẩm",
+   "w": 1440,
+   "x": 0,
+   "y": 172456
+  },
+  "StatesReports.dc.html": {
+   "h": 1160,
+   "title": "Trạng thái: Báo cáo, nhiệt độ, nhà cung cấp",
+   "w": 1440,
+   "x": 1560,
+   "y": 172456
+  },
+  "StatesSettings.dc.html": {
+   "expand": "fill",
+   "x": 3120,
+   "y": 172456,
+   "w": 1440,
+   "h": 1600,
+   "title": "Trạng thái: Cài đặt"
+  },
+  "StatesSupplier.dc.html": {
+   "expand": "fill",
+   "h": 1850,
+   "title": "Trạng thái: Nhà cung cấp",
+   "w": 1440,
+   "x": 0,
+   "y": 174876
+  },
+  "StatesTransfer.dc.html": {
+   "expand": "fill",
+   "h": 2030,
+   "title": "Trạng thái: Chuyển kho",
+   "w": 1440,
+   "x": 1560,
+   "y": 174876
+  },
+  "StatesXuat.dc.html": {
+   "expand": "fill",
+   "h": 2140,
+   "title": "Trạng thái: Xuất kho mới",
+   "w": 1440,
+   "x": 3120,
+   "y": 174876
+  },
+  "StatesMobileNew.dc.html": {
+   "h": 900,
+   "title": "Trạng thái: điện thoại mới",
+   "w": 1440,
+   "x": 0,
+   "y": 177136
+  },
+  "StatesScan.dc.html": {
+   "expand": "fill",
+   "h": 1400,
+   "title": "Trạng thái khi quét mã",
+   "w": 1440,
+   "x": 1560,
+   "y": 177136
+  }
+ },
+ "createdOnFiles": {
+  "at": "2026-11-26T07:32:02Z",
+  "v": 1
+ },
+ "designSystems": [
+  {
+   "artifact": "https://claude.ai/artifact/QWDJ7DhGQZXtsrXV2R9yaz",
+   "copiedAt": "2026-11-26T07:32:02Z",
+   "namespace": "warestack",
+   "title": "WareStack",
+   "version": "1795669308-4f12"
+  }
+ ],
+ "launch": {
+  "view": "canvas"
+ },
+ "noteOrder": [
+  "t-land",
+  "t-auth",
+  "t-home",
+  "t-inv",
+  "t-in",
+  "t-out",
+  "t-tr",
+  "t-cnt",
+  "t-loc",
+  "t-sup",
+  "t-prod",
+  "t-cus",
+  "t-set",
+  "t-set2",
+  "t-prt",
+  "t-mob",
+  "t-lap",
+  "t-tabl",
+  "t-tabp",
+  "t-sta"
+ ],
+ "notes": {
+  "t-land": {
+   "kind": "title1",
+   "maxW": 8000,
+   "text": "1. Website giới thiệu: trang chủ, Vấn đề, Giải pháp, Đào tạo, Giá, Về chúng tôi, Liên hệ, Pháp lý, Bảo mật dữ liệu",
+   "w": 240,
+   "x": 0,
+   "y": 0
+  },
+  "t-auth": {
+   "kind": "title1",
+   "maxW": 8000,
+   "text": "2. Đăng nhập và bắt đầu",
+   "w": 240,
+   "x": 0,
+   "y": 73758
+  },
+  "t-home": {
+   "kind": "title1",
+   "maxW": 8000,
+   "text": "3. Tổng quan, cảnh báo, tìm kiếm",
+   "w": 240,
+   "x": 0,
+   "y": 76118
+  },
+  "t-inv": {
+   "kind": "title1",
+   "maxW": 8000,
+   "text": "4. Tồn kho",
+   "w": 240,
+   "x": 0,
+   "y": 80298
+  },
+  "t-in": {
+   "kind": "title1",
+   "maxW": 8000,
+   "text": "5. Nhập kho và mua hàng",
+   "w": 240,
+   "x": 0,
+   "y": 85198
+  },
+  "t-out": {
+   "kind": "title1",
+   "maxW": 8000,
+   "text": "6. Xuất kho, giao hàng, trả hàng",
+   "w": 240,
+   "x": 0,
+   "y": 94398
+  },
+  "t-tr": {
+   "kind": "title1",
+   "maxW": 8000,
+   "text": "7. Chuyển kho",
+   "w": 240,
+   "x": 0,
+   "y": 101058
+  },
+  "t-cnt": {
+   "kind": "title1",
+   "maxW": 8000,
+   "text": "8. Kiểm kê và điều chỉnh",
+   "w": 240,
+   "x": 0,
+   "y": 103658
+  },
+  "t-loc": {
+   "kind": "title1",
+   "maxW": 8000,
+   "text": "9. Kho và vị trí",
+   "w": 240,
+   "x": 0,
+   "y": 106818
+  },
+  "t-sup": {
+   "kind": "title1",
+   "maxW": 8000,
+   "text": "10. Nhà cung cấp",
+   "w": 240,
+   "x": 0,
+   "y": 111538
+  },
+  "t-prod": {
+   "kind": "title1",
+   "maxW": 8000,
+   "text": "11. Danh mục sản phẩm",
+   "w": 240,
+   "x": 0,
+   "y": 117578
+  },
+  "t-cus": {
+   "kind": "title1",
+   "maxW": 8000,
+   "text": "12. Khách hàng, công nợ, báo cáo",
+   "w": 240,
+   "x": 0,
+   "y": 127058
+  },
+  "t-set": {
+   "kind": "title1",
+   "maxW": 8000,
+   "text": "13. Cài đặt: người dùng và phân quyền",
+   "w": 240,
+   "x": 0,
+   "y": 130518
+  },
+  "t-set2": {
+   "kind": "title1",
+   "maxW": 8000,
+   "text": "14. Cài đặt: chính sách, kỳ, kho, công ty",
+   "w": 240,
+   "x": 0,
+   "y": 136388
+  },
+  "t-prt": {
+   "kind": "title1",
+   "maxW": 8000,
+   "text": "15. Bản in",
+   "w": 240,
+   "x": 0,
+   "y": 146838
+  },
+  "t-mob": {
+   "kind": "title1",
+   "maxW": 8000,
+   "text": "16. Điện thoại (390 px)",
+   "w": 240,
+   "x": 0,
+   "y": 151148
+  },
+  "t-lap": {
+   "kind": "title1",
+   "maxW": 8000,
+   "text": "17. Laptop (1280 px)",
+   "w": 240,
+   "x": 0,
+   "y": 154440
+  },
+  "t-tabl": {
+   "kind": "title1",
+   "maxW": 8000,
+   "text": "18. Máy tính bảng ngang (1024 px)",
+   "w": 240,
+   "x": 0,
+   "y": 157826
+  },
+  "t-tabp": {
+   "kind": "title1",
+   "maxW": 8000,
+   "text": "19. Máy tính bảng đứng (768 px)",
+   "w": 240,
+   "x": 0,
+   "y": 161391
+  },
+  "t-sta": {
+   "kind": "title1",
+   "maxW": 8000,
+   "text": "20. Chủ đề, trạng thái, lỗi",
+   "w": 240,
+   "x": 0,
+   "y": 165646
+  }
+ },
+ "order": [
+  "Landing.dc.html",
+  "LandingStates.dc.html",
+  "Problems.dc.html",
+  "Solutions.dc.html",
+  "About.dc.html",
+  "Pricing.dc.html",
+  "Contact.dc.html",
+  "Privacy.dc.html",
+  "Terms.dc.html",
+  "SecurityData.dc.html",
+  "ContactStates.dc.html",
+  "Training.dc.html",
+  "TrainingStart.dc.html",
+  "TrainingImport.dc.html",
+  "TrainingReceive.dc.html",
+  "TrainingPutaway.dc.html",
+  "TrainingPick.dc.html",
+  "TrainingDeliver.dc.html",
+  "TrainingCount.dc.html",
+  "TrainingApprove.dc.html",
+  "LandingTabletL.dc.html",
+  "LandingTabletP.dc.html",
+  "ProblemsTabletP.dc.html",
+  "SolutionsTabletP.dc.html",
+  "AboutTabletP.dc.html",
+  "PricingTabletP.dc.html",
+  "ContactTabletP.dc.html",
+  "PrivacyTabletP.dc.html",
+  "TermsTabletP.dc.html",
+  "SecurityDataTabletP.dc.html",
+  "TrainingTabletP.dc.html",
+  "TrainingReceiveTabletP.dc.html",
+  "LandingMobile.dc.html",
+  "ProblemsMobile.dc.html",
+  "SolutionsMobile.dc.html",
+  "AboutMobile.dc.html",
+  "PricingMobile.dc.html",
+  "ContactMobile.dc.html",
+  "PrivacyMobile.dc.html",
+  "TermsMobile.dc.html",
+  "SecurityDataMobile.dc.html",
+  "TrainingMobile.dc.html",
+  "TrainingReceiveMobile.dc.html",
+  "Login.dc.html",
+  "Register.dc.html",
+  "VerifyEmail.dc.html",
+  "ForgotPassword.dc.html",
+  "Onboarding.dc.html",
+  "Main.dc.html",
+  "MainAll.dc.html",
+  "DirectorDash.dc.html",
+  "AccountantDash.dc.html",
+  "Alerts.dc.html",
+  "NotifCenter.dc.html",
+  "Search.dc.html",
+  "Inventory.dc.html",
+  "InventoryAll.dc.html",
+  "StockCard.dc.html",
+  "LotDetail.dc.html",
+  "QualityHold.dc.html",
+  "Reorder.dc.html",
+  "UnitConvert.dc.html",
+  "Allocation.dc.html",
+  "ZoneConditions.dc.html",
+  "TempMonitor.dc.html",
+  "ShiftHandover.dc.html",
+  "LocationMove.dc.html",
+  "Orders.dc.html",
+  "OrderDetail.dc.html",
+  "DocForm.dc.html",
+  "ClosePO.dc.html",
+  "ReceiptList.dc.html",
+  "Receipt.dc.html",
+  "ReceiptCreate.dc.html",
+  "ReceiptOther.dc.html",
+  "OpeningStock.dc.html",
+  "OpeningStockCheck.dc.html",
+  "OpeningStockDone.dc.html",
+  "StatesOpeningStock.dc.html",
+  "Putaway.dc.html",
+  "SupplierReturnList.dc.html",
+  "SupplierReturn.dc.html",
+  "SupplierSend.dc.html",
+  "SalesOrders.dc.html",
+  "SalesOrderDetail.dc.html",
+  "SalesOrderForm.dc.html",
+  "SalesOrderCancel.dc.html",
+  "PickWaveList.dc.html",
+  "PickWave.dc.html",
+  "PackingList.dc.html",
+  "Packing.dc.html",
+  "PackingMulti.dc.html",
+  "Delivery.dc.html",
+  "Outbound.dc.html",
+  "OutboundDetail.dc.html",
+  "OutboundOther.dc.html",
+  "ReturnList.dc.html",
+  "Returns.dc.html",
+  "Transfer.dc.html",
+  "TransferCreate.dc.html",
+  "TransferDetail.dc.html",
+  "TransferSend.dc.html",
+  "TransferReceive.dc.html",
+  "TransferVariance.dc.html",
+  "CountCreate.dc.html",
+  "CountReview.dc.html",
+  "Adjustment.dc.html",
+  "Disposal.dc.html",
+  "Reverse.dc.html",
+  "Locations.dc.html",
+  "LocationsEmpty.dc.html",
+  "LocationAdd.dc.html",
+  "LocationBulk.dc.html",
+  "LocationDetail.dc.html",
+  "LocationEdit.dc.html",
+  "LocationStructure.dc.html",
+  "LocationTemplateFloor.dc.html",
+  "LocationsFloor.dc.html",
+  "Suppliers.dc.html",
+  "SupplierForm.dc.html",
+  "SupplierDetail.dc.html",
+  "SupplierDetailOrders.dc.html",
+  "SupplierDetailReceipts.dc.html",
+  "SupplierDetailDebt.dc.html",
+  "SupplierPrices.dc.html",
+  "SupplierScore.dc.html",
+  "SupplierImport.dc.html",
+  "SupplierStop.dc.html",
+  "Products.dc.html",
+  "ProductsSelected.dc.html",
+  "ProductForm.dc.html",
+  "ProductDetail.dc.html",
+  "ProductStock.dc.html",
+  "ProductSuppliers.dc.html",
+  "ProductHistory.dc.html",
+  "ProductEdit.dc.html",
+  "ProductStop.dc.html",
+  "ProductCategories.dc.html",
+  "ProductCategoryForm.dc.html",
+  "ProductCategoryStop.dc.html",
+  "ProductUnits.dc.html",
+  "ProductUnitForm.dc.html",
+  "ProductUnitStop.dc.html",
+  "ImportExcel.dc.html",
+  "ImportExcelUpdate.dc.html",
+  "Customers.dc.html",
+  "Debts.dc.html",
+  "Report.dc.html",
+  "ReportValue.dc.html",
+  "ReportLow.dc.html",
+  "ReportExpiry.dc.html",
+  "ReportAging.dc.html",
+  "ReportLoss.dc.html",
+  "Productivity.dc.html",
+  "Users.dc.html",
+  "UserEdit.dc.html",
+  "UserLock.dc.html",
+  "InviteDrawer.dc.html",
+  "Permissions.dc.html",
+  "RoleForm.dc.html",
+  "RoleMenus.dc.html",
+  "Security.dc.html",
+  "TwoFactorSetup.dc.html",
+  "AuditLog.dc.html",
+  "PolicySettings.dc.html",
+  "PolicyConfirm.dc.html",
+  "ApprovalPolicy.dc.html",
+  "ApprovalPolicyEdit.dc.html",
+  "PeriodLock.dc.html",
+  "PeriodLockReady.dc.html",
+  "PeriodLockConfirm.dc.html",
+  "PeriodUnlock.dc.html",
+  "Warehouses.dc.html",
+  "WarehouseForm.dc.html",
+  "WarehouseStop.dc.html",
+  "CompanySettings.dc.html",
+  "EInvoice.dc.html",
+  "Billing.dc.html",
+  "Notifications.dc.html",
+  "Profile.dc.html",
+  "PrintCenter.dc.html",
+  "PrintPick.dc.html",
+  "PrintDelivery.dc.html",
+  "PrintCount.dc.html",
+  "PrintLocationLabels.dc.html",
+  "PrintLotLabels.dc.html",
+  "PrintTransfer.dc.html",
+  "MobileTasks.dc.html",
+  "MobileScan.dc.html",
+  "MobileCamera.dc.html",
+  "MobileReceive.dc.html",
+  "MobilePutaway.dc.html",
+  "MobilePutawayFloor.dc.html",
+  "MobilePick.dc.html",
+  "MobilePickShort.dc.html",
+  "MobilePickWrongLot.dc.html",
+  "MobileDeliver.dc.html",
+  "MobileDeliverFail.dc.html",
+  "MobileOrders.dc.html",
+  "MobileReturn.dc.html",
+  "MobileMove.dc.html",
+  "MobileCount.dc.html",
+  "MobileAdjust.dc.html",
+  "MobileLot.dc.html",
+  "MobileStock.dc.html",
+  "MobileTemp.dc.html",
+  "MobileOpenBox.dc.html",
+  "MobileTransfer.dc.html",
+  "MobileTransferReceive.dc.html",
+  "MobileTransferVariance.dc.html",
+  "MobileApprove.dc.html",
+  "MobileOffline.dc.html",
+  "MobileProfile.dc.html",
+  "LaptopMain.dc.html",
+  "LaptopInventory.dc.html",
+  "LaptopOrders.dc.html",
+  "LaptopReceiptCreate.dc.html",
+  "LaptopUsers.dc.html",
+  "LaptopLocations.dc.html",
+  "LaptopOpeningStock.dc.html",
+  "LaptopOpeningStockCheck.dc.html",
+  "LaptopOpeningStockDone.dc.html",
+  "TabletPick.dc.html",
+  "TabletLMain.dc.html",
+  "TabletLInventory.dc.html",
+  "TabletLReceipt.dc.html",
+  "TabletLLocations.dc.html",
+  "TabletLOpeningStock.dc.html",
+  "TabletLOpeningStockCheck.dc.html",
+  "TabletLOpeningStockDone.dc.html",
+  "TabletPMain.dc.html",
+  "TabletPMenu.dc.html",
+  "TabletPInventory.dc.html",
+  "TabletPOrders.dc.html",
+  "TabletPUsers.dc.html",
+  "TabletPPrintPick.dc.html",
+  "TabletPPrintDelivery.dc.html",
+  "TabletPPrintLotLabels.dc.html",
+  "TabletPOpeningStock.dc.html",
+  "TabletPOpeningStockCheck.dc.html",
+  "TabletPOpeningStockDone.dc.html",
+  "Themes.dc.html",
+  "Error403.dc.html",
+  "Error404.dc.html",
+  "States.dc.html",
+  "StatesCatalog.dc.html",
+  "StatesLocations.dc.html",
+  "StatesLocations2.dc.html",
+  "StatesMove.dc.html",
+  "StatesNhapKho.dc.html",
+  "StatesOps.dc.html",
+  "StatesOutbound.dc.html",
+  "StatesPolicy.dc.html",
+  "StatesProduct.dc.html",
+  "StatesReports.dc.html",
+  "StatesSettings.dc.html",
+  "StatesSupplier.dc.html",
+  "StatesTransfer.dc.html",
+  "StatesXuat.dc.html",
+  "StatesMobileNew.dc.html",
+  "StatesScan.dc.html"
+ ],
+ "pages": [],
+ "title": "WareStack UI Redesign"
+}

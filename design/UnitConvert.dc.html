@@ -1,0 +1,42 @@
+<!doctype html>
+<html lang="vi">
+<head>
+<meta charset="utf-8">
+<title>Mở thùng, đổi đơn vị</title>
+<script src="./support.js"></script>
+<link rel="stylesheet" href="ds/warestack/tokens.css">
+<link rel="stylesheet" href="ds/warestack/components/bundle.css">
+<link rel="stylesheet" href="app.css">
+</head>
+<body>
+<x-dc>
+<helmet>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;600;700&display=swap">
+<style>body{margin:0}</style>
+</helmet>
+<div class="app">
+  <aside class="side">
+    <div class="logo"><i></i>WareStack</div>
+    <nav aria-label="Menu chính">
+      <ul class="nav"><li><a href="Main.dc.html"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 11 12 3l9 8v10h-6v-6H9v6H3z"/></svg>Tổng quan</a></li><li><a href="Alerts.dc.html"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3 2 20h20zM12 10v4m0 3v.01"/></svg>Việc cần xử lý<span class="nav-n" aria-label="7 việc chưa xử lý">7</span></a></li><li class="nav-h">Hằng ngày</li><li><a href="Orders.dc.html"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3v12m0 0-4-4m4 4 4-4M4 19h16"/></svg>Nhập kho</a></li><li><a href="Outbound.dc.html"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 15V3m0 0L8 7m4-4 4 4M4 19h16"/></svg>Xuất kho</a></li><li><a href="Transfer.dc.html"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 8h13m0 0-3-3m3 3-3 3M20 16H7m0 0 3-3m-3 3 3 3"/></svg>Chuyển kho</a></li><li><a href="CountCreate.dc.html"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9 4h6l1 2h3v14H5V6h3zM9 13l2 2 4-4"/></svg>Kiểm kê</a></li><li><a href="Inventory.dc.html" aria-current="page"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m3 7 9-4 9 4-9 4zM3 7v10l9 4 9-4V7"/></svg>Tồn kho</a></li><li class="nav-h">Kho</li><li><a href="Locations.dc.html"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 21s7-6 7-11a7 7 0 0 0-14 0c0 5 7 11 7 11zM12 12a2 2 0 1 0 0-4 2 2 0 0 0 0 4z"/></svg>Kho và vị trí</a></li><li><a href="ShiftHandover.dc.html"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 7v5l3 2M21 12a9 9 0 1 1-3-6.7M21 4v5h-5"/></svg>Bàn giao ca</a></li><li class="nav-h">Đối tác</li><li><a href="Suppliers.dc.html"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 17V7h11v10M14 10h4l3 3v4h-7M7 20a1.5 1.5 0 1 0 0-3 1.5 1.5 0 0 0 0 3zM17 20a1.5 1.5 0 1 0 0-3 1.5 1.5 0 0 0 0 3z"/></svg>Nhà cung cấp</a></li><li><a href="Customers.dc.html"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M16 11a3 3 0 1 0 0-6 3 3 0 0 0 0 6zM8 12a3 3 0 1 0 0-6 3 3 0 0 0 0 6zM2 20c0-3 3-5 6-5s6 2 6 5M14 15c3 0 8 1 8 5"/></svg>Khách hàng</a></li><li class="nav-h">Quản lý</li><li><a href="Products.dc.html"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 4h11a3 3 0 0 1 3 3v13H8a3 3 0 0 1-3-3zM5 17a3 3 0 0 1 3-3h11"/></svg>Danh mục</a></li><li><a href="Report.dc.html"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20V10m6 10V4m6 16v-7m4 7H2"/></svg>Báo cáo</a></li></ul>
+    </nav>
+    <ul class="nav push"><li><a href="Profile.dc.html"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="3"/><path d="M12 2v3m0 14v3M2 12h3m14 0h3M5 5l2 2m10 10 2 2M19 5l-2 2M7 17l-2 2"/></svg>Cài đặt</a></li></ul>
+  </aside>
+  <div class="main">
+    <header class="topbar">
+      <span class="select">Kho Bình Dương<svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg></span>
+      <a class="search" href="Search.dc.html"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m20 20-4-4"/></svg>Tìm SKU, số chứng từ, lô<kbd>Ctrl K</kbd></a>
+      <a class="iconbtn" href="NotifCenter.dc.html" aria-label="Thông báo, 7 chưa đọc"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 9a6 6 0 0 1 12 0c0 6 2 7 2 7H4s2-1 2-7M10 20a2 2 0 0 0 4 0"/></svg><b>7</b></a>
+      <div class="user"><span class="avatar" aria-hidden="true">LK</span><div><strong>Lê Minh Khoa</strong><br><span class="ws-muted">Quản lý kho</span></div></div>
+    </header>
+    <main class="content"><div class="page-h"><div><h1>Mở thùng, đổi đơn vị</h1><p>Tách hàng nguyên thùng thành hộp lẻ, hoặc gộp ngược lại. Lô, hạn dùng và giá vốn giữ nguyên.</p></div><div class="toolbar"><a class="ws-btn" data-variant="ghost" href="Inventory.dc.html">Hủy</a><a class="ws-btn" href="Inventory.dc.html">Xác nhận mở thùng</a></div></div><div class="x-split"><div class="x-main"><section class="card"><h2>Hàng cần đổi</h2><p class="sub">Chọn lô và vị trí. Hệ thống chỉ cho đổi khi Danh mục đã khai báo quy đổi.</p><div class="row2"><div class="field" ><label>Sản phẩm · Lô</label><input class="input" value="SKU-0412 · Sữa tươi tiệt trùng 1L · L2406A" /></div><div class="field" ><label>Vị trí</label><input class="input" value="A1-02-3" /></div></div><div class="notice" style="background:var(--info-bg);color:var(--info-fg)"><span>Hạn dùng 12/03/2027 chuyển sang hộp lẻ. FEFO vẫn tính theo hạn này.</span></div></section><section class="card"><h2>Hướng đổi</h2><label class="x-opt" aria-checked="true"><input type="radio" name="dir" checked><span><strong>Mở thùng: thùng → hộp</strong><br><span class="ws-muted">Giảm thùng, tăng hộp lẻ tại cùng vị trí.</span></span></label><label class="x-opt" aria-checked="false"><input type="radio" name="dir"><span><strong>Gộp lại: hộp → thùng</strong><br><span class="ws-muted">Chỉ gộp khi đủ 12 hộp cùng lô. Hộp lẻ thừa giữ nguyên.</span></span></label><div class="row2" style="margin-top:var(--space-3)"><div class="field" ><label>Số thùng mở</label><input class="input" value="2" /></div><div class="field" ><label>Quy đổi</label><input class="input" value="1 thùng = 12 hộp 1L" /></div></div><span class="hint">Quy đổi khai báo trong <a href="ProductDetail.dc.html" style="color:var(--accent-text);font-weight:600">hồ sơ sản phẩm</a>. Kết quả: <strong>24 hộp</strong>.</span></section><section class="card"><h2>Lý do</h2><div class="field"><label>Lý do (bắt buộc)</label><span class="select" style="justify-content:space-between;font-weight:400">Bán lẻ cho khách mua dưới 1 thùng<svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg></span></div><div class="field" ><label>Ghi chú</label><input class="input" value="Đại lý Thành Công đặt 18 hộp" /></div></section></div><aside class="x-aside"><section class="card"><h2>Tồn sau khi đổi</h2><div class="ws-table-wrap"><table class="ws-table" data-density="standard"><thead><tr><th>Đơn vị</th><th class="num">Trước</th><th class="num">Sau</th></tr></thead><tbody><tr><td>Thùng</td><td class="num">1.040</td><td class="num"><strong>1.038</strong></td></tr><tr><td>Hộp 1L</td><td class="num">0</td><td class="num"><strong>24</strong></td></tr><tr><td>Tổng quy đổi (Hộp)</td><td class="num">12.480</td><td class="num"><strong>12.480</strong></td></tr></tbody></table></div><p class="ws-muted" style="margin:var(--space-2) 0 0">Mỗi đơn vị có dòng tồn riêng, tổng quy đổi của lô không đổi (1 Thùng = 12 Hộp). Giá vốn: 312.000 ₫ mỗi thùng chia thành 26.000 ₫ mỗi hộp. Tổng giá trị tồn không đổi. Người không có quyền xem giá vốn không thấy dòng này.</p></section><section class="card"><h2>Cách ghi sổ</h2><ul class="x-tree"><li>Xuất 2 thùng khỏi L2406A</li><li>Nhập 24 hộp vào L2406A, cùng vị trí</li><li>Hai dòng liên kết cùng một phiếu</li><li class="ws-muted">Muốn quay lại: tạo phiếu gộp, không sửa phiếu cũ</li></ul></section><div class="notice" style="background:var(--info-bg);color:var(--info-fg)"><span>Phiếu đổi đơn vị không cần duyệt vì tổng giá trị tồn không đổi. Quản lý kho và Thủ kho được dùng.</span></div></aside></div></main>
+  </div>
+</div>
+</x-dc>
+<script type="text/x-dc" data-dc-script data-props='{"$preview":{"width":1440,"height":800}}'>
+class Component extends DCLogic {
+  renderVals() { return {}; }
+}
+</script>
+</body>
+</html>

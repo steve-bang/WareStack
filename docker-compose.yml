@@ -1,0 +1,13 @@
+services:
+  warestack:
+    build: .
+    ports: ["3000:3000"]
+    environment:
+      SESSION_SECRET: ${SESSION_SECRET:?đặt SESSION_SECRET (ít nhất 32 ký tự) trong .env}
+      NEXT_PUBLIC_SITE_URL: ${NEXT_PUBLIC_SITE_URL:-http://localhost:3000}
+      # Demo qua HTTP thuần (chưa có HTTPS): bỏ comment dòng dưới
+      # INSECURE_COOKIES: "1"
+    volumes: ["warestack-data:/data"]
+    restart: unless-stopped
+volumes:
+  warestack-data:

@@ -1,0 +1,295 @@
+<!doctype html>
+<html lang="vi">
+<head>
+<meta charset="utf-8">
+<title>Trang Giá (tablet đứng)</title>
+<script src="./support.js"></script>
+<link rel="stylesheet" href="ds/warestack/tokens.css">
+<link rel="stylesheet" href="ds/warestack/components/bundle.css">
+<link rel="stylesheet" href="app.css">
+</head>
+<body>
+<x-dc>
+<helmet>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;600;700&display=swap">
+<style>
+body{margin:0}
+.lp{font-family:var(--font-sans);color:var(--ink);background:var(--surface-100);font-size:16px;line-height:26px}
+.lp *{box-sizing:border-box}
+.lp a:not(.ws-btn){color:inherit}
+.lp .l-w{max-width:1200px;margin:0 auto;padding:0 32px}
+.lp-nav{position:sticky;top:0;z-index:5;background:var(--surface-100);border-bottom:1px solid var(--border)}
+.lp-nav .l-w{display:flex;align-items:center;gap:24px;height:64px}
+.lp-nav .l-links{display:flex;gap:2px;margin-left:8px;flex:1}
+.lp-nav .l-links a{white-space:nowrap;padding:8px 10px;border-radius:6px;text-decoration:none;color:var(--ink-muted);font-weight:600;font-size:15px}
+.lp-nav .l-links a:hover{color:var(--ink);background:var(--surface-300)}
+.lp-nav .toolbar{flex:none}.lp-nav .toolbar .ws-btn{white-space:nowrap}@media (min-width:1101px) and (max-width:1220px){.lp-nav .l-w{gap:12px}.lp-nav .l-links a{padding:8px 4px;font-size:14px}.lp-nav .l-links{margin-left:0}.lp-nav .toolbar{gap:6px}}
+
+.lp-nav .toolbar{display:flex;gap:8px}
+.lp h1,.lp h2,.lp h3{margin:0}
+.lp-hero{padding:72px 0 88px}
+.lp-hero .l-w{display:grid;grid-template-columns:minmax(0,.9fr) minmax(0,1.2fr);gap:48px;align-items:center}
+.lp-hero h1{font:700 48px/58px var(--font-sans);letter-spacing:-.01em;max-width:560px}
+.lp-hero .l-sub{margin:20px 0 28px;font-size:18px;line-height:30px;color:var(--ink-muted);max-width:520px}
+.lp-hero .l-note{margin:16px 0 0;color:var(--ink-muted);font-size:14px;line-height:22px}
+.lp-hero .toolbar{display:flex;flex-wrap:wrap;gap:12px}
+.l-vis{position:relative;padding-bottom:176px}
+.l-vis .l-panel{background:var(--surface-200);border:1px solid var(--border);border-radius:12px;box-shadow:var(--shadow-raised);overflow:hidden}
+.l-vis .l-panel-h{display:flex;justify-content:space-between;align-items:center;gap:12px;padding:14px 16px;border-bottom:1px solid var(--border);font-weight:600}
+.l-vis .l-panel-h span{color:var(--ink-muted);font-weight:400;font-size:14px}
+.l-vis .ws-table-wrap{border:0;border-radius:0}
+.l-vis .ws-table th,.l-vis .ws-table td{padding-left:12px;padding-right:12px}
+.l-vis .l-pick{position:absolute;right:-12px;bottom:0;width:300px;background:var(--brand);color:#fff;border-radius:12px;padding:16px;box-shadow:var(--shadow-raised)}
+.l-vis .l-pick b{display:block;font-size:15px}
+.l-vis .l-pick span{display:block;margin-top:4px;color:#cfe0f1;font-size:14px;line-height:22px}
+.l-vis .l-pick i{font-style:normal;color:var(--accent);font-weight:600;font-size:13px;display:block;margin-bottom:6px}
+.l-sec{padding:88px 0;border-top:1px solid var(--border)}
+.l-sec.alt{background:var(--surface-200)}
+.l-sec h2{font:700 34px/44px var(--font-sans);letter-spacing:-.005em;max-width:640px}
+.l-sec .l-lead{margin:12px 0 0;color:var(--ink-muted);font-size:18px;line-height:30px;max-width:620px}
+.l-pains{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:16px;margin-top:40px}
+.l-pain{background:var(--surface-200);border:1px solid var(--border);border-radius:10px;padding:20px}
+.l-pain q{display:block;font-weight:600;font-size:17px;line-height:26px;quotes:"“" "”"}
+.l-pain p{margin:10px 0 0;color:var(--ink-muted);font-size:14px;line-height:22px}
+.l-feat{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:64px;align-items:center;padding:56px 0}
+.l-feat+.l-feat{border-top:1px solid var(--border)}
+.l-feat.rev .l-txt{order:2}
+.l-feat h3{font:700 26px/36px var(--font-sans);max-width:440px}
+.l-feat p{margin:12px 0 0;color:var(--ink-muted);max-width:460px}
+.l-feat ul{margin:16px 0 0;padding:0;list-style:none;display:grid;gap:8px;max-width:460px}
+.l-feat li{display:flex;gap:10px;align-items:flex-start}
+.l-feat li:before{content:"✓";color:var(--accent-text);font-weight:700;flex:none}
+.l-mock{background:var(--surface-200);border:1px solid var(--border);border-radius:12px;box-shadow:var(--shadow-raised);padding:20px;display:grid;gap:12px}
+.l-mock .l-row{display:flex;justify-content:space-between;align-items:center;gap:12px;padding:12px 14px;border:1px solid var(--border);border-radius:8px;background:var(--surface-100)}
+.l-mock .l-row.on{border-color:var(--accent-text);background:var(--selection)}
+.l-mock .l-t{font-weight:600}
+.l-mock .l-m{color:var(--ink-muted);font-size:14px;line-height:22px}
+.l-mock .l-h{font-weight:600;font-size:14px;color:var(--ink-muted)}
+.l-phone{width:260px;margin:0 auto;border:8px solid var(--brand);border-radius:32px;background:var(--surface-100);padding:16px;display:grid;gap:12px;box-shadow:var(--shadow-raised)}
+.l-phone .l-bar{height:6px;width:48px;background:var(--border);border-radius:3px;margin:0 auto}
+.l-phone .l-scan{height:96px;border-radius:12px;background:var(--brand);color:#fff;display:grid;place-items:start center;padding-top:18px;font-weight:600;position:relative}
+.l-phone .l-scan:after{content:"";position:absolute;left:16px;right:16px;top:68%;height:2px;background:var(--accent)}
+.l-phone .l-it{padding:12px;border:1px solid var(--border);border-radius:10px;background:var(--surface-200)}
+.l-phone .l-it b{display:block}
+.l-phone .l-it span{color:var(--ink-muted);font-size:14px}
+.l-phone .l-go{height:48px;border-radius:10px;background:var(--action);color:var(--on-action);display:grid;place-items:center;font-weight:600}
+.l-tabs{margin-top:40px}
+.l-tabs input{position:absolute;opacity:0;pointer-events:none}
+.l-tabs .l-tl{display:flex;gap:8px;flex-wrap:wrap}
+.l-tabs label{padding:10px 18px;border:1px solid var(--border);border-radius:999px;font-weight:600;cursor:pointer;background:var(--surface-100)}
+.l-tabs input:focus-visible+label{outline:3px solid var(--focus);outline-offset:2px}
+.l-tabs input:checked+label{background:var(--action);color:var(--on-action);border-color:var(--action)}
+.l-tabs .l-pn{display:none;margin-top:24px;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px}
+#d1:checked~.l-p1,#d2:checked~.l-p2,#d3:checked~.l-p3{display:grid}
+.l-tabs .l-pn>div{background:var(--surface-200);border:1px solid var(--border);border-radius:10px;padding:20px}
+.l-tabs .l-pn b{display:block;color:var(--accent-text);font-size:14px;margin-bottom:6px}
+.l-tabs .l-pn p{margin:0}
+.l-tabs .l-tl{position:relative}
+.l-steps{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px;margin-top:40px;counter-reset:s;padding:0;list-style:none}
+.l-steps li{counter-increment:s;background:var(--surface-100);border:1px solid var(--border);border-radius:10px;padding:24px}
+.l-steps li:before{content:counter(s);display:grid;place-items:center;width:32px;height:32px;border-radius:50%;background:var(--brand);color:#fff;font-weight:700;margin-bottom:14px}
+.l-steps b{display:block;font-size:18px}
+.l-steps p{margin:8px 0 0;color:var(--ink-muted)}
+.l-cmp{margin-top:40px;border:1px solid var(--border);border-radius:10px;overflow:hidden;background:var(--surface-200)}
+.l-cmp .l-r{display:grid;grid-template-columns:1.1fr 1fr 1.3fr;gap:0}
+.l-cmp .l-r>div{padding:14px 18px;border-top:1px solid var(--border)}
+.l-cmp .l-r:first-child>div{border-top:0;font-weight:700;background:var(--surface-300)}
+.l-cmp .l-r>div:first-child{font-weight:600}
+.l-cmp .l-no{color:var(--ink-muted)}
+.l-cmp .l-no:before{content:"✕ ";color:var(--danger-fg);font-weight:700}
+.l-cmp .l-yes:before{content:"✓ ";color:var(--accent-text);font-weight:700}
+.l-price{margin-top:40px;display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:32px;align-items:start}
+.l-pbox{background:var(--surface-200);border:1px solid var(--border);border-radius:12px;padding:28px;box-shadow:var(--shadow-raised)}
+.l-pbox .l-amt{font:700 40px/48px var(--font-sans)}
+.l-pbox .l-amt small{font:400 16px/24px var(--font-sans);color:var(--ink-muted)}
+.l-pbox ul{list-style:none;padding:0;margin:20px 0;display:grid;gap:10px}
+.l-pbox li:before{content:"✓ ";color:var(--accent-text);font-weight:700}
+.l-pside{display:grid;gap:16px}
+.l-pside .card{padding:20px}
+.l-faq{margin-top:32px;max-width:760px;border-top:1px solid var(--border)}
+.l-faq details{border-bottom:1px solid var(--border);padding:18px 0}
+.l-faq summary{cursor:pointer;font-weight:600;font-size:17px;list-style:none;display:flex;justify-content:space-between;gap:16px}
+.l-faq summary::-webkit-details-marker{display:none}
+.l-faq summary:after{content:"+";font-size:22px;line-height:24px;color:var(--ink-muted)}
+.l-faq details[open] summary:after{content:"–"}
+.l-faq p{margin:10px 0 0;color:var(--ink-muted);max-width:660px}
+.lp-cta{background:var(--brand);color:#fff;padding:88px 0}
+.lp-cta .l-w{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,440px);gap:64px;align-items:center}
+.lp-cta h2{font:700 38px/48px var(--font-sans);max-width:520px}
+.lp-cta p{margin:14px 0 0;color:#cfe0f1;font-size:18px;line-height:30px;max-width:480px}
+.l-form{background:var(--surface-200);color:var(--ink);border-radius:12px;padding:28px;display:grid;gap:16px}
+.l-form label{display:grid;gap:6px;font-weight:600;font-size:14px}
+.l-form .ws-input{width:100%;min-height:44px;padding:0 12px;border:1px solid var(--border-strong);border-radius:8px;background:var(--surface-200);color:var(--ink);font:400 16px/24px var(--font-sans)}
+.l-form .l-hint{font-weight:400;color:var(--ink-muted)}
+.l-form .l-two{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+.l-form .l-fine{margin:0;color:var(--ink-muted);font-size:13px;line-height:20px}
+.lp-foot{padding:32px 0;color:var(--ink-muted);font-size:14px}
+.lp-foot .l-w{display:flex;justify-content:space-between;flex-wrap:wrap;gap:12px}
+@media (max-width:1100px){
+ .lp-hero h1{font-size:44px;line-height:54px}
+ .lp-hero .l-w{gap:32px}
+ .l-vis .l-pick{right:0}
+ .l-pains{grid-template-columns:repeat(2,minmax(0,1fr))}
+ .l-feat{gap:40px}
+ .lp-cta .l-w{gap:40px}
+}
+@media (max-width:860px){
+ .lp .l-w{padding:0 24px}
+ .lp-nav .l-links{display:none}
+ .lp-nav .l-w{justify-content:space-between}
+ .lp-hero{padding:48px 0 56px}
+ .lp-hero .l-w{grid-template-columns:minmax(0,1fr)}
+ .lp-hero h1{font-size:38px;line-height:48px}
+ .l-sec{padding:64px 0}
+ .l-sec h2{font-size:30px;line-height:40px}
+ .l-feat,.l-feat.rev{grid-template-columns:minmax(0,1fr);gap:28px;padding:40px 0}
+ .l-feat.rev .l-txt{order:0}
+ .l-tabs .l-pn,.l-steps{grid-template-columns:minmax(0,1fr)}
+ .l-price{grid-template-columns:minmax(0,1fr)}
+ .lp-cta{padding:64px 0}
+ .lp-cta .l-w{grid-template-columns:minmax(0,1fr)}
+}
+@media (max-width:560px){
+ .lp .l-w{padding:0 16px}
+ .lp-nav .l-w{height:56px}
+ .lp-nav .toolbar a[data-variant="ghost"]{display:none}
+ .lp-hero h1{font-size:32px;line-height:40px}
+ .lp-hero .l-sub{font-size:16px;line-height:26px}
+ .lp-hero .toolbar .ws-btn{width:100%}
+ .l-vis{padding-bottom:0}
+ .l-vis .ws-table th,.l-vis .ws-table td{padding-left:8px;padding-right:8px}
+ .l-vis .ws-table th:nth-child(2),.l-vis .ws-table td:nth-child(2),.l-vis .ws-table th:nth-child(4),.l-vis .ws-table td:nth-child(4),.l-panel-h span{display:none}
+ .l-vis .l-pick{position:static;width:auto;margin-top:12px}
+ .l-pains{grid-template-columns:minmax(0,1fr)}
+ .l-sec h2,.lp-cta h2{font-size:26px;line-height:34px}
+ .l-cmp .l-r{grid-template-columns:minmax(0,1fr) minmax(0,1fr)}
+ .l-cmp .l-r>div:first-child{grid-column:1/-1;background:var(--surface-300);border-top:1px solid var(--border)}
+ .l-cmp .l-r:first-child{display:none}
+ .l-cmp .l-r>div.no:before{content:"Excel: ✕ "}
+ .l-cmp .l-r>div.yes:before{content:"WareStack: ✓ "}
+ .l-form .l-two{grid-template-columns:minmax(0,1fr)}
+ .l-pbox .l-amt{font-size:32px;line-height:40px}
+ .lp-foot .l-w{flex-direction:column}
+}
+
+.l-ph{padding:72px 0 56px}
+.l-ph h1{font:700 44px/54px var(--font-sans);letter-spacing:-.01em;max-width:760px}
+.l-ph .l-sub{margin:20px 0 0;font-size:18px;line-height:30px;color:var(--ink-muted);max-width:640px}
+.l-chips{display:flex;flex-wrap:wrap;gap:8px;margin-top:28px}
+.l-chips a{padding:10px 16px;border:1px solid var(--border);border-radius:999px;background:var(--surface-200);text-decoration:none;font-weight:600;font-size:15px}
+.l-chips a:hover{border-color:var(--border-strong)}
+.l-prob{padding:72px 0;border-top:1px solid var(--border)}
+.l-prob.l-alt{background:var(--surface-200)}
+.l-prob .l-grid{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:64px;align-items:start}
+.l-prob h2{font:700 32px/42px var(--font-sans);max-width:520px}
+.l-prob .l-story{margin:14px 0 0;font-size:18px;line-height:30px;max-width:520px}
+.l-blk{margin-top:28px;max-width:520px}
+.l-blk h3{font:700 15px/22px var(--font-sans);color:var(--ink-muted);margin:0 0 8px}
+.l-blk ul{margin:0;padding:0 0 0 20px;display:grid;gap:6px}
+.l-fix{margin-top:28px;max-width:520px;padding:18px 20px;border-left:4px solid var(--accent);background:var(--selection);border-radius:0 8px 8px 0}
+.l-fix h3{font:700 15px/22px var(--font-sans);color:var(--accent-text);margin:0 0 6px}
+.l-fix p{margin:0}
+.l-viz{position:sticky;top:96px;background:var(--surface-100);border:1px solid var(--border);border-radius:12px;box-shadow:var(--shadow-raised);padding:20px;display:grid;gap:12px}
+.l-prob.l-alt .l-viz{background:var(--surface-100)}
+.l-viz .l-mh{font-weight:600;font-size:14px;color:var(--ink-muted)}
+.l-nums{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px}
+.l-nums>div{border:1px solid var(--border);border-radius:8px;padding:12px;background:var(--surface-200)}
+.l-nums small{display:block;color:var(--ink-muted);font-size:13px;line-height:18px}
+.l-nums b{font:700 26px/34px var(--font-sans)}
+.l-nums .l-neg b{color:var(--danger-fg)}
+.l-vr{display:flex;justify-content:space-between;align-items:center;gap:12px;padding:12px 14px;border:1px solid var(--border);border-radius:8px;background:var(--surface-200)}
+.l-vr.l-on{border-color:var(--accent-text);background:var(--selection)}
+.l-vr .l-mt{font-weight:600}
+.l-vr .l-mm{color:var(--ink-muted);font-size:14px;line-height:22px}
+.l-check{padding:80px 0;border-top:1px solid var(--border)}
+.l-check h2{font:700 32px/42px var(--font-sans);max-width:620px}
+.l-ck{margin:32px 0 0;padding:0;list-style:none;max-width:720px;border-top:1px solid var(--border)}
+.l-ck li{border-bottom:1px solid var(--border)}
+.l-ck label{display:flex;gap:14px;align-items:center;padding:16px 4px;cursor:pointer;font-size:17px}
+.l-ck input{width:22px;height:22px;accent-color:var(--action);flex:none}
+.l-res{margin-top:24px;max-width:720px;padding:20px;border:1px solid var(--border);border-radius:10px;background:var(--surface-200)}
+.l-res b{display:block;margin-bottom:4px}
+@media (max-width:1100px){.l-prob .l-grid{gap:40px}}
+@media (max-width:860px){
+ .l-ph{padding:48px 0 32px}.l-ph h1{font-size:34px;line-height:44px}
+ .l-prob{padding:56px 0}
+ .l-prob .l-grid{grid-template-columns:minmax(0,1fr);gap:28px}
+ .l-viz{position:static}
+ .l-prob h2,.l-check h2{font-size:28px;line-height:38px}
+}
+@media (max-width:560px){
+ .l-ph h1{font-size:28px;line-height:36px}
+ .l-nums{grid-template-columns:minmax(0,1fr)}
+ .l-nums>div{display:flex;justify-content:space-between;align-items:center}
+ .l-prob h2,.l-check h2{font-size:24px;line-height:32px}
+}
+
+.l-pc{padding:72px 0;border-top:1px solid var(--border)}
+.l-pc.alt{background:var(--surface-200)}
+.l-pc h2{font:700 32px/42px var(--font-sans);max-width:640px}
+.l-pc .l-lead{margin:12px 0 0;color:var(--ink-muted);font-size:18px;line-height:30px;max-width:620px}
+.l-plans{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:20px;margin-top:40px;align-items:stretch}
+.l-plan{background:var(--surface-200);border:1px solid var(--border);border-radius:12px;padding:28px;display:flex;flex-direction:column;gap:16px}
+.l-plan.l-main{border:2px solid var(--brand);box-shadow:var(--shadow-raised)}
+.l-plan h3{font:700 22px/30px var(--font-sans)}
+.l-plan .l-for{margin:0;color:var(--ink-muted);font-size:15px;line-height:24px}
+.l-amt{font:700 40px/48px var(--font-sans)}
+.l-amt small{font:400 16px/24px var(--font-sans);color:var(--ink-muted)}
+.l-amt.l-q{font-size:28px;line-height:40px}
+.l-lim{list-style:none;margin:0;padding:16px 0 0;border-top:1px solid var(--border);display:grid;gap:10px}
+.l-lim li{display:flex;justify-content:space-between;gap:12px}
+.l-lim b{font-weight:600}
+.l-plan .ws-btn{margin-top:auto;align-self:flex-start}
+.l-more{margin-top:20px;border:1px dashed var(--border-strong);border-radius:12px;padding:20px 24px;display:flex;justify-content:space-between;align-items:center;gap:16px;flex-wrap:wrap;background:var(--surface-100)}
+.l-more b{display:block}
+.l-more span{color:var(--ink-muted)}
+.l-all{list-style:none;margin:32px 0 0;padding:0;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px 48px;max-width:860px}
+.l-all li{display:flex;gap:10px;align-items:flex-start}
+.l-all li:before{content:"✓";color:var(--accent-text);font-weight:700;flex:none}
+.l-how3{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px;margin-top:36px}
+.l-how3>div{border:1px solid var(--border);border-radius:10px;padding:22px;background:var(--surface-100)}
+.l-how3 h3{font:700 18px/26px var(--font-sans)}
+.l-how3 p{margin:8px 0 0;color:var(--ink-muted);font-size:15px;line-height:24px}
+.l-offer{margin-top:32px;padding:24px 28px;border-radius:12px;background:var(--brand);color:#fff;display:grid;gap:6px;max-width:860px}
+.l-offer b{font-size:19px}
+.l-offer span{color:#cfe0f1}
+.l-qa{margin:32px 0 0;max-width:760px;border-top:1px solid var(--border)}
+.l-qa details{border-bottom:1px solid var(--border);padding:16px 4px}
+.l-qa summary{cursor:pointer;font-weight:600;font-size:17px}
+.l-qa p{margin:10px 0 0;color:var(--ink-muted)}
+.l-ph-note{margin-top:20px;max-width:760px;padding:12px 16px;border-radius:8px;background:var(--surface-300);font-size:14px;line-height:22px;color:var(--ink-muted)}
+@media (max-width:1100px){.l-how3{grid-template-columns:minmax(0,1fr)}}
+@media (max-width:860px){.l-pc{padding:56px 0}.l-pc h2{font-size:28px;line-height:38px}.l-plans,.l-all{grid-template-columns:minmax(0,1fr)}.l-all{gap:12px}}
+@media (max-width:560px){.l-pc h2{font-size:24px;line-height:32px}.l-plan{padding:22px}.l-amt{font-size:34px;line-height:42px}}
+</style></helmet>
+<div class="lp">
+<nav class="lp-nav" aria-label="Menu chính"><div class="l-w"><a class="logo" href="Landing.dc.html" style="text-decoration:none"><i></i>WareStack</a><div class="l-links"><a href="Problems.dc.html">Vấn đề</a><a href="Solutions.dc.html">Giải pháp</a><a href="Training.dc.html">Đào tạo</a><a href="Landing.dc.html#tinh-nang">Tính năng</a><a href="Landing.dc.html#chuyen-tu-excel">Chuyển từ Excel</a><a href="Pricing.dc.html">Giá</a><a href="Landing.dc.html#hoi-dap">Hỏi đáp</a><a href="About.dc.html">Về chúng tôi</a></div><div class="toolbar"><a class="ws-btn" data-variant="ghost" href="Login.dc.html">Đăng nhập</a><a class="ws-btn" href="Register.dc.html">Đăng ký dùng thử</a></div></div></nav>
+<header class="l-ph"><div class="l-w"><h1>Giá tính theo số kho và số người dùng</h1><p class="l-sub">Bắt đầu nhỏ ở một kho. Cần thêm kho hoặc thêm người thì nâng gói, không phải làm lại từ đầu.</p>
+<div class="l-chips"><a href="#goi">Các gói</a><a href="#co-gi">Có gì trong mọi gói</a><a href="#cach-tinh">Cách tính giá</a><a href="#hoi-gia">Hỏi về giá</a></div></div></header>
+<section class="l-pc" id="goi"><div class="l-w"><h2>Chọn gói theo quy mô kho của bạn</h2><p class="l-lead">Mọi gói đều có đầy đủ tính năng. Khác nhau ở số kho và số người dùng.</p>
+<div class="l-plans"><div class="l-plan l-main"><h3>Khởi đầu</h3><p class="l-for">Cho doanh nghiệp có một kho và một nhóm nhỏ làm việc ở kho.</p><div class="l-amt">Từ 990.000 ₫ <small>/ tháng</small></div>
+<ul class="l-lim"><li><span>Số kho</span><b>1 kho</b></li><li><span>Số người dùng</span><b>5 người</b></li><li><span>Nhập sản phẩm và tồn đầu từ Excel</span><b>Có</b></li></ul><a class="ws-btn" href="Register.dc.html">Đăng ký dùng thử</a></div>
+<div class="l-plan"><h3>Doanh nghiệp</h3><p class="l-for">Cho doanh nghiệp có nhiều kho hoặc nhiều người cùng làm.</p><div class="l-amt l-q">Nhận báo giá</div>
+<ul class="l-lim"><li><span>Số kho</span><b>Đến 3 kho</b></li><li><span>Số người dùng</span><b>Đến 10 người</b></li><li><span>Nhập sản phẩm và tồn đầu từ Excel</span><b>Có</b></li></ul><a class="ws-btn" data-variant="secondary" href="#lien-he">Nhắn Zalo nhận báo giá</a></div></div>
+<div class="l-more"><div><b>Nhiều hơn 3 kho hoặc 10 người?</b><span>Nhắn Zalo cho chúng tôi, báo giá theo số kho và số người dùng của bạn.</span></div><a class="ws-btn" data-variant="secondary" href="#lien-he">Liên hệ</a></div>
+<p class="l-ph-note">Giá, tên gói và giới hạn từng gói là chỗ giữ trước, chưa chốt. Giới hạn 3 kho, 10 người lấy theo màn Gói dịch vụ trong ứng dụng.</p></div></section>
+<section class="l-pc alt" id="co-gi"><div class="l-w"><h2>Mọi gói đều có</h2><p class="l-lead">Bạn không phải trả thêm để dùng những việc cốt lõi của kho.</p>
+<ul class="l-all"><li>Nhập, xuất, chuyển kho và tồn kho theo lô, hạn dùng</li><li>Ứng dụng quét mã cho thủ kho trên điện thoại</li><li>Thủ kho vẫn làm khi mất mạng, có mạng lại tự gửi lên</li><li>5 vai trò, giá vốn chỉ người được cấp quyền mới thấy</li><li>Duyệt phiếu theo ngưỡng do công ty đặt</li><li>Kiểm kê, nhật ký và khóa sổ kế toán</li><li>Nhập sản phẩm và tồn đầu từ Excel</li><li>Tám bài đào tạo kèm ảnh chụp từ chính phần mềm</li></ul></div></section>
+<section class="l-pc" id="cach-tinh"><div class="l-w"><h2>Giá được tính thế nào</h2><p class="l-lead">Chỉ hai thứ ảnh hưởng đến giá, để bạn tự ước được trước khi hỏi.</p>
+<div class="l-how3"><div><h3>Số kho</h3><p>Mỗi kho là một nơi chứa hàng riêng, có vị trí và tồn riêng.</p></div><div><h3>Số người dùng</h3><p>Tính theo tài khoản đang dùng. Tài khoản bị khóa không tính chỗ.</p></div><div><h3>Thêm khi cần</h3><p>Hết chỗ thì nâng gói ngay trong Cài đặt, mục Gói dịch vụ. Dữ liệu giữ nguyên.</p></div></div>
+<div class="l-offer"><b>5 kho đầu tiên</b><span>Được hỗ trợ chuyển dữ liệu từ Excel miễn phí và gặp trực tiếp đội phát triển để góp ý.</span></div></div></section>
+<section class="l-pc alt" id="hoi-gia"><div class="l-w"><h2>Hỏi về giá</h2>
+<div class="l-qa"><details><summary>Tôi đổi hoặc nâng gói được không?</summary><p>Được. Chủ tài khoản bấm Nâng cấp gói trong Cài đặt, mục Gói dịch vụ. Dữ liệu và cài đặt giữ nguyên.</p></details><details><summary>Hóa đơn gửi cho tôi thế nào?</summary><p>Hóa đơn gửi tới email của chủ tài khoản. Ngày gia hạn tiếp theo hiện trong mục Gói dịch vụ.</p></details><details><summary>Nếu tôi ngừng dùng thì dữ liệu ra sao?</summary><p>Bạn xuất tồn kho, phiếu và nhật ký ra Excel bất cứ lúc nào, kể cả khi ngừng dùng.</p></details></div>
+<p class="l-ph-note">Các câu trả lời về đổi gói và hóa đơn lấy theo màn Gói dịch vụ trong ứng dụng. Chính sách dùng thử và hoàn tiền chưa có, thêm khi chốt.</p></div></section>
+<section class="lp-cta" id="lien-he"><div class="l-w"><div><h2>Dùng thử cho kho của bạn</h2><p>Để lại thông tin, chúng tôi gửi lời mời tạo tài khoản. Muốn xem trước, nhắn Zalo để đặt lịch 20 phút.</p></div>
+<form class="l-form" aria-label="Đăng ký dùng thử"><label>Tên doanh nghiệp<input class="ws-input" value="" placeholder="Công ty TNHH Phân phối An Phát"></label><div class="l-two"><label>Email công việc<input class="ws-input" type="email" placeholder="ban@congty.vn"></label><label>Số điện thoại<input class="ws-input" type="tel" placeholder="0901 234 567"></label></div><label>Số kho hiện có<select class="ws-input"><option>1 kho</option><option>2 đến 3 kho</option><option>4 kho trở lên</option></select></label><a class="ws-btn" href="Register.dc.html">Đăng ký dùng thử</a><p class="l-fine">Chúng tôi chỉ dùng thông tin này để liên hệ về WareStack. Xem <a href="Privacy.dc.html">Chính sách bảo mật</a>.</p></form></div></section>
+<footer class="lp-foot"><div class="l-w"><span>© 2026 WareStack</span><span><a href="Terms.dc.html">Điều khoản sử dụng</a> · <a href="Privacy.dc.html">Chính sách bảo mật</a> · <a href="SecurityData.dc.html">Bảo mật dữ liệu</a> · <a href="Contact.dc.html">Liên hệ</a></span></div></footer>
+</div>
+</x-dc>
+<script type="text/x-dc" data-dc-script data-props='{"$preview":{"width":768,"height":4065}}'>
+class Component extends DCLogic {
+  renderVals() { return {}; }
+}
+</script>
+</body>
+</html>

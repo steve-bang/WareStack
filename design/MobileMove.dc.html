@@ -1,0 +1,33 @@
+<!doctype html>
+<html lang="vi">
+<head>
+<meta charset="utf-8">
+<title>Chuyển vị trí (di động)</title>
+<script src="./support.js"></script>
+<link rel="stylesheet" href="ds/warestack/tokens.css">
+<link rel="stylesheet" href="ds/warestack/components/bundle.css">
+<link rel="stylesheet" href="app.css">
+</head>
+<body>
+<x-dc>
+<helmet>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;600;700&display=swap">
+<style>body{margin:0}</style>
+</helmet>
+<div class="m">
+  <header class="m-top">
+    <a href="MobileStock.dc.html" class="ws-muted" style="text-decoration:none">‹ Tồn kho</a>
+    <h1>Chuyển vị trí <span class="nb">CV-2026-0018</span></h1>
+    <span class="ws-muted">Dòng 1 trên 3 · quét nhãn để xác nhận</span>
+  </header>
+  <main class="m-body"><div class="m-card"><div class="row"><span>1. Vị trí nguồn</span><span><span class="ws-badge" data-tone="success"><i aria-hidden="true">✓</i>A1-02-3</span></span></div><div class="row"><span>2. Hàng</span><span><span class="ws-badge" data-tone="success"><i aria-hidden="true">✓</i>L2406A</span></span></div><span class="ws-muted">Sữa tươi tiệt trùng 1L · tồn khả dụng tại đây 1.040 thùng</span><div class="field"><label>Số thùng chuyển</label><input class="input" inputmode="numeric" value="200" style="font-size:24px;min-height:56px"></div></div><div class="m-card"><div class="row"><span>3. Quét vị trí đích</span><span><span class="ws-badge" data-tone="danger"><i aria-hidden="true">✕</i>A1-04-2</span></span></div><div class="banner" style="display:flex;padding:var(--space-3);border-radius:var(--radius-md);background:var(--danger-bg);color:var(--danger-fg);font-weight:600">Sai vị trí. Phiếu yêu cầu A1-04-1. Quét lại nhãn A1-04-1.</div><span class="ws-muted">Muốn đổi vị trí đích cần Quản lý kho đồng ý.</span></div></main>
+  <div style="padding:var(--space-4);background:var(--surface-200);border-top:1px solid var(--border);display:flex;flex-direction:column;gap:var(--space-2)"><a class="ws-btn" data-size="primary" href="MobileMove.dc.html">Quét vị trí đích</a><a class="ws-btn" data-size="mobile" data-variant="ghost" href="MobileStock.dc.html">Bỏ qua dòng này</a></div>
+</div>
+</x-dc>
+<script type="text/x-dc" data-dc-script data-props='{"$preview":{"width":390,"height":844}}'>
+class Component extends DCLogic {
+  renderVals() { return {}; }
+}
+</script>
+</body>
+</html>

@@ -1,0 +1,47 @@
+<!doctype html>
+<html lang="vi">
+<head>
+<meta charset="utf-8">
+<title>Các trạng thái giao diện</title>
+<script src="./support.js"></script>
+<link rel="stylesheet" href="ds/warestack/tokens.css">
+<link rel="stylesheet" href="ds/warestack/components/bundle.css">
+<link rel="stylesheet" href="app.css">
+</head>
+<body>
+<x-dc>
+<helmet>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;600;700&display=swap">
+<style>body{margin:0}.sk{height:16px;border-radius:4px;background:var(--surface-300)}.sk-row{display:flex;gap:16px;padding:12px 0;border-top:1px solid var(--border)}.sg{display:grid;grid-template-columns:repeat(auto-fit,minmax(420px,1fr));gap:var(--space-4)}.banner{display:flex;gap:var(--space-3);align-items:center;flex-wrap:wrap;padding:var(--space-3);border-radius:var(--radius-md);font-weight:600}</style>
+</helmet>
+<div class="app">
+  <div class="content" style="flex:1 1 auto;width:100%;max-width:1360px;margin:0 auto;padding:var(--space-6) var(--space-5)">
+    <div class="page-h"><div><h1>Các trạng thái giao diện</h1><p>Mọi khối dữ liệu đều có đủ các trạng thái dưới đây, không chỉ trạng thái có dữ liệu.</p></div></div>
+    <div class="sg">
+      <section class="card" aria-labelledby="s1"><h2 id="s1">Đang tải</h2><p class="sub">Khung xương đúng hình bảng, bố cục không nhảy khi dữ liệu về.</p>
+        <div aria-busy="true"><div class="sk-row"><div class="sk" style="width:90px"></div><div class="sk" style="flex:1"></div><div class="sk" style="width:60px"></div></div><div class="sk-row"><div class="sk" style="width:90px"></div><div class="sk" style="flex:1"></div><div class="sk" style="width:60px"></div></div><div class="sk-row"><div class="sk" style="width:90px"></div><div class="sk" style="flex:1"></div><div class="sk" style="width:60px"></div></div></div></section>
+      <section class="card" aria-labelledby="s2"><h2 id="s2">Trống lần đầu</h2><p class="sub">Mời làm bước đầu tiên bằng nút hành động rõ ràng.</p>
+        <div class="ws-empty"><strong>Chưa có sản phẩm nào</strong><span class="ws-muted">Nhập từ file Excel đang dùng hoặc thêm từng sản phẩm.</span><div class="toolbar"><a class="ws-btn" href="States.dc.html">Nhập sản phẩm từ Excel</a><a class="ws-btn" data-variant="secondary" href="States.dc.html">Thêm sản phẩm</a></div></div></section>
+      <section class="card" aria-labelledby="s3"><h2 id="s3">Trống do bộ lọc</h2><p class="sub">Nêu bộ lọc đang áp dụng và cho xóa ngay.</p>
+        <div class="ws-empty"><strong>Không có lô nào khớp bộ lọc</strong><span class="ws-muted">Đang lọc: Kho Bình Dương, Hết hạn trong 30 ngày.</span><a class="ws-btn" data-variant="secondary" href="States.dc.html">Xóa bộ lọc</a></div></section>
+      <section class="card" aria-labelledby="s4"><h2 id="s4">Lỗi tải dữ liệu</h2><p class="sub">Nói rõ lỗi và cách thử lại, không giả làm "không có dữ liệu".</p>
+        <div class="banner" style="background:var(--danger-bg);color:var(--danger-fg)"><span class="ws-badge" data-tone="danger"><i aria-hidden="true">✕</i>Lỗi</span><span style="flex:1">Không tải được danh sách tồn kho. Kiểm tra kết nối rồi thử lại.</span><a class="ws-btn" data-variant="secondary" href="States.dc.html">Thử lại</a></div></section>
+      <section class="card" aria-labelledby="s5"><h2 id="s5">Mất mạng ở kho</h2><p class="sub">Thao tác được lưu cục bộ và gửi lại an toàn nhờ Idempotency-Key.</p>
+        <div class="banner" style="background:var(--warning-bg);color:var(--warning-fg)"><span class="ws-badge" data-tone="warning"><i aria-hidden="true">!</i>Ngoại tuyến</span><span style="flex:1">Bạn đang ngoại tuyến. 3 thao tác chưa đồng bộ, sẽ tự gửi khi có mạng.</span></div></section>
+      <section class="card" aria-labelledby="s6"><h2 id="s6">Không có quyền</h2><p class="sub">Giải thích cần quyền gì và liên hệ ai. Với giá vốn thì ẩn hẳn cột.</p>
+        <div class="ws-kpi" data-state="denied"><span class="ws-kpi-label">Giá trị tồn kho</span><span class="ws-kpi-value">Cần quyền xem giá vốn</span><span class="ws-kpi-meta">Liên hệ quản trị viên để được cấp quyền.</span></div></section>
+      <section class="card" aria-labelledby="s7"><h2 id="s7">Không đủ tồn (409)</h2><p class="sub">Báo con số cụ thể và hướng xử lý.</p>
+        <div class="banner" style="background:var(--danger-bg);color:var(--danger-fg)"><span class="ws-badge" data-tone="danger"><i aria-hidden="true">✕</i>Không đủ tồn</span><span style="flex:1">Còn 40 thùng khả dụng, phiếu yêu cầu 60. Giảm số lượng hoặc chờ nhập thêm.</span></div></section>
+      <section class="card" aria-labelledby="s8"><h2 id="s8">Phiếu đã khóa (423)</h2><p class="sub">Phiếu đã xác nhận chỉ đọc, chỉ cho đảo chiều.</p>
+        <div class="banner" style="background:var(--info-bg);color:var(--info-fg)"><span class="ws-badge" data-tone="info"><i aria-hidden="true">i</i>Chỉ đọc</span><span style="flex:1">Phiếu này đã hoàn tất nên không sửa được. Dùng "Đảo chiều phiếu" nếu cần chỉnh.</span><a class="ws-btn" data-variant="secondary" href="Reverse.dc.html">Đảo chiều phiếu</a></div></section>
+    </div>
+  </div>
+</div>
+</x-dc>
+<script type="text/x-dc" data-dc-script data-props='{"$preview":{"width":1440,"height":1180}}'>
+class Component extends DCLogic {
+  renderVals() { return {}; }
+}
+</script>
+</body>
+</html>

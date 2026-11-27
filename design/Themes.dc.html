@@ -1,0 +1,48 @@
+<!doctype html>
+<html lang="vi">
+<head>
+<meta charset="utf-8">
+<title>Ba chủ đề màu</title>
+<script src="./support.js"></script>
+<link rel="stylesheet" href="ds/warestack/tokens.css">
+<link rel="stylesheet" href="ds/warestack/components/bundle.css">
+<link rel="stylesheet" href="app.css">
+</head>
+<body>
+<x-dc>
+<helmet>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;600;700&display=swap">
+<style>body{margin:0}.tp{background:var(--surface-100);color:var(--ink);border:1px solid var(--border);border-radius:var(--radius-lg);padding:var(--space-4);display:flex;flex-direction:column;gap:var(--space-3);font-family:var(--font-sans);min-width:0}.tp h2{margin:0;font:600 18px/26px var(--font-sans)}.grid3{display:grid;grid-template-columns:repeat(auto-fit,minmax(380px,1fr));gap:var(--space-4)}</style>
+</helmet>
+<div class="app">
+  <div class="content" style="flex:1 1 auto;width:100%;max-width:1360px;margin:0 auto;padding:var(--space-6) var(--space-5)">
+    <div class="page-h"><div><h1>Ba chủ đề màu</h1><p>Sáng cho văn phòng, Tối cho kho thiếu sáng, Tương phản cao cho người cần chữ và viền rõ hơn.</p></div></div>
+    <div class="grid3">
+      <sc-for list="{{ themes }}" as="t" hint-placeholder-count="3">
+        <section class="tp" data-theme="{{ t.id }}" aria-label="{{ t.name }}">
+          <h2>{{ t.name }}</h2>
+          <div class="ws-kpi"><span class="ws-kpi-label">Phiếu chờ duyệt</span><span class="ws-kpi-value">7</span><span class="ws-kpi-delta">Tăng 2 so với hôm qua</span></div>
+          <div class="toolbar"><a class="ws-btn" href="Themes.dc.html">Duyệt phiếu</a><a class="ws-btn" data-variant="secondary" href="Themes.dc.html">Lưu nháp</a><a class="ws-btn ws-focus-ring" data-variant="ghost" href="Themes.dc.html">Đang focus</a></div>
+          <div class="toolbar"><span class="ws-badge" data-tone="success"><i aria-hidden="true">✓</i>Đã duyệt</span><span class="ws-badge" data-tone="info"><i aria-hidden="true">i</i>Chờ duyệt</span><span class="ws-badge" data-tone="warning"><i aria-hidden="true">!</i>Nhận một phần</span><span class="ws-badge" data-tone="danger"><i aria-hidden="true">✕</i>Hết hạn</span></div>
+          <div class="ws-table-wrap"><table class="ws-table" data-density="compact"><thead><tr><th>SKU</th><th>Tên sản phẩm</th><th class="num">Khả dụng</th></tr></thead><tbody><tr aria-selected="true"><td>SKU-0412</td><td>Sữa tươi 1L</td><td class="num">1.040</td></tr><tr><td>SKU-0601</td><td>Dầu ăn 2L</td><td class="num">48</td></tr></tbody></table></div>
+          <label for="{{ t.field }}" style="font-weight:600">Số lượng thực nhận</label>
+          <input class="input" id="{{ t.field }}" value="118" />
+        </section>
+      </sc-for>
+    </div>
+  </div>
+</div>
+</x-dc>
+<script type="text/x-dc" data-dc-script data-props='{"$preview":{"width":1440,"height":900}}'>
+class Component extends DCLogic {
+  renderVals() {
+    return { themes: [
+      { id: 'light', name: 'Sáng', field: 'f-light' },
+      { id: 'dark', name: 'Tối', field: 'f-dark' },
+      { id: 'contrast', name: 'Tương phản cao', field: 'f-contrast' }
+    ] };
+  }
+}
+</script>
+</body>
+</html>

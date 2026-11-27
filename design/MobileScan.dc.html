@@ -1,0 +1,30 @@
+<!doctype html>
+<html lang="vi">
+<head>
+<meta charset="utf-8">
+<title>Điện thoại: Quét mã</title>
+<script src="./support.js"></script>
+<link rel="stylesheet" href="ds/warestack/tokens.css">
+<link rel="stylesheet" href="ds/warestack/components/bundle.css">
+<link rel="stylesheet" href="app.css">
+</head>
+<body>
+<x-dc>
+<helmet>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;600;700&display=swap">
+<style>body{margin:0}</style>
+</helmet>
+<div class="m">
+  <header class="m-top"><h1>Quét mã vạch</h1></header>
+  <main class="m-body"><div style="flex:1;min-height:360px;background:var(--surface-300);border-radius:var(--radius-lg);display:flex;align-items:center;justify-content:center;border:3px solid var(--focus)"><span class="ws-muted">Đưa mã vạch vào khung</span></div><div class="m-card"><span class="ws-muted">Không quét được? Nhập tay mã vạch hoặc SKU.</span><input class="input" aria-label="Mã vạch hoặc SKU" placeholder="8934567012345" style="min-height:56px;font-size:18px"/></div><div style="padding:var(--space-3) 0"><a class="ws-btn" data-size="mobile" data-variant="ghost" href="MobileCamera.dc.html">Quét bằng camera</a></div></main>
+  
+  <nav class="m-tab" aria-label="Điều hướng chính"><a href="MobileTasks.dc.html"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M9 11l3 3 8-8M20 12v7H4V5h9"/></svg>Việc</a><a href="MobileScan.dc.html" class="scan" aria-current="page"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 8V4h4M16 4h4v4M20 16v4h-4M8 20H4v-4M7 12h10"/></svg>Quét</a><a href="MobileStock.dc.html"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="m3 7 9-4 9 4-9 4zM3 7v10l9 4 9-4V7"/></svg>Tồn kho</a><a href="MobileProfile.dc.html"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="8" r="4"/><path d="M4 21a8 8 0 0 1 16 0"/></svg>Tôi</a></nav>
+</div>
+</x-dc>
+<script type="text/x-dc" data-dc-script data-props='{"$preview":{"width":390,"height":844}}'>
+class Component extends DCLogic {
+  renderVals() { return {}; }
+}
+</script>
+</body>
+</html>

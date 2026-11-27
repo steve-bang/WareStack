@@ -1,0 +1,33 @@
+<!doctype html>
+<html lang="vi">
+<head>
+<meta charset="utf-8">
+<title>Xác nhận email</title>
+<script src="./support.js"></script>
+<link rel="stylesheet" href="ds/warestack/tokens.css">
+<link rel="stylesheet" href="ds/warestack/components/bundle.css">
+<link rel="stylesheet" href="app.css">
+</head>
+<body>
+<x-dc>
+<helmet>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;600;700&display=swap">
+<style>body{margin:0}.lg-brand{flex:1 1 420px;background:var(--brand);color:#fff;padding:var(--space-7);display:flex;flex-direction:column;justify-content:space-between;min-height:760px}.lg-brand h2{margin:0;font:700 36px/44px var(--font-sans);max-width:460px}.lg-brand p{margin:var(--space-3) 0 0;max-width:420px;font-size:16px;line-height:24px}.lg-form{flex:1 1 480px;display:flex;align-items:center;justify-content:center;padding:var(--space-5)}.lg-card{width:100%;max-width:440px;background:var(--surface-200);padding:var(--space-6);border:1px solid var(--border);border-radius:var(--radius-lg);box-shadow:var(--shadow-raised);display:flex;flex-direction:column;gap:var(--space-4)}</style>
+</helmet>
+<div class="app" style="min-height:760px">
+  <section class="lg-brand">
+    <div class="logo" style="color:#fff"><i style="background:var(--accent)"></i>WareStack</div>
+    <div style="margin:auto 0"><svg viewBox="0 0 440 282" role="img" aria-label="Sơ đồ kệ: hai ô sắp hết hạn màu vàng và một ô đã hết hạn sọc đỏ" style="width:100%;max-width:440px"><defs><pattern id="st" width="8" height="8" patternUnits="userSpaceOnUse" patternTransform="rotate(45)"><rect width="8" height="8" fill="#45191b"/><rect width="4" height="8" fill="#ffa39b"/></pattern></defs><rect x="20" y="20" width="60" height="48" rx="6" fill="rgba(255,255,255,.12)" stroke="rgba(255,255,255,.28)"/><rect x="90" y="20" width="60" height="48" rx="6" fill="rgba(255,255,255,.12)" stroke="rgba(255,255,255,.28)"/><rect x="160" y="20" width="60" height="48" rx="6" fill="rgba(255,255,255,.12)" stroke="rgba(255,255,255,.28)"/><rect x="230" y="20" width="60" height="48" rx="6" fill="rgba(255,255,255,.12)" stroke="rgba(255,255,255,.28)"/><rect x="300" y="20" width="60" height="48" rx="6" fill="rgba(255,255,255,.12)" stroke="rgba(255,255,255,.28)"/><rect x="370" y="20" width="60" height="48" rx="6" fill="#f4c25e" stroke="#f4c25e"/><rect x="20" y="78" width="60" height="48" rx="6" fill="rgba(255,255,255,.12)" stroke="rgba(255,255,255,.28)"/><rect x="90" y="78" width="60" height="48" rx="6" fill="rgba(255,255,255,.12)" stroke="rgba(255,255,255,.28)"/><rect x="160" y="78" width="60" height="48" rx="6" fill="#f4c25e" stroke="#f4c25e"/><rect x="230" y="78" width="60" height="48" rx="6" fill="rgba(255,255,255,.12)" stroke="rgba(255,255,255,.28)"/><rect x="300" y="78" width="60" height="48" rx="6" fill="rgba(255,255,255,.12)" stroke="rgba(255,255,255,.28)"/><rect x="370" y="78" width="60" height="48" rx="6" fill="rgba(255,255,255,.12)" stroke="rgba(255,255,255,.28)"/><rect x="20" y="136" width="60" height="48" rx="6" fill="rgba(255,255,255,.12)" stroke="rgba(255,255,255,.28)"/><rect x="90" y="136" width="60" height="48" rx="6" fill="rgba(255,255,255,.12)" stroke="rgba(255,255,255,.28)"/><rect x="160" y="136" width="60" height="48" rx="6" fill="rgba(255,255,255,.12)" stroke="rgba(255,255,255,.28)"/><rect x="230" y="136" width="60" height="48" rx="6" fill="rgba(255,255,255,.12)" stroke="rgba(255,255,255,.28)"/><rect x="300" y="136" width="60" height="48" rx="6" fill="url(#st)" stroke="#ffa39b"/><rect x="370" y="136" width="60" height="48" rx="6" fill="rgba(255,255,255,.12)" stroke="rgba(255,255,255,.28)"/><rect x="20" y="194" width="60" height="48" rx="6" fill="rgba(255,255,255,.12)" stroke="rgba(255,255,255,.28)"/><rect x="90" y="194" width="60" height="48" rx="6" fill="rgba(255,255,255,.12)" stroke="rgba(255,255,255,.28)"/><rect x="160" y="194" width="60" height="48" rx="6" fill="rgba(255,255,255,.12)" stroke="rgba(255,255,255,.28)"/><rect x="230" y="194" width="60" height="48" rx="6" fill="rgba(255,255,255,.12)" stroke="rgba(255,255,255,.28)"/><rect x="300" y="194" width="60" height="48" rx="6" fill="rgba(255,255,255,.12)" stroke="rgba(255,255,255,.28)"/><rect x="370" y="194" width="60" height="48" rx="6" fill="rgba(255,255,255,.12)" stroke="rgba(255,255,255,.28)"/><text x="20" y="274" fill="#fff" font-family="Be Vietnam Pro" font-size="14">Kệ A2 · 24 vị trí · 3 vị trí cần chú ý</text></svg></div><div><h2>Biết chính xác hàng nào còn, hàng nào sắp hết hạn.</h2><p>Quản lý nhập, xuất và tồn kho trên một màn hình, dùng được cả trên điện thoại ở kho.</p></div>
+  </section>
+  <main class="lg-form">
+    <form class="lg-card" onsubmit="return false"><div><h1 style="margin:0;font:700 28px/36px var(--font-sans)">Kiểm tra email của bạn</h1><p class="ws-muted" style="margin:var(--space-1) 0 0">Chúng tôi đã gửi liên kết xác nhận tới <strong style="color:var(--ink)">phuc@congtyabc.vn</strong>. Bấm vào liên kết trong thư để kích hoạt tài khoản.</p></div><div class="notice" style="background:var(--info-bg);color:var(--info-fg)"><span>Chưa thấy thư? Kiểm tra thư mục thư rác, hoặc gửi lại sau 42 giây.</span></div><a class="ws-btn" href="Onboarding.dc.html" style="min-height:48px">Tôi đã xác nhận, tiếp tục</a><div class="toolbar" style="justify-content:space-between"><a class="ws-btn" data-variant="secondary" href="VerifyEmail.dc.html" aria-disabled="true" style="opacity:.6">Gửi lại thư (42 giây)</a><a class="ws-btn" data-variant="ghost" href="Register.dc.html">Đổi email</a></div></form>
+  </main>
+</div>
+</x-dc>
+<script type="text/x-dc" data-dc-script data-props='{"$preview":{"width":1440,"height":760}}'>
+class Component extends DCLogic {
+  renderVals() { return {}; }
+}
+</script>
+</body>
+</html>

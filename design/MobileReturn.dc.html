@@ -1,0 +1,33 @@
+<!doctype html>
+<html lang="vi">
+<head>
+<meta charset="utf-8">
+<title>Khách trả hàng</title>
+<script src="./support.js"></script>
+<link rel="stylesheet" href="ds/warestack/tokens.css">
+<link rel="stylesheet" href="ds/warestack/components/bundle.css">
+<link rel="stylesheet" href="app.css">
+</head>
+<body>
+<x-dc>
+<helmet>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;600;700&display=swap">
+<style>body{margin:0}</style>
+</helmet>
+<div class="m">
+  <header class="m-top">
+    <a href="MobileOrders.dc.html" class="ws-muted" style="text-decoration:none">‹ Đơn xuất</a>
+    <h1>Khách trả hàng <span class="nb">TH-2026-0009</span></h1>
+    <span class="ws-muted">Đại lý Hòa Bình · từ PX-2026-0404</span>
+  </header>
+  <main class="m-body"><div class="m-card"><strong>Nước tương đậu nành 500ml</strong><span class="ws-muted">Lô L2405C · đã giao 15/11/2026</span><div class="row"><span>Đã giao</span><span>24 thùng</span></div><div class="field"><label>Số thùng trả</label><input class="input" inputmode="numeric" value="2" style="font-size:24px;min-height:56px"></div></div><div class="m-card"><div class="field"><label>Tình trạng hàng</label></div><label class="x-opt" aria-checked="true"><input type="radio" name="tt" checked><span><strong>Còn dùng được</strong><br><span class="ws-muted">Nhập lại tồn, đưa về vị trí bán</span></span></label><label class="x-opt" aria-checked="false"><input type="radio" name="tt"><span><strong>Hỏng, móp méo</strong><br><span class="ws-muted">Chuyển sang hàng tạm giữ</span></span></label></div><div class="ws-qty-msg" style="display:flex;gap:var(--space-2);align-items:center"><span class="ws-badge" data-tone="info"><i aria-hidden="true">i</i>Chờ duyệt</span><span>Công nợ khách chỉ giảm sau khi Kế toán duyệt.</span></div></main>
+  <div style="padding:var(--space-4);background:var(--surface-200);border-top:1px solid var(--border);display:flex;flex-direction:column;gap:var(--space-2)"><a class="ws-btn" data-size="primary" href="MobileReturn.dc.html">Gửi phiếu trả hàng</a><a class="ws-btn" data-size="mobile" data-variant="ghost" href="MobileReturn.dc.html">Quét lại sản phẩm</a></div>
+</div>
+</x-dc>
+<script type="text/x-dc" data-dc-script data-props='{"$preview":{"width":390,"height":844}}'>
+class Component extends DCLogic {
+  renderVals() { return {}; }
+}
+</script>
+</body>
+</html>

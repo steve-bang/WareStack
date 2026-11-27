@@ -1,0 +1,42 @@
+<!doctype html>
+<html lang="vi">
+<head>
+<meta charset="utf-8">
+<title>Bàn giao ca</title>
+<script src="./support.js"></script>
+<link rel="stylesheet" href="ds/warestack/tokens.css">
+<link rel="stylesheet" href="ds/warestack/components/bundle.css">
+<link rel="stylesheet" href="app.css">
+</head>
+<body>
+<x-dc>
+<helmet>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;600;700&display=swap">
+<style>body{margin:0}</style>
+</helmet>
+<div class="app">
+  <aside class="side">
+    <div class="logo"><i></i>WareStack</div>
+    <nav aria-label="Menu chính">
+      <ul class="nav"><li><a href="Main.dc.html"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 11 12 3l9 8v10h-6v-6H9v6H3z"/></svg>Tổng quan</a></li><li><a href="Alerts.dc.html"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3 2 20h20zM12 10v4m0 3v.01"/></svg>Việc cần xử lý<span class="nav-n" aria-label="7 việc chưa xử lý">7</span></a></li><li class="nav-h">Hằng ngày</li><li><a href="Orders.dc.html"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3v12m0 0-4-4m4 4 4-4M4 19h16"/></svg>Nhập kho</a></li><li><a href="Outbound.dc.html"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 15V3m0 0L8 7m4-4 4 4M4 19h16"/></svg>Xuất kho</a></li><li><a href="Transfer.dc.html"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 8h13m0 0-3-3m3 3-3 3M20 16H7m0 0 3-3m-3 3 3 3"/></svg>Chuyển kho</a></li><li><a href="CountCreate.dc.html"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9 4h6l1 2h3v14H5V6h3zM9 13l2 2 4-4"/></svg>Kiểm kê</a></li><li><a href="Inventory.dc.html"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m3 7 9-4 9 4-9 4zM3 7v10l9 4 9-4V7"/></svg>Tồn kho</a></li><li class="nav-h">Kho</li><li><a href="Locations.dc.html"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 21s7-6 7-11a7 7 0 0 0-14 0c0 5 7 11 7 11zM12 12a2 2 0 1 0 0-4 2 2 0 0 0 0 4z"/></svg>Kho và vị trí</a></li><li><a href="ShiftHandover.dc.html" aria-current="page"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 7v5l3 2M21 12a9 9 0 1 1-3-6.7M21 4v5h-5"/></svg>Bàn giao ca</a></li><li class="nav-h">Đối tác</li><li><a href="Suppliers.dc.html"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 17V7h11v10M14 10h4l3 3v4h-7M7 20a1.5 1.5 0 1 0 0-3 1.5 1.5 0 0 0 0 3zM17 20a1.5 1.5 0 1 0 0-3 1.5 1.5 0 0 0 0 3z"/></svg>Nhà cung cấp</a></li><li><a href="Customers.dc.html"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M16 11a3 3 0 1 0 0-6 3 3 0 0 0 0 6zM8 12a3 3 0 1 0 0-6 3 3 0 0 0 0 6zM2 20c0-3 3-5 6-5s6 2 6 5M14 15c3 0 8 1 8 5"/></svg>Khách hàng</a></li><li class="nav-h">Quản lý</li><li><a href="Products.dc.html"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 4h11a3 3 0 0 1 3 3v13H8a3 3 0 0 1-3-3zM5 17a3 3 0 0 1 3-3h11"/></svg>Danh mục</a></li><li><a href="Report.dc.html"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20V10m6 10V4m6 16v-7m4 7H2"/></svg>Báo cáo</a></li></ul>
+    </nav>
+    <ul class="nav push"><li><a href="Profile.dc.html"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="3"/><path d="M12 2v3m0 14v3M2 12h3m14 0h3M5 5l2 2m10 10 2 2M19 5l-2 2M7 17l-2 2"/></svg>Cài đặt</a></li></ul>
+  </aside>
+  <div class="main">
+    <header class="topbar">
+      <span class="select">Kho Bình Dương<svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg></span>
+      <a class="search" href="Search.dc.html"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m20 20-4-4"/></svg>Tìm SKU, số chứng từ, lô<kbd>Ctrl K</kbd></a>
+      <a class="iconbtn" href="NotifCenter.dc.html" aria-label="Thông báo, 7 chưa đọc"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 9a6 6 0 0 1 12 0c0 6 2 7 2 7H4s2-1 2-7M10 20a2 2 0 0 0 4 0"/></svg><b>7</b></a>
+      <div class="user"><span class="avatar" aria-hidden="true">LK</span><div><strong>Lê Minh Khoa</strong><br><span class="ws-muted">Quản lý kho</span></div></div>
+    </header>
+    <main class="content"><div class="page-h"><div><h1>Bàn giao ca</h1><p>Ca sáng sang ca chiều · Thứ Năm, 26/11/2026 14:00</p></div><div class="toolbar"><a class="ws-btn" href="ShiftHandover.dc.html">Ký bàn giao</a></div></div><div class="x-split"><div class="x-main"><section class="card" style=""><h2>Việc đang dở</h2><div class="ws-table-wrap"><table class="ws-table" data-density="standard"><thead><tr><th>Việc</th><th>Tình trạng</th><th>Người nhận tiếp</th></tr></thead><tbody><tr><td><a href="OutboundDetail.dc.html" style="color:var(--accent-text);font-weight:600">PX-2026-0411</a> xuất Bách Hóa Xanh</td><td>Thiếu 20 thùng, chờ quyết định giao trước</td><td>Trần Quốc Việt</td></tr><tr><td><a href="CountReview.dc.html" style="color:var(--accent-text);font-weight:600">KK-2026-0009</a> kiểm kê</td><td>Đã đếm 5 trên 6 dòng, còn SKU-0418</td><td>Hoàng Văn Nam</td></tr><tr><td><a href="Receipt.dc.html" style="color:var(--accent-text);font-weight:600">PNK-2026-0412</a></td><td>Chờ Quản lý kho duyệt, 2 thùng móp</td><td>Lê Minh Khoa</td></tr></tbody></table></div></section><section class="card" style=""><h2>Hàng và tiền cần chú ý</h2><div class="ws-table-wrap"><table class="ws-table" data-density="standard"><thead><tr><th>Mục</th><th>Chi tiết</th></tr></thead><tbody><tr><td>Lô hết hạn</td><td>L2501B, 412 thùng ở A2-03-1 chờ lập phiếu hủy</td></tr><tr><td>Tiền thu hộ</td><td>5.880.000 ₫ của GH-2026-0205 chờ đối soát</td></tr><tr><td>Hàng đang chuyển</td><td>CK-2026-0031 đến Kho Long An ngày 27/11/2026</td></tr></tbody></table></div></section><section class="card" style=""><h2>Ghi chú của ca sáng</h2><p class="sub">Điều ca chiều cần biết mà phiếu không ghi được.</p><div class="field"><label>Ghi chú</label><textarea class="input" rows="3" style="min-height:88px">Xe tải biển 61C đi giao đến 16:00. Khu B2 đang sửa đèn, soạn hàng buổi chiều nên dùng đèn pin.</textarea></div></section></div><aside class="x-aside"><section class="card" style=""><h2>Ký bàn giao</h2><ul class="x-tree"><li>Người giao: Lê Minh Khoa (ca sáng)</li><li>Người nhận: Trần Quốc Việt (ca chiều)</li><li class="ws-muted">Cả hai xác nhận thì bản bàn giao khóa lại, không sửa được</li></ul></section><div class="notice" style="background:var(--warning-bg);color:var(--warning-fg)"><span>Còn 1 việc quá hạn: PX-2026-0411 trễ giao 1 ngày. Việc này tự đưa vào danh sách của ca chiều.</span></div></aside></div></main>
+  </div>
+</div>
+</x-dc>
+<script type="text/x-dc" data-dc-script data-props='{"$preview":{"width":1440,"height":1020}}'>
+class Component extends DCLogic {
+  renderVals() { return {}; }
+}
+</script>
+</body>
+</html>

@@ -1,0 +1,78 @@
+<!doctype html>
+<html lang="vi">
+<head>
+<meta charset="utf-8">
+<title>Tạo đơn mua</title>
+<script src="./support.js"></script>
+<link rel="stylesheet" href="ds/warestack/tokens.css">
+<link rel="stylesheet" href="ds/warestack/components/bundle.css">
+<link rel="stylesheet" href="app.css">
+</head>
+<body>
+<x-dc>
+<helmet>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;600;700&display=swap">
+<style>body{margin:0}.line-in{min-height:32px;border:1px solid var(--border-strong);border-radius:var(--radius-sm);background:var(--surface-200);padding:0 var(--space-2);font:400 14px/22px var(--font-sans);color:var(--ink);width:100%}.line-in.n{text-align:right;font-variant-numeric:tabular-nums}</style>
+</helmet>
+<div class="app">
+  <aside class="side">
+    <div class="logo"><i></i>WareStack</div>
+    <nav aria-label="Menu chính">
+      <ul class="nav"><li><a href="Main.dc.html"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 11 12 3l9 8v10h-6v-6H9v6H3z"/></svg>Tổng quan</a></li><li><a href="Alerts.dc.html"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3 2 20h20zM12 10v4m0 3v.01"/></svg>Việc cần xử lý<span class="nav-n" aria-label="7 việc chưa xử lý">7</span></a></li><li class="nav-h">Hằng ngày</li><li><a href="Orders.dc.html" aria-current="page"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3v12m0 0-4-4m4 4 4-4M4 19h16"/></svg>Nhập kho</a></li><li><a href="Outbound.dc.html"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 15V3m0 0L8 7m4-4 4 4M4 19h16"/></svg>Xuất kho</a></li><li><a href="Transfer.dc.html"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 8h13m0 0-3-3m3 3-3 3M20 16H7m0 0 3-3m-3 3 3 3"/></svg>Chuyển kho</a></li><li><a href="CountCreate.dc.html"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9 4h6l1 2h3v14H5V6h3zM9 13l2 2 4-4"/></svg>Kiểm kê</a></li><li><a href="Inventory.dc.html"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m3 7 9-4 9 4-9 4zM3 7v10l9 4 9-4V7"/></svg>Tồn kho</a></li><li class="nav-h">Kho</li><li><a href="Locations.dc.html"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 21s7-6 7-11a7 7 0 0 0-14 0c0 5 7 11 7 11zM12 12a2 2 0 1 0 0-4 2 2 0 0 0 0 4z"/></svg>Kho và vị trí</a></li><li><a href="ShiftHandover.dc.html"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 7v5l3 2M21 12a9 9 0 1 1-3-6.7M21 4v5h-5"/></svg>Bàn giao ca</a></li><li class="nav-h">Đối tác</li><li><a href="Suppliers.dc.html"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 17V7h11v10M14 10h4l3 3v4h-7M7 20a1.5 1.5 0 1 0 0-3 1.5 1.5 0 0 0 0 3zM17 20a1.5 1.5 0 1 0 0-3 1.5 1.5 0 0 0 0 3z"/></svg>Nhà cung cấp</a></li><li><a href="Customers.dc.html"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M16 11a3 3 0 1 0 0-6 3 3 0 0 0 0 6zM8 12a3 3 0 1 0 0-6 3 3 0 0 0 0 6zM2 20c0-3 3-5 6-5s6 2 6 5M14 15c3 0 8 1 8 5"/></svg>Khách hàng</a></li><li class="nav-h">Quản lý</li><li><a href="Products.dc.html"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 4h11a3 3 0 0 1 3 3v13H8a3 3 0 0 1-3-3zM5 17a3 3 0 0 1 3-3h11"/></svg>Danh mục</a></li><li><a href="Report.dc.html"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20V10m6 10V4m6 16v-7m4 7H2"/></svg>Báo cáo</a></li></ul>
+    </nav>
+  </aside>
+  <div class="main">
+    <header class="topbar">
+      <span class="select">Kho Bình Dương<svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg></span>
+      <a class="search" href="Search.dc.html"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m20 20-4-4"/></svg>Tìm SKU, số chứng từ, lô<kbd>Ctrl K</kbd></a>
+      <a class="iconbtn" href="NotifCenter.dc.html" aria-label="Thông báo, 7 chưa đọc"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 9a6 6 0 0 1 12 0c0 6 2 7 2 7H4s2-1 2-7M10 20a2 2 0 0 0 4 0"/></svg><b>7</b></a><div class="user"><span class="avatar" aria-hidden="true">LK</span><div><strong>Lê Minh Khoa</strong><br><span class="ws-muted">Quản lý kho</span></div></div>
+    </header>
+    <main class="content">
+      <div class="page-h">
+        <div><h1>Đơn mua PO-2026-0194</h1><p>Phiếu nháp, tự lưu lúc 14:40</p></div>
+        <span class="ws-badge" data-tone="neutral"><i aria-hidden="true">•</i>Nháp</span>
+      </div>
+      <ol class="ws-steps" aria-label="Tiến trình phiếu">
+        <li data-state="todo" aria-current="step"><b aria-hidden="true">1</b>Nháp</li>
+        <li data-state="todo"><b aria-hidden="true">2</b>Gửi duyệt</li>
+        <li data-state="todo"><b aria-hidden="true">3</b>Đã duyệt</li>
+        <li data-state="todo"><b aria-hidden="true">4</b>Đã nhận hàng</li>
+      </ol>
+      <section class="card" aria-labelledby="h-head">
+        <h2 id="h-head">Thông tin đơn</h2>
+        <div class="form-grid">
+          <div class="field"><label for="ncc">Nhà cung cấp</label><input class="input" id="ncc" value="Vinamilk Miền Nam" /></div>
+          <div class="field"><label for="ngay">Ngày giao dự kiến</label><input class="input" id="ngay" value="30/11/2026" /><span class="hint">Định dạng ngày/tháng/năm.</span></div>
+          <div class="field"><label>Hạn thanh toán</label><span class="select" style="justify-content:space-between;font-weight:400">Sau 30 ngày kể từ ngày nhận<svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg></span></div>
+          <div class="field"><label for="kho">Kho nhận</label><input class="input" id="kho" value="Kho Bình Dương" /></div>
+        </div>
+        <div class="field" style="margin-top:var(--space-3)"><label>Ghi chú cho nhà cung cấp</label><input class="input" placeholder="Ví dụ: giao trước 10 giờ, xe có lạnh" /></div><div class="toolbar" style="margin-top:var(--space-2)"><span class="ws-badge" data-tone="neutral"><i aria-hidden="true">•</i>Chưa có tệp đính kèm</span><a class="ws-btn" data-variant="secondary" href="DocForm.dc.html">Đính kèm báo giá</a></div>
+      </section>
+      <section class="card" aria-labelledby="h-lines">
+        <h2 id="h-lines">Hàng đặt</h2>
+        <div class="ws-table-wrap">
+          <table class="ws-table" data-density="standard">
+            <thead><tr><th>Sản phẩm</th><th>ĐVT</th><th class="num">Số lượng</th><th class="num">Đơn giá (₫)</th><th class="num">Thành tiền (₫)</th><th><span class="ws-muted">Xóa</span></th></tr></thead>
+            <tbody>
+              <tr><td style="min-width:300px"><input class="line-in" aria-label="Sản phẩm dòng 1" value="SKU-0412 · Sữa tươi tiệt trùng 1L" /></td><td>Thùng</td><td class="num"><input class="line-in n" aria-label="Số lượng dòng 1" value="120" /></td><td class="num"><input class="line-in n" aria-label="Đơn giá dòng 1" value="285.000" /></td><td class="num">34.200.000</td><td><a class="ws-btn" data-variant="ghost" href="DocForm.dc.html" aria-label="Xóa dòng 1">Xóa</a></td></tr>
+              <tr><td><input class="line-in" aria-label="Sản phẩm dòng 2" value="SKU-0415 · Sữa chua uống men sống 100ml" /></td><td>Thùng</td><td class="num"><input class="line-in n" aria-label="Số lượng dòng 2" value="60" /></td><td class="num"><input class="line-in n" aria-label="Đơn giá dòng 2" value="96.000" /></td><td class="num">5.760.000</td><td><a class="ws-btn" data-variant="ghost" href="DocForm.dc.html" aria-label="Xóa dòng 2">Xóa</a></td></tr>
+              <tr><td><input class="line-in" aria-label="Sản phẩm dòng 3" value="SKU-0420 · Sữa đặc có đường 380g" /></td><td>Thùng</td><td class="num"><input class="line-in n" aria-label="Số lượng dòng 3" value="80" /></td><td class="num"><input class="line-in n" aria-label="Đơn giá dòng 3" value="398.000" /></td><td class="num">31.840.000</td><td><a class="ws-btn" data-variant="ghost" href="DocForm.dc.html" aria-label="Xóa dòng 3">Xóa</a></td></tr>
+            </tbody>
+          </table>
+        </div>
+        <div class="toolbar" style="justify-content:space-between"><div class="toolbar"><a class="ws-btn" data-variant="secondary" href="DocForm.dc.html">Thêm dòng hàng</a><a class="ws-btn" data-variant="secondary" href="DocForm.dc.html">Sao chép từ đơn cũ</a><a class="ws-btn" data-variant="secondary" href="Reorder.dc.html">Thêm từ gợi ý đặt hàng</a></div><dl class="x-kvl" style="grid-template-columns:auto 160px;font-variant-numeric:tabular-nums;text-align:right"><dt>Tiền hàng</dt><dd>71.800.000 ₫</dd><dt>Chiết khấu</dt><dd>0 ₫</dd><dt>VAT (ví dụ 8%)</dt><dd>5.744.000 ₫</dd><dt style="color:var(--ink);font-size:18px">Tổng thanh toán</dt><dd style="font:700 18px/26px var(--font-sans)">77.544.000 ₫</dd></dl></div>
+        <div class="card" style="background:var(--surface-100)" role="listbox" aria-label="Gợi ý sản phẩm khi gõ sữa đặc"><strong>Khi gõ vào ô sản phẩm: "sữa đặc"</strong><div style="display:flex;flex-direction:column;gap:4px;margin-top:8px"><div class="x-opt" role="option" aria-checked="true"><span><strong>SKU-0420 · Sữa đặc có đường 380g</strong><br><span class="ws-muted">Giá gần nhất của Vinamilk: 398.000 ₫/thùng (20/11/2026) · Tồn 140 thùng</span></span></div><div class="x-opt" role="option" aria-checked="false"><span><strong>SKU-0421 · Sữa đặc không đường 380g</strong><br><span class="ws-muted">Chưa có giá của Vinamilk · Tồn 36 thùng</span></span></div></div><span class="ws-muted">Tìm theo SKU, tên hoặc quét mã vạch. Chọn xong tự điền đơn vị và giá gần nhất.</span></div>
+        <div class="notice"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3 2 21h20zM12 10v5m0 3v.01"/></svg><span>Đơn trên 50.000.000 ₫ cần giám đốc duyệt. Ngưỡng tính trên tiền hàng, chưa VAT (cần kế toán xác nhận). Khi gửi duyệt, phiếu sẽ chuyển tới Nguyễn Văn Phúc.</span></div>
+      </section>
+      <div class="toolbar" style="justify-content:flex-end"><a class="ws-btn" data-variant="ghost" href="DocForm.dc.html">Hủy bỏ</a><a class="ws-btn" data-variant="secondary" href="DocForm.dc.html">Lưu nháp</a><a class="ws-btn" href="DocForm.dc.html">Gửi duyệt</a></div>
+    </main>
+  </div>
+</div>
+</x-dc>
+<script type="text/x-dc" data-dc-script data-props='{"$preview":{"width":1440,"height":1000}}'>
+class Component extends DCLogic {
+  renderVals() { return {}; }
+}
+</script>
+</body>
+</html>

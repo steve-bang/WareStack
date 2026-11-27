@@ -1,0 +1,54 @@
+<!doctype html>
+<html lang="vi">
+<head>
+<meta charset="utf-8">
+<title>Chọn đơn mua</title>
+<script src="./support.js"></script>
+<link rel="stylesheet" href="ds/warestack/tokens.css">
+<link rel="stylesheet" href="ds/warestack/components/bundle.css">
+<link rel="stylesheet" href="app.css">
+</head>
+<body>
+<x-dc>
+<helmet>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;600;700&display=swap">
+<style>body{margin:0}</style>
+</helmet>
+<div class="m">
+  <header class="m-top">
+    <a href="MobileTasks.dc.html" class="ws-muted" style="text-decoration:none">‹ Việc của tôi</a>
+    <h1>Chọn đơn mua để nhận hàng</h1>
+    <div class="search" style="min-height:48px"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m20 20-4-4"/></svg>Tìm số PO hoặc nhà cung cấp</div>
+  </header>
+  <main class="m-body">
+    <a class="m-card" href="MobileLot.dc.html" style="text-decoration:none;color:inherit;border:2px solid var(--ink)">
+      <div class="row"><strong><span class="nb">PO-2026-0187</span></strong><span class="ws-badge" data-tone="info"><i aria-hidden="true">i</i>Chờ nhận</span></div>
+      <span>Vinamilk Miền Nam</span>
+      <span class="ws-muted">3 mặt hàng · 260 thùng · dự kiến hôm nay</span>
+    </a>
+    <a class="m-card" href="MobileLot.dc.html" style="text-decoration:none;color:inherit">
+      <div class="row"><strong><span class="nb">PO-2026-0189</span></strong><span class="ws-badge" data-tone="warning"><i aria-hidden="true">!</i>Nhận một phần</span></div>
+      <span>Công ty Masan Consumer</span>
+      <span class="ws-muted">5 mặt hàng · đã nhận 2 / 5 · còn 180 thùng</span>
+    </a>
+    <a class="m-card" href="MobileLot.dc.html" style="text-decoration:none;color:inherit">
+      <div class="row"><strong><span class="nb">PO-2026-0192</span></strong><span class="ws-badge" data-tone="info"><i aria-hidden="true">i</i>Chờ nhận</span></div>
+      <span>Nhà phân phối Gạo Việt</span>
+      <span class="ws-muted">1 mặt hàng · 400 bao · dự kiến 27/11</span>
+    </a>
+  </main>
+  <nav class="m-tab" aria-label="Điều hướng chính">
+    <a href="MobileTasks.dc.html"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M9 11l3 3 8-8M20 12v7H4V5h9"/></svg>Việc</a>
+    <a href="MobileScan.dc.html" class="scan"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 8V4h4M16 4h4v4M20 16v4h-4M8 20H4v-4M7 12h10"/></svg>Quét</a>
+    <a href="MobileStock.dc.html"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="m3 7 9-4 9 4-9 4zM3 7v10l9 4 9-4V7"/></svg>Tồn kho</a>
+    <a href="MobileProfile.dc.html"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="8" r="4"/><path d="M4 21a8 8 0 0 1 16 0"/></svg>Tôi</a>
+  </nav>
+</div>
+</x-dc>
+<script type="text/x-dc" data-dc-script data-props='{"$preview":{"width":390,"height":844}}'>
+class Component extends DCLogic {
+  renderVals() { return {}; }
+}
+</script>
+</body>
+</html>

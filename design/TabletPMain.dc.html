@@ -1,0 +1,96 @@
+<!doctype html>
+<html lang="vi">
+<head>
+<meta charset="utf-8">
+<title>Tổng quan (tablet đứng)</title>
+<script src="./support.js"></script>
+<link rel="stylesheet" href="ds/warestack/tokens.css">
+<link rel="stylesheet" href="ds/warestack/components/bundle.css">
+<link rel="stylesheet" href="app.css">
+</head>
+<body>
+<x-dc>
+<helmet>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;600;700&display=swap">
+<style>body{margin:0}</style>
+</helmet>
+<div class="app">
+  <aside class="side">
+    <div class="logo"><i></i>WareStack</div>
+    <nav aria-label="Menu chính">
+      <ul class="nav"><li><a href="Main.dc.html" aria-current="page"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 11 12 3l9 8v10h-6v-6H9v6H3z"/></svg>Tổng quan</a></li><li><a href="Alerts.dc.html"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3 2 20h20zM12 10v4m0 3v.01"/></svg>Việc cần xử lý<span class="nav-n" aria-label="7 việc chưa xử lý">7</span></a></li><li class="nav-h">Hằng ngày</li><li><a href="Orders.dc.html"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3v12m0 0-4-4m4 4 4-4M4 19h16"/></svg>Nhập kho</a></li><li><a href="Outbound.dc.html"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 15V3m0 0L8 7m4-4 4 4M4 19h16"/></svg>Xuất kho</a></li><li><a href="Transfer.dc.html"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 8h13m0 0-3-3m3 3-3 3M20 16H7m0 0 3-3m-3 3 3 3"/></svg>Chuyển kho</a></li><li><a href="CountCreate.dc.html"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9 4h6l1 2h3v14H5V6h3zM9 13l2 2 4-4"/></svg>Kiểm kê</a></li><li><a href="Inventory.dc.html"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m3 7 9-4 9 4-9 4zM3 7v10l9 4 9-4V7"/></svg>Tồn kho</a></li><li class="nav-h">Kho</li><li><a href="Locations.dc.html"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 21s7-6 7-11a7 7 0 0 0-14 0c0 5 7 11 7 11zM12 12a2 2 0 1 0 0-4 2 2 0 0 0 0 4z"/></svg>Kho và vị trí</a></li><li><a href="ShiftHandover.dc.html"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 7v5l3 2M21 12a9 9 0 1 1-3-6.7M21 4v5h-5"/></svg>Bàn giao ca</a></li><li class="nav-h">Đối tác</li><li><a href="Suppliers.dc.html"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 17V7h11v10M14 10h4l3 3v4h-7M7 20a1.5 1.5 0 1 0 0-3 1.5 1.5 0 0 0 0 3zM17 20a1.5 1.5 0 1 0 0-3 1.5 1.5 0 0 0 0 3z"/></svg>Nhà cung cấp</a></li><li><a href="Customers.dc.html"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M16 11a3 3 0 1 0 0-6 3 3 0 0 0 0 6zM8 12a3 3 0 1 0 0-6 3 3 0 0 0 0 6zM2 20c0-3 3-5 6-5s6 2 6 5M14 15c3 0 8 1 8 5"/></svg>Khách hàng</a></li><li class="nav-h">Quản lý</li><li><a href="Products.dc.html"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 4h11a3 3 0 0 1 3 3v13H8a3 3 0 0 1-3-3zM5 17a3 3 0 0 1 3-3h11"/></svg>Danh mục</a></li><li><a href="Report.dc.html"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20V10m6 10V4m6 16v-7m4 7H2"/></svg>Báo cáo</a></li></ul>
+    </nav>
+    <ul class="nav push"><li><a href="Profile.dc.html"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="3"/><path d="M12 2v3m0 14v3M2 12h3m14 0h3M5 5l2 2m10 10 2 2M19 5l-2 2M7 17l-2 2"/></svg>Cài đặt</a></li></ul>
+  </aside>
+  <div class="main">
+    <header class="topbar">
+      <span class="select">Kho Bình Dương<svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg></span>
+      <a class="search" href="Search.dc.html"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m20 20-4-4"/></svg>Tìm SKU, số chứng từ, lô<kbd>Ctrl K</kbd></a>
+      <a class="iconbtn" href="NotifCenter.dc.html" aria-label="Thông báo, 7 chưa đọc"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 9a6 6 0 0 1 12 0c0 6 2 7 2 7H4s2-1 2-7M10 20a2 2 0 0 0 4 0"/></svg><b>7</b></a>
+      <div class="user"><span class="avatar" aria-hidden="true">LK</span><div><strong>Lê Minh Khoa</strong><br><span class="ws-muted">Quản lý kho</span></div></div>
+    </header>
+    <main class="content">
+      <div class="page-h">
+        <div><h1>Tổng quan kho Bình Dương</h1><p>Thứ Năm, 26/11/2026 · Cập nhật lúc 14:32</p></div>
+        <div class="toolbar"><span class="chip" aria-pressed="true">Hôm nay</span><span class="chip" aria-pressed="false">7 ngày</span><span class="chip" aria-pressed="false">30 ngày</span></div>
+      </div>
+
+      <section class="card" aria-labelledby="h-todo" style="border-color:var(--ink);border-width:2px">
+        <h2 id="h-todo">Cần xử lý ngay</h2>
+        <p class="sub">4 việc đang chờ bạn. Làm từ trên xuống sẽ tránh được chậm giao hàng.</p>
+        <ul class="todo">
+          <li><span class="ws-badge" data-tone="danger"><i aria-hidden="true">✕</i>Hết hạn</span><div class="t"><b>Mì gói tôm chua cay 75g, lô L2501B</b><span>412 thùng tại A2-03-1 đã tự loại khỏi tồn khả dụng từ 18/08/2026, không xuất được. Lập phiếu hủy hoặc trả nhà cung cấp.</span></div><a class="ws-btn" href="Disposal.dc.html">Lập phiếu hủy</a></li>
+          <li><span class="ws-badge" data-tone="info"><i aria-hidden="true">i</i>Chờ duyệt</span><div class="t"><b>Phiếu nhập PNK-2026-0412, Công ty Vinamilk Miền Nam</b><span>Nhận 118 / 120 thùng. Thủ kho Hoàng Văn Nam gửi lúc 13:05.</span></div><a class="ws-btn" href="Receipt.dc.html">Xem và duyệt</a></li>
+          <li><span class="ws-badge" data-tone="warning"><i aria-hidden="true">!</i>Trễ giao</span><div class="t"><b>5 đơn xuất quá hạn giao trong ngày</b><span>Đơn XK-2026-0933 thiếu 40 chai dầu ăn 2L; tồn khả dụng còn 48.</span></div><a class="ws-btn" data-variant="secondary" href="Main.dc.html">Xem đơn trễ</a></li>
+          <li><span class="ws-badge" data-tone="warning"><i aria-hidden="true">!</i>Lệch kiểm kê</span><div class="t"><b>Kiểm kê KK-2026-0009: SKU-0418 lệch 7,0%, vượt ngưỡng 5%</b><span>Cần đếm lại trước khi duyệt điều chỉnh.</span></div><a class="ws-btn" data-variant="secondary" href="Main.dc.html">Giao đếm lại</a></li>
+        </ul>
+      </section>
+
+      <div class="grid-kpi">
+        <div class="ws-kpi"><span class="ws-kpi-label">Phiếu chờ duyệt</span><span class="ws-kpi-value">7</span><span class="ws-kpi-delta">Tăng 2 so với hôm qua</span><span class="ws-kpi-meta">Cập nhật lúc 14:32</span></div>
+        <div class="ws-kpi"><span class="ws-kpi-label">Lô hết hạn hoặc sắp hết hạn (60 ngày)</span><span class="ws-kpi-value">2</span><span class="ws-kpi-delta">Giữ nguyên so với hôm qua</span><span class="ws-kpi-meta">Cập nhật lúc 14:32</span></div>
+        <div class="ws-kpi"><span class="ws-kpi-label">Tồn dưới định mức</span><span class="ws-kpi-value">1</span><span class="ws-kpi-delta">Giữ nguyên so với hôm qua</span><span class="ws-kpi-meta">Cập nhật lúc 14:32</span></div>
+        <div class="ws-kpi"><span class="ws-kpi-label">Đơn xuất đang trễ</span><span class="ws-kpi-value">5</span><span class="ws-kpi-delta">Giữ nguyên so với hôm qua</span><span class="ws-kpi-meta">Cập nhật lúc 14:32</span></div>
+      </div>
+
+      <div class="cols">
+        <section class="card" style="flex:2 1 520px" aria-labelledby="h-chart">
+          <h2 id="h-chart">Nhập và xuất trong 7 ngày qua</h2>
+          <p class="sub">Đơn vị: thùng. Thứ Năm là hôm nay, chưa đủ ngày.</p>
+          <div class="legend"><span><i style="background:var(--info-fg)"></i>Nhập kho</span><span><i style="background:var(--warning-fg)"></i>Xuất kho</span></div>
+          <svg class="chart" viewBox="0 0 640 260" role="img" aria-label="Biểu đồ cột nhập và xuất kho theo ngày, từ thứ Sáu đến thứ Năm">
+            <line class="grid" x1="40" y1="20" x2="630" y2="20"/><line class="grid" x1="40" y1="80" x2="630" y2="80"/><line class="grid" x1="40" y1="140" x2="630" y2="140"/><line class="grid" x1="40" y1="200" x2="630" y2="200"/>
+            <text x="34" y="205" text-anchor="end">0</text><text x="34" y="145" text-anchor="end">200</text><text x="34" y="85" text-anchor="end">400</text><text x="34" y="25" text-anchor="end">600</text>
+            <rect class="nhap" x="62" y="104" width="30" height="96" rx="4"/><rect class="xuat" x="96" y="80" width="30" height="120" rx="4"/>
+            <rect class="nhap" x="146" y="68" width="30" height="132" rx="4"/><rect class="xuat" x="180" y="116" width="30" height="84" rx="4"/>
+            <rect class="nhap" x="230" y="44" width="30" height="156" rx="4"/><rect class="xuat" x="264" y="92" width="30" height="108" rx="4"/>
+            <rect class="nhap" x="314" y="140" width="30" height="60" rx="4"/><rect class="xuat" x="348" y="56" width="30" height="144" rx="4"/>
+            <rect class="nhap" x="398" y="86" width="30" height="114" rx="4"/><rect class="xuat" x="432" y="104" width="30" height="96" rx="4"/>
+            <rect class="nhap" x="482" y="62" width="30" height="138" rx="4"/><rect class="xuat" x="516" y="128" width="30" height="72" rx="4"/>
+            <rect class="nhap" x="566" y="152" width="30" height="48" rx="4"/><rect class="xuat" x="600" y="170" width="26" height="30" rx="4"/>
+            <g text-anchor="middle"><text x="94" y="228">T6</text><text x="178" y="228">T7</text><text x="262" y="228">CN</text><text x="346" y="228">T2</text><text x="430" y="228">T3</text><text x="514" y="228">T4</text><text x="598" y="228">T5</text></g>
+          </svg>
+        </section>
+        <section class="card" style="flex:1 1 320px" aria-labelledby="h-act">
+          <h2 id="h-act">Hoạt động gần đây</h2>
+          <ul class="act">
+            <li><time>14:20</time><span><b>Ngô Thu Hà</b> xác nhận xuất kho XK-2026-0931</span></li>
+            <li><time>13:58</time><span><b>Hoàng Văn Nam</b> gửi duyệt PNK-2026-0412</span></li>
+            <li><time>11:42</time><span><b>Lê Minh Khoa</b> nhắc giám đốc duyệt PO-2026-0193</span></li>
+            <li><time>11:20</time><span><b>Võ Thanh Tùng</b> hoàn tất đếm kiểm kê KK-2026-0009</span></li>
+            <li><time>10:05</time><span><b>Trần Mỹ Linh</b> đảo chiều phiếu điều chỉnh ĐC-0219</span></li>
+          </ul>
+          <a class="ws-btn" data-variant="ghost" href="Main.dc.html" style="align-self:flex-start">Xem toàn bộ nhật ký</a>
+        </section>
+      </div>
+    </main>
+  </div>
+</div>
+</x-dc>
+<script type="text/x-dc" data-dc-script data-props='{"$preview":{"width":768,"height":1024}}'>
+class Component extends DCLogic {
+  renderVals() { return {}; }
+}
+</script>
+</body>
+</html>

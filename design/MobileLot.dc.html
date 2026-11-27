@@ -1,0 +1,45 @@
+<!doctype html>
+<html lang="vi">
+<head>
+<meta charset="utf-8">
+<title>Lô và hạn dùng</title>
+<script src="./support.js"></script>
+<link rel="stylesheet" href="ds/warestack/tokens.css">
+<link rel="stylesheet" href="ds/warestack/components/bundle.css">
+<link rel="stylesheet" href="app.css">
+</head>
+<body>
+<x-dc>
+<helmet>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;600;700&display=swap">
+<style>body{margin:0}</style>
+</helmet>
+<div class="m">
+  <header class="m-top">
+    <a href="MobileOrders.dc.html" class="ws-muted" style="text-decoration:none">‹ Chọn đơn mua</a>
+    <h1>Lô và hạn dùng</h1>
+    <span class="ws-muted"><span class="nb">PO-2026-0187</span> · Mặt hàng 1 / 3</span>
+  </header>
+  <main class="m-body">
+    <div class="m-card">
+      <strong>Sữa tươi tiệt trùng 1L</strong>
+      <span class="ws-muted">SKU-0412 · Đơn đặt 120 thùng</span>
+      <div class="ws-qty-msg" style="display:flex;gap:var(--space-2);align-items:center"><span class="ws-badge" data-tone="success"><i aria-hidden="true">✓</i>Đã quét</span><span>Mã vạch khớp mặt hàng</span></div>
+    </div>
+    <div class="field"><label for="lot" style="font-weight:600">Số lô</label><input class="input" id="lot" value="L2406A" style="min-height:56px;font-size:20px" /></div>
+    <div class="field"><label for="exp" style="font-weight:600">Hạn dùng</label><input class="input" id="exp" value="12/03/2027" style="min-height:56px;font-size:20px" /><span class="hint">Định dạng ngày/tháng/năm.</span></div>
+    <div class="ws-qty-msg" style="display:flex;gap:var(--space-2);align-items:center"><span class="ws-badge" data-tone="success"><i aria-hidden="true">✓</i>Hạn còn 106 ngày</span><span>Đủ điều kiện nhập kho</span></div>
+    <div class="field"><label for="loc" style="font-weight:600">Vị trí cất hàng gợi ý</label><input class="input" id="loc" value="A1-02-3" style="min-height:56px;font-size:20px" /></div>
+  </main>
+  <div style="padding:var(--space-4);background:var(--surface-200);border-top:1px solid var(--border)">
+    <a class="ws-btn" data-size="primary" href="MobileReceive.dc.html">Tiếp tục: nhập số lượng</a>
+  </div>
+</div>
+</x-dc>
+<script type="text/x-dc" data-dc-script data-props='{"$preview":{"width":390,"height":844}}'>
+class Component extends DCLogic {
+  renderVals() { return {}; }
+}
+</script>
+</body>
+</html>

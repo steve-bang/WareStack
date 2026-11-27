@@ -1,0 +1,33 @@
+<!doctype html>
+<html lang="vi">
+<head>
+<meta charset="utf-8">
+<title>Mở thùng</title>
+<script src="./support.js"></script>
+<link rel="stylesheet" href="ds/warestack/tokens.css">
+<link rel="stylesheet" href="ds/warestack/components/bundle.css">
+<link rel="stylesheet" href="app.css">
+</head>
+<body>
+<x-dc>
+<helmet>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;600;700&display=swap">
+<style>body{margin:0}</style>
+</helmet>
+<div class="m">
+  <header class="m-top">
+    <a href="MobileStock.dc.html" class="ws-muted" style="text-decoration:none">‹ Tồn kho</a>
+    <h1>Mở thùng</h1>
+    <span class="ws-muted">Đổi thùng thành hộp lẻ</span>
+  </header>
+  <main class="m-body"><div class="m-card"><strong>Sữa tươi tiệt trùng 1L</strong><span class="ws-muted">Lô L2406A · A1-02-3 · hạn 12/03/2027</span><div class="row"><span>Tồn thùng</span><span><strong>1.040</strong></span></div><div class="field"><label>Số thùng mở</label><input class="input" inputmode="numeric" value="2" style="font-size:24px;min-height:56px"></div><div class="row"><span>Ra hộp lẻ (1 thùng = 12)</span><span><strong style="font:700 32px/40px var(--font-sans);font-variant-numeric:tabular-nums">24 hộp</strong></span></div></div><div class="m-card"><div class="field"><label>Lý do (bắt buộc)</label><select class="input"><option>Bán lẻ</option><option>Hàng mẫu</option><option>Khác</option></select></div></div><div class="ws-qty-msg" style="display:flex;gap:var(--space-2);align-items:center"><span class="ws-badge" data-tone="success"><i aria-hidden="true">✓</i>Không cần duyệt</span><span>Tổng giá trị tồn không đổi. Tồn cập nhật ngay.</span></div></main>
+  <div style="padding:var(--space-4);background:var(--surface-200);border-top:1px solid var(--border);display:flex;flex-direction:column;gap:var(--space-2)"><a class="ws-btn" data-size="primary" href="MobileOpenBox.dc.html">Xác nhận mở thùng</a><a class="ws-btn" data-size="mobile" data-variant="ghost" href="MobileStock.dc.html">Hủy</a></div>
+</div>
+</x-dc>
+<script type="text/x-dc" data-dc-script data-props='{"$preview":{"width":390,"height":844}}'>
+class Component extends DCLogic {
+  renderVals() { return {}; }
+}
+</script>
+</body>
+</html>

@@ -1,0 +1,84 @@
+<!doctype html>
+<html lang="vi">
+<head>
+<meta charset="utf-8">
+<title>Nhận hàng</title>
+<script src="./support.js"></script>
+<link rel="stylesheet" href="ds/warestack/tokens.css">
+<link rel="stylesheet" href="ds/warestack/components/bundle.css">
+<link rel="stylesheet" href="app.css">
+</head>
+<body>
+<x-dc>
+<helmet>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;600;700&display=swap">
+<style>body{margin:0}</style>
+</helmet>
+<div class="m">
+  <header class="m-top">
+    <a href="MobileTasks.dc.html" class="ws-muted" style="text-decoration:none">‹ Việc của tôi</a>
+    <h1>Nhận hàng <span class="nb">PO-2026-0187</span></h1>
+    <span class="ws-muted">Mặt hàng 1 / 3 · Vinamilk Miền Nam</span>
+  </header>
+  <main class="m-body">
+    <div class="m-card">
+      <strong>Sữa tươi tiệt trùng 1L</strong>
+      <span class="ws-muted">SKU-0412 · Lô L2406A · Hạn 12/03/2027</span>
+      <span class="ws-muted">Đơn đặt 120 thùng. Đã quét mã khớp mặt hàng.</span>
+    </div>
+    <div class="ws-qty" style="max-width:none">
+      <label class="label" for="qty-out">Nhận vào kho (thùng, đã trừ hàng từ chối)</label>
+      <div class="ws-qty-row">
+        <button type="button" aria-label="Giảm 1" onClick="{{ dec }}">−</button>
+        <output id="qty-out" aria-live="polite">{{ qty }}</output>
+        <button type="button" aria-label="Tăng 1" onClick="{{ inc }}">+</button>
+      </div>
+      <sc-if value="{{ isShort }}" hint-placeholder-val="{{ true }}">
+        <div class="ws-qty-msg"><span class="ws-badge" data-tone="warning"><i aria-hidden="true">!</i>Thiếu {{ diff }}</span><span>Thiếu {{ diff }} thùng so với đơn mua. Cần ghi lý do. Quản lý kho quyết định giữ đơn mở chờ giao bù hay đóng đơn.</span></div>
+      </sc-if>
+      <sc-if value="{{ isExact }}" hint-placeholder-val="{{ false }}">
+        <div class="ws-qty-msg"><span class="ws-badge" data-tone="success"><i aria-hidden="true">✓</i>Đủ</span><span>Khớp với đơn mua.</span></div>
+      </sc-if>
+      <sc-if value="{{ isOver }}" hint-placeholder-val="{{ false }}">
+        <div class="ws-qty-msg"><span class="ws-badge" data-tone="warning"><i aria-hidden="true">!</i>Thừa {{ diff }}</span><span>Thừa {{ diff }} thùng so với đơn mua. Cần ghi lý do.</span></div>
+      </sc-if>
+    </div>
+    <div class="m-card">
+      <div class="row"><span>Xe giao</span><strong>120 thùng</strong></div>
+      <div class="row"><span>Hàng từ chối</span><strong>2 thùng</strong></div>
+      <a class="ws-btn" data-variant="secondary" href="MobileReceive.dc.html" style="min-height:var(--control-mobile)">Ghi hàng từ chối và lý do</a>
+    </div>
+    <div class="m-card">
+      <strong>Lô và hạn dùng</strong>
+      <span class="ws-muted">Đã đọc từ tem. Tem không có mã lô thì nhập tay và chụp ảnh tem.</span>
+      <div class="field"><label>Lô</label><input class="input" value="L2406A" style="min-height:var(--control-mobile)"></div>
+      <div class="field"><label>Hạn dùng (ngày/tháng/năm)</label><input class="input" value="12/03/2027" style="min-height:var(--control-mobile)"></div>
+    </div>
+    <div class="m-card">
+      <div class="row"><span>Ảnh biên bản</span><a class="ws-btn" data-variant="secondary" href="MobileReceive.dc.html" style="min-height:var(--control-mobile)">Chụp ảnh</a></div>
+    </div>
+  </main>
+  <div style="padding:var(--space-4);background:var(--surface-200);border-top:1px solid var(--border)">
+    <a class="ws-btn" data-size="primary" href="MobileTasks.dc.html">Xác nhận số lượng</a>
+  </div>
+</div>
+</x-dc>
+<script type="text/x-dc" data-dc-script data-props='{"$preview":{"width":390,"height":844}}'>
+class Component extends DCLogic {
+  constructor(props) { super(props); this.state = { qty: 118 }; }
+  renderVals() {
+    const q = this.state.qty, d = q - 120;
+    return {
+      qty: q,
+      diff: Math.abs(d),
+      isShort: d < 0,
+      isExact: d === 0,
+      isOver: d > 0,
+      dec: () => this.setState({ qty: Math.max(0, q - 1) }),
+      inc: () => this.setState({ qty: q + 1 })
+    };
+  }
+}
+</script>
+</body>
+</html>

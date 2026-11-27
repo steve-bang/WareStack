@@ -1,0 +1,21 @@
+# Chạy với PostgreSQL: docker compose -f docker-compose.yml -f docker-compose.postgres.yml up -d --build
+services:
+  warestack:
+    environment:
+      DATABASE_URL: postgres://warestack:${POSTGRES_PASSWORD:?đặt POSTGRES_PASSWORD trong .env}@db:5432/warestack
+    depends_on:
+      db: { condition: service_healthy }
+  db:
+    image: postgres:16-alpine
+    environment:
+      POSTGRES_USER: warestack
+      POSTGRES_PASSWORD: ${POSTGRES_PASSWORD}
+      POSTGRES_DB: warestack
+    volumes: ["pgdata:/var/lib/postgresql/data"]
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U warestack"]
+      interval: 5s
+      retries: 10
+    restart: unless-stopped
+volumes:
+  pgdata:

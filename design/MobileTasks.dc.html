@@ -1,0 +1,57 @@
+<!doctype html>
+<html lang="vi">
+<head>
+<meta charset="utf-8">
+<title>Việc của tôi</title>
+<script src="./support.js"></script>
+<link rel="stylesheet" href="ds/warestack/tokens.css">
+<link rel="stylesheet" href="ds/warestack/components/bundle.css">
+<link rel="stylesheet" href="app.css">
+</head>
+<body>
+<x-dc>
+<helmet>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;600;700&display=swap">
+<style>body{margin:0}</style>
+</helmet>
+<div class="m">
+  <header class="m-top">
+    <span class="ws-muted">Kho Bình Dương · Thứ Năm 26/11</span>
+    <h1>Việc của tôi</h1>
+  </header>
+  <main class="m-body">
+    <a class="m-card" href="MobileReceive.dc.html" style="text-decoration:none;color:inherit;border:2px solid var(--ink)">
+      <div class="row"><strong>Nhận hàng <span class="nb">PO-2026-0187</span></strong><span class="ws-badge" data-tone="info"><i aria-hidden="true">i</i>Đang nhận</span></div>
+      <span class="ws-muted">Vinamilk Miền Nam · Cổng 2 · 3 mặt hàng</span>
+      <div class="m-prog" role="progressbar" aria-valuenow="1" aria-valuemin="0" aria-valuemax="3" aria-label="Đã nhận 1 trên 3 mặt hàng"><i style="width:33%"></i></div>
+      <span class="ws-muted">Đã nhận 1 / 3 mặt hàng</span>
+      <span class="ws-btn" data-size="primary" style="margin-top:var(--space-2)">Tiếp tục nhận hàng</span>
+    </a>
+    <div class="m-card">
+      <div class="row"><strong>Soạn đơn <span class="nb">XK-2026-0933</span></strong><span class="ws-badge" data-tone="warning"><i aria-hidden="true">!</i>Trễ giao</span></div>
+      <span class="ws-muted">12 dòng hàng · tuyến A1 đến B2 · giao trước 16:00</span>
+    </div>
+    <div class="m-card">
+      <div class="row"><strong>Kiểm kê khu B</strong><span class="ws-badge" data-tone="warning"><i aria-hidden="true">!</i>Đếm lại</span></div>
+      <span class="ws-muted">42 vị trí lệch trên 5%. Đếm lại từ vị trí <span class="nb">B1-01-1</span>.</span>
+    </div>
+    <div class="m-card">
+      <div class="row"><strong>Chuyển kho <span class="nb">CK-2026-0071</span></strong><span class="ws-badge" data-tone="neutral"><i aria-hidden="true">•</i>Chưa bắt đầu</span></div>
+      <span class="ws-muted">Sang Kho Hà Nội · 6 pallet</span>
+    </div>
+  <div class="m-card"><strong>Việc khác</strong><a class="ws-btn" data-size="mobile" data-variant="ghost" href="MobilePutaway.dc.html">Cất hàng PNK-2026-0388</a><a class="ws-btn" data-size="mobile" data-variant="ghost" href="MobileTransfer.dc.html">Chuyển kho CK-2026-0071</a><a class="ws-btn" data-size="mobile" data-variant="ghost" href="MobileReturn.dc.html">Khách trả hàng TH-2026-0009</a></div></main>
+  <nav class="m-tab" aria-label="Điều hướng chính">
+    <a href="MobileTasks.dc.html" aria-current="page"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M9 11l3 3 8-8M20 12v7H4V5h9"/></svg>Việc</a>
+    <a href="MobileScan.dc.html" class="scan"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 8V4h4M16 4h4v4M20 16v4h-4M8 20H4v-4M7 12h10"/></svg>Quét</a>
+    <a href="MobileStock.dc.html"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="m3 7 9-4 9 4-9 4zM3 7v10l9 4 9-4V7"/></svg>Tồn kho</a>
+    <a href="MobileProfile.dc.html"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="8" r="4"/><path d="M4 21a8 8 0 0 1 16 0"/></svg>Tôi</a>
+  </nav>
+</div>
+</x-dc>
+<script type="text/x-dc" data-dc-script data-props='{"$preview":{"width":390,"height":844}}'>
+class Component extends DCLogic {
+  renderVals() { return {}; }
+}
+</script>
+</body>
+</html>

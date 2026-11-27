@@ -1,0 +1,43 @@
+<!doctype html>
+<html lang="vi">
+<head>
+<meta charset="utf-8">
+<title>Đảo chiều phiếu</title>
+<script src="./support.js"></script>
+<link rel="stylesheet" href="ds/warestack/tokens.css">
+<link rel="stylesheet" href="ds/warestack/components/bundle.css">
+<link rel="stylesheet" href="app.css">
+</head>
+<body>
+<x-dc>
+<helmet>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;600;700&display=swap">
+<style>body{margin:0}.scrim{position:absolute;inset:0;background:var(--ink);opacity:.55}.dlg{position:relative;z-index:2;width:min(560px,92vw);background:var(--surface-200);border-radius:var(--radius-lg);box-shadow:var(--shadow-raised);padding:var(--space-5);display:flex;flex-direction:column;gap:var(--space-4);color:var(--ink)}.dlg h2{margin:0;font:600 22px/30px var(--font-sans)}</style>
+</helmet>
+<div style="position:relative;min-height:900px;overflow:hidden">
+  <div class="app" aria-hidden="true">
+    <div class="main"><main class="content">
+      <div class="page-h"><div><h1>Phiếu nhập kho PNK-2026-0388</h1><p>Từ đơn mua PO-2026-0175 · Nhà phân phối Gạo Việt</p></div><span class="ws-badge" data-tone="success"><i aria-hidden="true">✓</i>Hoàn tất</span></div>
+      <div class="ws-table-wrap"><table class="ws-table"><thead><tr><th>SKU</th><th>Tên sản phẩm</th><th>Lô</th><th class="num">Nhận</th><th>ĐVT</th></tr></thead><tbody><tr><td>SKU-0722</td><td>Gạo thơm ST25 5kg</td><td>L2503F</td><td class="num">100</td><td>Bao</td></tr></tbody></table></div>
+    </main></div>
+  </div>
+  <div class="scrim"></div>
+  <div style="position:absolute;inset:0;display:flex;align-items:center;justify-content:center;z-index:2;padding:16px">
+    <div class="dlg" role="dialog" aria-modal="true" aria-labelledby="dlg-t">
+      <h2 id="dlg-t">Đảo chiều phiếu PNK-2026-0388?</h2>
+      <p style="margin:0">Hệ thống tạo một phiếu đảo ngược. Phiếu gốc được giữ nguyên để đối chiếu và không thể sửa.</p>
+      <div class="ws-table-wrap"><table class="ws-table" data-density="compact"><thead><tr><th>Sản phẩm</th><th class="num">Khả dụng trước</th><th class="num">Thay đổi</th><th class="num">Khả dụng sau</th></tr></thead><tbody><tr><td>Gạo thơm ST25 5kg</td><td class="num">810</td><td class="num">−100</td><td class="num">710</td></tr></tbody></table></div>
+      <div class="notice"><span>Tồn kho giảm 100 bao ngay khi bạn xác nhận. Việc này không hoàn tác được, chỉ có thể tạo phiếu nhập mới.</span></div>
+      <div class="field"><label for="why">Lý do đảo chiều (bắt buộc)</label><input class="input" id="why" placeholder="Ví dụ: Nhập nhầm nhà cung cấp" /></div>
+      <div class="toolbar" style="justify-content:flex-end"><a class="ws-btn" data-variant="secondary" href="Reverse.dc.html">Giữ nguyên phiếu</a><a class="ws-btn" data-variant="danger" href="Reverse.dc.html">Đảo chiều phiếu</a></div>
+    </div>
+  </div>
+</div>
+</x-dc>
+<script type="text/x-dc" data-dc-script data-props='{"$preview":{"width":1440,"height":900}}'>
+class Component extends DCLogic {
+  renderVals() { return {}; }
+}
+</script>
+</body>
+</html>

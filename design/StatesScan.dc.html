@@ -1,0 +1,25 @@
+<!doctype html>
+<html lang="vi">
+<head>
+<meta charset="utf-8">
+<title>Trạng thái khi quét mã</title>
+<script src="./support.js"></script>
+<link rel="stylesheet" href="ds/warestack/tokens.css">
+<link rel="stylesheet" href="ds/warestack/components/bundle.css">
+<link rel="stylesheet" href="app.css">
+</head>
+<body>
+<x-dc>
+<helmet>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;600;700&display=swap">
+<style>body{margin:0}</style>
+</helmet>
+<div class="app"><main class="content" style="max-width:1344px;margin:0 auto;padding:var(--space-6)"><div class="page-h"><div><h1>Trạng thái khi quét mã</h1><p>Quy tắc chung cho mọi màn có quét: điện thoại, máy quét USB và máy quét Bluetooth. Người dùng luôn có đường nhập tay, nhưng nhập tay luôn bị ghi lại.</p></div></div><div class="form-grid" style="grid-template-columns:repeat(2,1fr);gap:var(--space-4)"><section class="card"><h2>Mã chưa có trong hệ thống</h2><div class="notice" style="background:var(--warning-bg);color:var(--warning-fg)"><span><strong><i aria-hidden="true">!</i> Chưa biết mã này.</strong> Mã 8934563138165 chưa gắn với sản phẩm nào.</span></div><dl class="x-kvl"><dt>Người dùng thấy</dt><dd>Hai nút: "Gắn vào sản phẩm" (cần quyền Danh mục) và "Nhập SKU". Không cho xác nhận dòng.</dd><dt>Hệ thống ghi</dt><dd>Lần quét thất bại, kèm người quét và thiết bị.</dd></dl></section><section class="card"><h2>Mã gắn cho hai sản phẩm</h2><div class="notice" style="background:var(--danger-bg);color:var(--danger-fg)"><span><strong><i aria-hidden="true">✕</i> Trùng mã vạch.</strong> Mã 8934563138165 đã gắn cho SKU-0418. Không thể gắn thêm cho SKU-0419.</span></div><dl class="x-kvl"><dt>Người dùng thấy</dt><dd>Chặn ngay ở màn Thêm hoặc Sửa sản phẩm, chỉ rõ sản phẩm đang giữ mã.</dd><dt>Hệ thống ghi</dt><dd>Không tạo bản ghi. Báo người dùng sửa.</dd></dl></section><section class="card"><h2>Quét sai sản phẩm</h2><div class="notice" style="background:var(--danger-bg);color:var(--danger-fg)"><span><strong><i aria-hidden="true">✕</i> Sai sản phẩm.</strong> Cần SKU-0412 nhưng đã quét SKU-0418.</span></div><dl class="x-kvl"><dt>Người dùng thấy</dt><dd>Màn đỏ, rung và âm báo. Nút Xác nhận vẫn khóa. Quét lại đúng mã mới mở.</dd><dt>Hệ thống ghi</dt><dd>Lần quét sai, để tính tỷ lệ lỗi.</dd></dl></section><section class="card"><h2>Sai lô theo hạn dùng sớm nhất</h2><div class="notice" style="background:var(--warning-bg);color:var(--warning-fg)"><span><strong><i aria-hidden="true">!</i> Không phải lô nên lấy trước.</strong> Cần lô L2406A (hạn 12/03/2027), đã quét lô L2410B (hạn 10/09/2027).</span></div><dl class="x-kvl"><dt>Người dùng thấy</dt><dd>Cho tiếp nếu chọn lý do (lô cũ bị hỏng, khách yêu cầu). Không có lý do thì không đi tiếp.</dd><dt>Hệ thống ghi</dt><dd>Lý do chọn lô khác, hiện trong nhật ký.</dd></dl></section><section class="card"><h2>Hàng hết hạn hoặc đang giữ chất lượng</h2><div class="notice" style="background:var(--danger-bg);color:var(--danger-fg)"><span><strong><i aria-hidden="true">✕</i> Không được dùng.</strong> Lô L2501B đã hết hạn 18/08/2026 và đang ở trạng thái chờ hủy.</span></div><dl class="x-kvl"><dt>Người dùng thấy</dt><dd>Khóa hoàn toàn. Nút duy nhất: "Báo Quản lý kho".</dd><dt>Hệ thống ghi</dt><dd>Cảnh báo gửi Quản lý kho, vào Việc cần xử lý.</dd></dl></section><section class="card"><h2>Mã rách hoặc mờ</h2><div class="notice" style="background:var(--info-bg);color:var(--info-fg)"><span><strong><i aria-hidden="true">i</i> Nhập tay.</strong> Không đọc được mã sau 3 lần quét.</span></div><dl class="x-kvl"><dt>Người dùng thấy</dt><dd>Mở ô nhập SKU, bắt buộc ghi lý do ("tem rách", "tem mờ"). Chụp ảnh tem nếu là hàng nhận.</dd><dt>Hệ thống ghi</dt><dd>Đánh dấu "nhập tay". Tính vào tỷ lệ nhập tay của Năng suất.</dd></dl></section><section class="card"><h2>Quét trùng liên tiếp</h2><div class="notice" style="background:var(--info-bg);color:var(--info-fg)"><span><strong><i aria-hidden="true">i</i> Đã quét rồi.</strong> Cùng một mã trong 1,5 giây thì chỉ tính 1 lần.</span></div><dl class="x-kvl"><dt>Người dùng thấy</dt><dd>Rung nhẹ, không cộng thêm. Quá số lượng cần thì cảnh báo thừa.</dd><dt>Hệ thống ghi</dt><dd>Chỉ ghi lần đầu.</dd></dl></section><section class="card"><h2>Mất mạng khi đang quét</h2><div class="notice" style="background:var(--warning-bg);color:var(--warning-fg)"><span><strong><i aria-hidden="true">!</i> Đang ngoại tuyến.</strong> Lần quét được lưu trên máy, đồng bộ khi có mạng.</span></div><dl class="x-kvl"><dt>Người dùng thấy</dt><dd>Biểu tượng ngoại tuyến và số lần quét chờ đồng bộ. Vẫn quét tiếp bình thường.</dd><dt>Hệ thống ghi</dt><dd>Giờ quét thật. Có xung đột (hàng đã bị người khác lấy) thì báo Quản lý kho xử lý.</dd></dl></section></div></main></div>
+</x-dc>
+<script type="text/x-dc" data-dc-script data-props='{"$preview":{"width":1440,"height":1400}}'>
+class Component extends DCLogic {
+  renderVals() { return {}; }
+}
+</script>
+</body>
+</html>

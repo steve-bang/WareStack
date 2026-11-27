@@ -1,0 +1,7 @@
+/* Bổ sung cho bản chạy thật: ô chống spam, thông báo lỗi và xác nhận khi gửi form */
+.hp{position:absolute;left:-9999px;width:1px;height:1px;opacity:0}
+.l-err{margin:0;color:var(--danger-fg);background:var(--danger-bg);border-radius:8px;padding:10px 12px;font-size:14px;line-height:22px}
+.l-done{background:var(--surface-200);color:var(--ink);border-radius:12px;padding:28px}
+.l-done b{font-size:20px}
+.l-done p{margin:8px 0 0;color:var(--ink-muted)}
+.l-form a{color:var(--accent-text)}

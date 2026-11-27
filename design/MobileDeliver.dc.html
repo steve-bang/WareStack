@@ -1,0 +1,25 @@
+<!doctype html>
+<html lang="vi">
+<head>
+<meta charset="utf-8">
+<title>Giao hàng</title>
+<script src="./support.js"></script>
+<link rel="stylesheet" href="ds/warestack/tokens.css">
+<link rel="stylesheet" href="ds/warestack/components/bundle.css">
+<link rel="stylesheet" href="app.css">
+</head>
+<body>
+<x-dc>
+<helmet>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;600;700&display=swap">
+<style>body{margin:0}</style>
+</helmet>
+<div class="m"><header class="m-top"><a href="MobileTasks.dc.html" class="ws-muted" style="text-decoration:none">‹ Quay lại</a><h1>Giao hàng <span class="nb">GH-2026-0212</span></h1><span class="ws-muted">Đại lý Thành Công · 12 Nguyễn Thị Minh Khai, Thủ Dầu Một</span></header><main class="m-body"><div class="m-card"><strong>Hàng giao</strong><div class="row"><span>SKU-0412 Sữa tươi 1L</span><strong>20 thùng</strong></div><div class="row"><span>SKU-0903 Đường 1kg</span><strong>10 thùng</strong></div><span class="ws-muted">Tiền thu hộ (COD): Không</span></div><div class="m-card"><strong>Khách nhận</strong><div class="field"><label>Số thùng nhận đủ</label><input class="input" value="30" style="min-height:var(--control-mobile)"></div><div class="field"><label>Số thùng móp, trả lại</label><input class="input" value="0" style="min-height:var(--control-mobile)"></div></div><div class="m-card"><strong>Xác nhận</strong><div class="field"><label>Người nhận</label><input class="input" value="Nguyễn Thành Công" style="min-height:var(--control-mobile)"></div><div style="height:96px;border:1px dashed var(--border-strong);border-radius:var(--radius-md);display:flex;align-items:center;justify-content:center" class="ws-muted">Khách ký tại đây</div><a class="ws-btn" data-size="mobile" data-variant="secondary" href="MobileDeliver.dc.html">Chụp ảnh hàng đã giao</a></div></main><div style="padding:var(--space-4);background:var(--surface-200);border-top:1px solid var(--border);display:flex;flex-direction:column;gap:var(--space-2)"><a class="ws-btn" data-size="primary" href="MobileTasks.dc.html">Xác nhận đã giao</a><a class="ws-btn" data-size="mobile" data-variant="ghost" href="MobileDeliverFail.dc.html">Giao không thành</a></div></div>
+</x-dc>
+<script type="text/x-dc" data-dc-script data-props='{"$preview":{"width":390,"height":844}}'>
+class Component extends DCLogic {
+  renderVals() { return {}; }
+}
+</script>
+</body>
+</html>

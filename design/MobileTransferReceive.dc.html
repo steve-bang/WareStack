@@ -1,0 +1,25 @@
+<!doctype html>
+<html lang="vi">
+<head>
+<meta charset="utf-8">
+<title>Nhận hàng chuyển kho</title>
+<script src="./support.js"></script>
+<link rel="stylesheet" href="ds/warestack/tokens.css">
+<link rel="stylesheet" href="ds/warestack/components/bundle.css">
+<link rel="stylesheet" href="app.css">
+</head>
+<body>
+<x-dc>
+<helmet>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;600;700&display=swap">
+<style>body{margin:0}</style>
+</helmet>
+<div class="m"><header class="m-top"><a href="MobileTasks.dc.html" class="ws-muted" style="text-decoration:none">‹ Việc của tôi</a><h1>Nhận hàng <span class="nb">CK-2026-0031</span></h1><span class="ws-muted">Kho Bình Dương → Kho Long An · Mặt hàng 1 / 2</span></header><main class="m-body"><div class="m-card"><strong>Sữa tươi tiệt trùng 1L</strong><span class="ws-muted">SKU-0412 · Lô L2406A · Hạn 12/03/2027</span><span class="ws-badge" data-tone="success"><i aria-hidden="true">✓</i>Tem khớp lô và hạn</span><div class="row"><span>Chuyển đi</span><strong>50 thùng</strong></div></div><div class="m-card"><strong>Số lượng</strong><div class="field"><label>Nhận được (thùng)</label><input class="input" value="" placeholder="Nhập số đếm được" style="min-height:var(--control-mobile)"></div><div class="field"><label>Hỏng hoặc từ chối (thùng)</label><input class="input" value="0" placeholder="" style="min-height:var(--control-mobile)"></div><div class="row"><span>Nhận vào kho</span><strong>Chờ nhập</strong></div></div><div class="m-card"><strong>Nhiệt độ khi nhận</strong><div class="field"><label>Nhiệt độ (°C), cần 2 đến 8</label><input class="input" value="" placeholder="Nhập nhiệt độ" style="min-height:var(--control-mobile)"></div><a class="ws-btn" data-size="mobile" data-variant="secondary" href="MobileTransferReceive.dc.html">Chụp ảnh hàng</a></div></main><div style="padding:var(--space-4);background:var(--surface-200);border-top:1px solid var(--border);display:flex;flex-direction:column;gap:var(--space-2)"><a class="ws-btn" data-size="primary" href="MobileTransferReceive.dc.html">Xác nhận mặt hàng này</a><span class="ws-muted" style="text-align:center">Nhận thiếu thì phiếu chuyển sang Nhận lệch, không chặn việc nhận.</span></div></div>
+</x-dc>
+<script type="text/x-dc" data-dc-script data-props='{"$preview":{"width":390,"height":844}}'>
+class Component extends DCLogic {
+  renderVals() { return {}; }
+}
+</script>
+</body>
+</html>

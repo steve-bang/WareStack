@@ -1,0 +1,63 @@
+<!doctype html>
+<html lang="vi">
+<head>
+<meta charset="utf-8">
+<title>Kiểm kê mù</title>
+<script src="./support.js"></script>
+<link rel="stylesheet" href="ds/warestack/tokens.css">
+<link rel="stylesheet" href="ds/warestack/components/bundle.css">
+<link rel="stylesheet" href="app.css">
+</head>
+<body>
+<x-dc>
+<helmet>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;600;700&display=swap">
+<style>body{margin:0}</style>
+</helmet>
+<div class="m">
+  <header class="m-top">
+    <a href="MobileTasks.dc.html" class="ws-muted" style="text-decoration:none">‹ Việc của tôi</a>
+    <h1>Kiểm kê khu B</h1>
+    <span class="ws-muted">Vị trí 1 / 42 · Lần đếm 2</span>
+  </header>
+  <main class="m-body">
+    <div class="m-card" style="border:2px solid var(--ink)">
+      <span class="ws-muted">Vị trí đang đếm</span>
+      <strong style="font:700 40px/48px var(--font-sans)"><span class="nb">B1-01-1</span></strong>
+    </div>
+    <div class="m-card"><div class="row"><span>1. Quét vị trí</span><span class="ws-badge" data-tone="success"><i aria-hidden="true">✓</i>Đúng vị trí</span></div><div class="row"><span>2. Quét sản phẩm (tùy chọn)</span><a class="ws-btn" data-size="mobile" data-variant="secondary" href="MobileCamera.dc.html">Quét</a></div></div>
+    <div class="notice" style="font-size:16px"><span>Vị trí này lệch ở lần đếm trước. Hãy đếm lại từng thùng. Hệ thống không hiện số tồn để bạn đếm khách quan.</span></div>
+    <div class="m-card">
+      <strong>Nước tương đậu nành 500ml</strong>
+      <span class="ws-muted">SKU-0418 · Lô L2405C</span>
+    </div>
+    <div class="ws-qty" style="max-width:none">
+      <label class="label" for="cnt-out">Số lượng đếm được (thùng)</label>
+      <div class="ws-qty-row">
+        <button type="button" aria-label="Giảm 1" onClick="{{ dec }}">−</button>
+        <output id="cnt-out" aria-live="polite">{{ qty }}</output>
+        <button type="button" aria-label="Tăng 1" onClick="{{ inc }}">+</button>
+      </div>
+    </div>
+  </main>
+  <div style="padding:var(--space-4);background:var(--surface-200);border-top:1px solid var(--border);display:flex;flex-direction:column;gap:var(--space-2)">
+    <a class="ws-btn" data-size="primary" href="MobileCount.dc.html">Xác nhận số đếm</a>
+    <a class="ws-btn" data-size="mobile" data-variant="secondary" href="MobileCount.dc.html">Vị trí trống</a>
+  </div>
+</div>
+</x-dc>
+<script type="text/x-dc" data-dc-script data-props='{"$preview":{"width":390,"height":844}}'>
+class Component extends DCLogic {
+  constructor(props) { super(props); this.state = { qty: 0 }; }
+  renderVals() {
+    const q = this.state.qty;
+    return {
+      qty: q,
+      dec: () => this.setState({ qty: Math.max(0, q - 1) }),
+      inc: () => this.setState({ qty: q + 1 })
+    };
+  }
+}
+</script>
+</body>
+</html>

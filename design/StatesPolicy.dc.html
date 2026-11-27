@@ -1,0 +1,25 @@
+<!doctype html>
+<html lang="vi">
+<head>
+<meta charset="utf-8">
+<title>Trạng thái: Chính sách kho</title>
+<script src="./support.js"></script>
+<link rel="stylesheet" href="ds/warestack/tokens.css">
+<link rel="stylesheet" href="ds/warestack/components/bundle.css">
+<link rel="stylesheet" href="app.css">
+</head>
+<body>
+<x-dc>
+<helmet>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;600;700&display=swap">
+<style>body{margin:0}.sk{height:16px;border-radius:4px;background:var(--surface-300)}.sk-row{display:flex;gap:16px;padding:12px 0;border-top:1px solid var(--border)}.sg{display:grid;grid-template-columns:repeat(auto-fit,minmax(420px,1fr));gap:var(--space-4)}.banner{display:flex;gap:var(--space-3);align-items:center;flex-wrap:wrap;padding:var(--space-3);border-radius:var(--radius-md);font-weight:600}</style>
+</helmet>
+<div class="app"><div class="content" style="flex:1 1 auto;width:100%;max-width:1360px;margin:0 auto;padding:var(--space-6) var(--space-5)"><div class="page-h"><div><h1>Trạng thái: Chính sách kho</h1><p>Mọi trạng thái của màn Chính sách kho, gồm cả xung đột khi hai người cùng sửa.</p></div></div><div class="sg"><section class="card"><h2>Đang tải</h2><p class="sub">Khung xương theo hình các thẻ chính sách, bố cục không nhảy.</p><div aria-busy="true" style="display:flex;flex-direction:column;gap:var(--space-3)"><div class="sk" style="width:35%"></div><div class="sk" style="width:90%"></div><div class="sk" style="width:90%"></div><div class="sk" style="width:90%"></div><div class="sk" style="width:35%;margin-top:12px"></div><div class="sk" style="width:90%"></div></div></section><section class="card"><h2>Chưa đặt riêng</h2><p class="sub">Kho chưa có chính sách riêng nên đang dùng của công ty.</p><div class="ws-empty"><strong>Kho Bình Dương dùng chính sách của công ty</strong><span class="ws-muted">Chưa có chính sách nào đặt riêng cho kho này. Chỉ đặt riêng khi kho cần khác công ty.</span><a class="ws-btn" data-variant="secondary" href="PolicySettings.dc.html">Chọn chính sách để đặt riêng</a></div></section><section class="card"><h2>Lỗi tải</h2><p class="sub">Nói rõ kho vẫn chạy theo bản đang áp dụng.</p><div class="banner" style="background:var(--danger-bg);color:var(--danger-fg)"><span class="ws-badge" data-tone="danger"><i aria-hidden="true">✕</i>Lỗi</span><span style="flex:1">Không tải được chính sách kho. Kho vẫn dùng bản đang áp dụng, không bị ảnh hưởng.</span><a class="ws-btn" data-variant="secondary" href="PolicySettings.dc.html">Thử lại</a></div></section><section class="card"><h2>Chỉ xem (Quản lý kho)</h2><p class="sub">Không có quyền đổi: giữ nguyên nội dung nhưng khóa điều khiển, nêu ai đổi được.</p><div class="banner" style="background:var(--surface-100);color:var(--ink)"><span class="ws-badge" data-tone="neutral"><i aria-hidden="true">•</i>Chỉ xem</span><span style="flex:1">Chỉ Chủ tài khoản và Giám đốc đổi được chính sách. Cần đổi thì gửi yêu cầu cho Nguyễn Văn Phúc.</span><a class="ws-btn" data-variant="secondary" href="PolicySettings.dc.html">Gửi yêu cầu đổi</a></div><div style="opacity:.6;pointer-events:none;margin-top:var(--space-3)"><label class="x-opt" aria-checked="true"><input type="radio" checked disabled><span><strong>Tự loại khỏi tồn khả dụng</strong></span></label></div></section><section class="card"><h2>Xung đột khi lưu</h2><p class="sub">Hai người cùng sửa một chính sách: không ghi đè âm thầm.</p><div class="banner" style="background:var(--warning-bg);color:var(--warning-fg)"><span class="ws-badge" data-tone="warning"><i aria-hidden="true">!</i>Đã có thay đổi</span><span style="flex:1">Phạm Quốc Bảo vừa đổi chính sách này lúc 17:40. Tải lại để xem bản mới rồi đổi tiếp.</span><a class="ws-btn" data-variant="secondary" href="PolicySettings.dc.html">Tải lại</a></div></section><section class="card"><h2>Lưu không thành công</h2><p class="sub">Giữ lựa chọn của bạn trên màn hình, chính sách cũ vẫn áp dụng.</p><div class="banner" style="background:var(--danger-bg);color:var(--danger-fg)"><span class="ws-badge" data-tone="danger"><i aria-hidden="true">✕</i>Lỗi</span><span style="flex:1">Chưa lưu được. Chính sách cũ vẫn đang áp dụng và lựa chọn của bạn vẫn còn đây.</span><a class="ws-btn" data-variant="secondary" href="PolicySettings.dc.html">Lưu lại</a></div></section></div></div></div>
+</x-dc>
+<script type="text/x-dc" data-dc-script data-props='{"$preview":{"width":1440,"height":1180}}'>
+class Component extends DCLogic {
+  renderVals() { return {}; }
+}
+</script>
+</body>
+</html>

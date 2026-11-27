@@ -1,0 +1,54 @@
+<!doctype html>
+<html lang="vi">
+<head>
+<meta charset="utf-8">
+<title>Soạn hàng</title>
+<script src="./support.js"></script>
+<link rel="stylesheet" href="ds/warestack/tokens.css">
+<link rel="stylesheet" href="ds/warestack/components/bundle.css">
+<link rel="stylesheet" href="app.css">
+</head>
+<body>
+<x-dc>
+<helmet>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;600;700&display=swap">
+<style>body{margin:0}</style>
+</helmet>
+<div class="m">
+  <header class="m-top">
+    <a href="MobileTasks.dc.html" class="ws-muted" style="text-decoration:none">‹ Việc của tôi</a>
+    <h1>Soạn đơn <span class="nb">PX-2026-0412</span></h1>
+    <div class="m-prog" role="progressbar" aria-valuenow="9" aria-valuemin="0" aria-valuemax="14" aria-label="Đã soạn 9 trên 14 dòng hàng"><i style="width:64%"></i></div>
+    <span class="ws-muted">Dòng 10 / 14 · giao trước 16:00</span>
+  </header>
+  <main class="m-body">
+    <div class="m-card" style="border:2px solid var(--ink)">
+      <span class="ws-muted">Đi tới vị trí</span>
+      <strong style="font:700 40px/48px var(--font-sans)"><span class="nb">A1-02-3</span></strong>
+      <span class="ws-muted">Khu A, dãy 1, kệ 2, tầng 3</span>
+    </div>
+    <div class="m-card">
+      <strong>Sữa tươi tiệt trùng 1L</strong>
+      <span class="ws-muted">SKU-0412</span>
+      <div class="row"><span>Cần lấy</span><strong style="font:700 32px/40px var(--font-sans);font-variant-numeric:tabular-nums">30 thùng</strong></div>
+      <div class="ws-qty-msg" style="display:flex;gap:var(--space-2);align-items:center"><span class="ws-badge" data-tone="info"><i aria-hidden="true">i</i>Lấy lô này trước</span><span>Lô L2406A, hạn 12/03/2027, hết hạn sớm nhất</span></div>
+    </div>
+    <div class="m-card">
+      <div class="row"><span>1. Quét vị trí</span><span class="ws-badge" data-tone="success"><i aria-hidden="true">✓</i>Đúng vị trí</span></div>
+      <div class="row"><span>2. Quét sản phẩm</span><span class="ws-badge" data-tone="neutral"><i aria-hidden="true">•</i>Chưa quét</span></div>
+    </div>
+  </main>
+  <div style="padding:var(--space-4);background:var(--surface-200);border-top:1px solid var(--border);display:flex;flex-direction:column;gap:var(--space-2)">
+    <a class="ws-btn" data-size="primary" href="MobilePickWrongLot.dc.html">Quét sản phẩm</a>
+    <span class="ws-muted" style="text-align:center">Nút Xác nhận mở khi quét đúng vị trí và sản phẩm.</span>
+    <a class="ws-btn" data-size="mobile" data-variant="ghost" href="MobilePickShort.dc.html">Báo thiếu hàng</a>
+  </div>
+</div>
+</x-dc>
+<script type="text/x-dc" data-dc-script data-props='{"$preview":{"width":390,"height":844}}'>
+class Component extends DCLogic {
+  renderVals() { return {}; }
+}
+</script>
+</body>
+</html>

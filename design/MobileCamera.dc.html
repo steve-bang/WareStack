@@ -1,0 +1,33 @@
+<!doctype html>
+<html lang="vi">
+<head>
+<meta charset="utf-8">
+<title>Quét mã</title>
+<script src="./support.js"></script>
+<link rel="stylesheet" href="ds/warestack/tokens.css">
+<link rel="stylesheet" href="ds/warestack/components/bundle.css">
+<link rel="stylesheet" href="app.css">
+</head>
+<body>
+<x-dc>
+<helmet>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;600;700&display=swap">
+<style>body{margin:0}</style>
+</helmet>
+<div class="m">
+  <header class="m-top">
+    <a href="MobilePick.dc.html" class="ws-muted" style="text-decoration:none">‹ Quay lại</a>
+    <h1>Quét mã bằng camera</h1>
+    <span class="ws-muted">Hướng camera vào mã vạch hoặc mã QR</span>
+  </header>
+  <main class="m-body"><div role="img" aria-label="Khung ngắm camera, đang tìm mã" style="position:relative;height:320px;border-radius:var(--radius-lg);background:#1b1f27;display:flex;align-items:center;justify-content:center;overflow:hidden"><div style="width:230px;height:150px;border:3px solid #fff;border-radius:12px;box-shadow:0 0 0 999px rgba(0,0,0,.45)"></div><span style="position:absolute;bottom:12px;left:0;right:0;text-align:center;color:#fff;font-size:14px">Giữ máy ổn định, cách mã 15 đến 25 cm</span></div><div class="m-card"><div class="row"><span>Đang chờ</span><span>Mã sản phẩm SKU-0412</span></div><div style="display:flex;gap:var(--space-2);flex-wrap:wrap"><a class="ws-btn" data-size="mobile" data-variant="secondary" href="MobileCamera.dc.html">Bật đèn</a><a class="ws-btn" data-size="mobile" data-variant="secondary" href="MobileCamera.dc.html">Nhập mã bằng tay</a></div></div><div class="ws-qty-msg" style="display:flex;gap:var(--space-2);align-items:center"><span class="ws-badge" data-tone="warning"><i aria-hidden="true">!</i>Mã không đọc được</span><span>Lau ống kính hoặc bật đèn. Mã rách thì nhập tay.</span></div></main>
+  <div style="padding:var(--space-4);background:var(--surface-200);border-top:1px solid var(--border);display:flex;flex-direction:column;gap:var(--space-2)"><a class="ws-btn" data-size="mobile" data-variant="ghost" href="MobileCamera.dc.html">Dùng máy quét Bluetooth</a><span class="ws-muted" style="text-align:center">Cần cho phép camera. Nếu bị từ chối, bật lại trong cài đặt trình duyệt.</span></div>
+</div>
+</x-dc>
+<script type="text/x-dc" data-dc-script data-props='{"$preview":{"width":390,"height":844}}'>
+class Component extends DCLogic {
+  renderVals() { return {}; }
+}
+</script>
+</body>
+</html>

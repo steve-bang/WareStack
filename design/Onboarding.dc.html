@@ -1,0 +1,57 @@
+<!doctype html>
+<html lang="vi">
+<head>
+<meta charset="utf-8">
+<title>Thiết lập kho đầu tiên</title>
+<script src="./support.js"></script>
+<link rel="stylesheet" href="ds/warestack/tokens.css">
+<link rel="stylesheet" href="ds/warestack/components/bundle.css">
+<link rel="stylesheet" href="app.css">
+</head>
+<body>
+<x-dc>
+<helmet>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;600;700&display=swap">
+<style>body{margin:0}</style>
+</helmet>
+<div class="app" style="justify-content:center">
+  <div class="content" style="flex:1 1 auto;max-width:1120px;width:100%;padding:var(--space-6) var(--space-5)">
+    <div class="logo"><i></i>WareStack</div>
+    <div class="page-h">
+      <div><h1>Thiết lập kho đầu tiên</h1><p>Mất khoảng 10 phút. Bạn có thể dừng và quay lại bất cứ lúc nào, dữ liệu đã nhập được giữ lại.</p></div>
+    </div>
+    <div class="cols">
+      <aside class="card" style="flex:0 1 280px" aria-label="Các bước thiết lập">
+        <ol class="stepper-v">
+          <li data-state="done"><b aria-hidden="true">✓</b>Thông tin công ty</li>
+          <li data-state="done"><b aria-hidden="true">✓</b>Tạo kho</li>
+          <li aria-current="step"><b aria-hidden="true">3</b>Nhập sản phẩm</li>
+          <li><b aria-hidden="true">4</b>Mời nhân viên</li>
+        </ol>
+        <p class="sub">Đơn vị tính thông dụng (cái, hộp, thùng, kg, lít) đã có sẵn. Bạn chỉ cần thêm đơn vị riêng của doanh nghiệp.</p>
+      </aside>
+      <section class="card" style="flex:2 1 600px" aria-labelledby="h-import">
+        <h2 id="h-import">Nhập sản phẩm từ Excel</h2>
+        <p class="sub">Dùng file Excel bạn đang quản lý kho. Hệ thống sẽ ghép cột giúp bạn ở bước sau.</p>
+        <div class="dropzone">
+          <strong>Kéo thả file Excel vào đây</strong>
+          <span class="hint">Hỗ trợ .xlsx và .csv, tối đa 5.000 dòng mỗi lần nhập.</span>
+          <div class="toolbar"><a class="ws-btn" href="Onboarding.dc.html">Chọn file từ máy</a><a class="ws-btn" data-variant="secondary" href="Onboarding.dc.html">Tải file mẫu</a></div>
+        </div>
+        <div class="form-grid">
+          <div class="field"><label for="sku">Mã SKU bắt đầu bằng</label><input class="input" id="sku" value="SKU-" /><span class="hint">Dùng khi file của bạn chưa có mã sản phẩm.</span></div>
+          <div class="field"><label for="uom">Đơn vị tính mặc định</label><input class="input" id="uom" value="Thùng" /><span class="hint">Có thể đổi riêng cho từng sản phẩm sau.</span></div>
+        </div>
+        <div class="toolbar" style="justify-content:space-between"><a class="ws-btn" data-variant="ghost" href="Onboarding.dc.html">Quay lại</a><div class="toolbar"><a class="ws-btn" data-variant="secondary" href="Onboarding.dc.html">Bỏ qua, nhập sau</a><a class="ws-btn" href="Onboarding.dc.html">Tiếp tục</a></div></div>
+      </section>
+    </div>
+  </div>
+</div>
+</x-dc>
+<script type="text/x-dc" data-dc-script data-props='{"$preview":{"width":1440,"height":820}}'>
+class Component extends DCLogic {
+  renderVals() { return {}; }
+}
+</script>
+</body>
+</html>

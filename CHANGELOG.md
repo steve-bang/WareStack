@@ -1,0 +1,36 @@
+# Changelog
+
+## 1.3.0 - Nâng cấp giao diện và trải nghiệm
+
+- Design system mới: bảng màu xanh lục - xanh navy, token đổ bóng và bo góc, sidebar tối, thanh trên mờ kính, nút/ô nhập/bảng/chip đồng bộ (src/styles/ui.css).
+- Bố cục mới: sidebar thu gọn được, ngăn kéo menu trên điện thoại, chọn kho làm việc (cookie ws_wh), bảng lệnh Ctrl/Cmd+K.
+- Tổng quan viết lại: lời chào, lối tắt theo vai trò, KPI có biểu tượng, khối "Cần xử lý ngay", lô sắp hết hạn, sức chứa kho, nhật ký tiếng Việt đầy đủ.
+- Đăng nhập có khung thương hiệu; trạng thái tải (skeleton) và lỗi có nút thử lại; hộp xác nhận trong trang thay cho confirm của trình duyệt.
+
+## 1.2.0 (2026-11-27)
+
+- Vai trò riêng: tạo, sửa quyền, xóa vai trò, gán cho người dùng; quyền áp dụng ngay. Quyền Cài đặt chỉ chủ tài khoản có. 5 vai trò mặc định giữ nguyên.
+- Cấu trúc kho: cấu hình dãy, số kệ, số tầng, sức chứa mỗi vị trí; sơ đồ và cây cấu trúc hiện % sức chứa, thêm chỉ số Mức sử dụng sức chứa. Quyền mới `layout.manage` (chủ tài khoản, quản lý kho).
+- Báo cáo: thêm Tuổi tồn (nhóm 30/60/90 ngày) và Năng suất theo người.
+- Trung tâm thông báo (`/app/notifications`): việc cần xử lý và hoạt động của đồng nghiệp, có đánh dấu đã đọc. Chuông trên thanh trên mở trang này.
+- Bàn giao ca (`/app/handover`): ghi chú cho ca sau kèm ảnh chụp tình hình kho, người nhận ca xác nhận (người lập không tự xác nhận).
+
+## 1.1.0 (2026-11-27)
+
+Rà soát bám sát thiết kế.
+
+- Chuyển kho giữa hai kho: lập phiếu (giữ chỗ), xe rời kho (trừ tồn, đang vận chuyển), nhận hàng (nhận được, hỏng, từ chối), nhận lệch và chốt chênh lệch. Hàng đang vận chuyển hiện ở banner trang Tồn kho và trong Việc cần xử lý.
+- Báo cáo: tab Nhập xuất tồn theo tháng và kho (kèm giá vốn nếu có quyền), Tồn thấp, Hạn dùng, Giá trị tồn, Hao hụt và hủy.
+- Cài đặt tách mục có menu trái: Công ty, Người dùng (thêm người dùng, đổi vai trò, lọc, đăng nhập cuối), Phân quyền (ma trận quyền), Chính sách duyệt, Khóa kỳ, Nhật ký, Hồ sơ (đổi mật khẩu, giao diện sáng, tối, tương phản cao).
+- Kho và vị trí: sơ đồ dãy, kệ, tầng với bộ lọc trạng thái, cây cấu trúc và chi tiết vị trí.
+- Tồn kho: xuất Excel (CSV), phân trang, chuyển kho. Xuất kho: thanh bước và bộ lọc có số đếm. Thanh trên: ô tìm Ctrl K, mở Hồ sơ từ tên người dùng. Sidebar thêm Chuyển kho và Kiểm kê.
+- Dữ liệu mẫu có sẵn một phiếu chuyển kho đang vận chuyển.
+
+## 1.0.0 (2026-11-27)
+
+Phiên bản đầu tiên để demo và chạy production.
+
+- Website giới thiệu (14 trang gồm 8 bài Đào tạo), form đăng ký dùng thử lưu lead, sitemap, robots.
+- Ứng dụng: tổng quan, việc cần xử lý, danh mục, tồn kho theo lô và hạn dùng (FEFO), nhập kho (đơn mua, duyệt theo hạn mức, phiếu nhận hàng, duyệt nhập), xuất kho (đơn bán, giữ hàng, đợt soạn, chuyến giao hàng, khách trả hàng), chuyển kho, kiểm kê, nhập tồn đầu, quét mã, báo cáo, nhật ký, cài đặt, người dùng, khóa kỳ.
+- Lưu trữ: tệp JSON (demo) hoặc PostgreSQL qua `DATABASE_URL`, cùng giao diện `DataStore`.
+- REST `/api/v1/*`, `/api/health`; Dockerfile và docker-compose (có bản kèm PostgreSQL).
