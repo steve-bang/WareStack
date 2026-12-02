@@ -1946,6 +1946,41 @@
    "w": 1440,
    "x": 1560,
    "y": 177136
+  },
+  "Traceability.dc.html": {
+   "x": 0,
+   "y": 178736,
+   "w": 1440,
+   "h": 984,
+   "title": "Truy xuất lô (1440)"
+  },
+  "Recall.dc.html": {
+   "x": 1560,
+   "y": 178736,
+   "w": 1440,
+   "h": 1064,
+   "title": "Thu hồi lô hàng (1440)"
+  },
+  "Marketplaces.dc.html": {
+   "x": 3120,
+   "y": 178736,
+   "w": 1440,
+   "h": 989,
+   "title": "Kết nối sàn TMĐT (1440)"
+  },
+  "Carriers.dc.html": {
+   "x": 0,
+   "y": 180088,
+   "w": 1440,
+   "h": 1152,
+   "title": "Hãng vận chuyển (1440)"
+  },
+  "AccountingExport.dc.html": {
+   "x": 1560,
+   "y": 180088,
+   "w": 1440,
+   "h": 1097,
+   "title": "Xuất kế toán (1440)"
   }
  },
  "createdOnFiles": {
