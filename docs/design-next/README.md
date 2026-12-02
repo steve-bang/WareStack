@@ -11,3 +11,13 @@
 | AccountingExport | Xuất bút toán sang phần mềm kế toán |
 
 Cách kết nối với từng sàn, hãng và hệ thống truy xuất của nhà nước cần xác nhận khi triển khai.
+
+## Đợt 2 (02/12/2026)
+
+| Bảng | Mục đích |
+| --- | --- |
+| MobileTrace | Truy xuất lô khi quét tem tại kho |
+| MobileRecall | Nhận lại hàng thu hồi, ghi số lượng và lý do |
+| Forecast | Dự báo, đề xuất đặt hàng, phân loại ABC, tồn chết |
+| ApiWebhooks | Khóa API và webhook cho phần mềm khác |
+| AiDocs | AI đọc chứng từ nhà cung cấp, người dùng kiểm tra trước khi lưu |
