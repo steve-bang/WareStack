@@ -21,3 +21,12 @@ Cách kết nối với từng sàn, hãng và hệ thống truy xuất của nh
 | Forecast | Dự báo, đề xuất đặt hàng, phân loại ABC, tồn chết |
 | ApiWebhooks | Khóa API và webhook cho phần mềm khác |
 | AiDocs | AI đọc chứng từ nhà cung cấp, người dùng kiểm tra trước khi lưu |
+
+## Đợt 3: mở rộng theo ngành
+
+| Bảng | Mục đích |
+| --- | --- |
+| Serial | Tra serial: nguồn nhập, khách mua, bảo hành |
+| Portal | Cổng nhà cung cấp: xác nhận đơn, hẹn giao, nộp chứng từ |
+| Entities | Nhiều pháp nhân và đăng nhập một lần (SSO) |
+| ThreePL | Kho nhiều chủ hàng: tồn và phí dịch vụ tách riêng |

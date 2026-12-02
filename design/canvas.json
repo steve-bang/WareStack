@@ -2016,6 +2016,34 @@
    "w": 1440,
    "h": 960,
    "title": "Đọc chứng từ bằng AI (1440)"
+  },
+  "Serial.dc.html": {
+   "x": 0,
+   "y": 183800,
+   "w": 1440,
+   "h": 1000,
+   "title": "Serial và bảo hành (1440)"
+  },
+  "Portal.dc.html": {
+   "x": 1560,
+   "y": 183800,
+   "w": 1440,
+   "h": 960,
+   "title": "Cổng nhà cung cấp (1440)"
+  },
+  "Entities.dc.html": {
+   "x": 3120,
+   "y": 183800,
+   "w": 1440,
+   "h": 1010,
+   "title": "Pháp nhân và SSO (1440)"
+  },
+  "ThreePL.dc.html": {
+   "x": 0,
+   "y": 185000,
+   "w": 1440,
+   "h": 1010,
+   "title": "Kho nhiều chủ hàng 3PL (1440)"
   }
  },
  "createdOnFiles": {
