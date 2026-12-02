@@ -1,5 +1,13 @@
 # Changelog
 
+## 1.4.0 (2026-12-02) - Truy xuất và thu hồi lô hàng
+
+- Truy xuất lô (`/app/inventory/trace`): tìm theo số lô, SKU hoặc tên sản phẩm, xem lô nhận từ nhà cung cấp nào, đang ở vị trí nào, đã giao cho khách nào (trừ hàng khách đã trả).
+- Thu hồi lô hàng (`/app/inventory/recalls`): mở đợt thu hồi từ hồ sơ truy xuất, lô tự tạm giữ, lập danh sách khách cần thông báo, ghi nhận khách xác nhận, nhận lại hàng vào khu biệt trữ `BIET-TRU`, đóng đợt khi mọi khách đã xác nhận. Mã đợt dạng `THH-2026-0001`.
+- Quyền mới `recall.manage` (chủ tài khoản và quản lý kho), có trong màn Phân quyền.
+- Đợt thu hồi đang mở hiện ở đầu danh sách "Cần xử lý ngay".
+- Đóng gói và giao phiếu xuất bị chặn khi hàng giữ nằm ở lô đang tạm giữ chất lượng hoặc thu hồi.
+
 ## 1.3.0 - Nâng cấp giao diện và trải nghiệm
 
 - Design system mới: bảng màu xanh lục - xanh navy, token đổ bóng và bo góc, sidebar tối, thanh trên mờ kính, nút/ô nhập/bảng/chip đồng bộ (src/styles/ui.css).

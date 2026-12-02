@@ -108,6 +108,12 @@ export function packIssue(ctx: Ctx, id: string): Issue {
   const issue = mustFind(ctx.db.issues, id, "phiếu xuất");
   if (issue.status !== "picking") throw new DomainError("Phiếu này không ở trạng thái đang soạn.", "conflict");
   if (issue.lines.some((l) => l.short > 0)) throw new DomainError("Phiếu còn thiếu hàng. Giữ hàng bù khi hàng về, hoặc hủy đơn.");
+  for (const l of issue.lines) {
+    for (const a of l.allocations) {
+      const held = mustFind(ctx.db.lots, a.lotId, "lô hàng");
+      if (held.qualityHold) throw new DomainError(`Lô ${held.lotNo} đang tạm giữ chất lượng hoặc thu hồi, không xuất được. Giữ hàng từ lô khác hoặc bỏ tạm giữ.`, "conflict");
+    }
+  }
   for (const l of issue.lines) l.picked = l.qty;
   issue.status = "packed";
   audit(ctx, "issue.pack", issue.no, "Đã soạn và đóng gói");
@@ -119,6 +125,12 @@ export function deliverIssue(ctx: Ctx, id: string): Issue {
   assertCan(ctx, "issue.process");
   const issue = mustFind(ctx.db.issues, id, "phiếu xuất");
   if (issue.status !== "packed") throw new DomainError("Cần soạn và đóng gói xong trước khi giao.", "conflict");
+  for (const l of issue.lines) {
+    for (const a of l.allocations) {
+      const held = mustFind(ctx.db.lots, a.lotId, "lô hàng");
+      if (held.qualityHold) throw new DomainError(`Lô ${held.lotNo} đang tạm giữ chất lượng hoặc thu hồi, không xuất được. Giữ hàng từ lô khác hoặc bỏ tạm giữ.`, "conflict");
+    }
+  }
   for (const l of issue.lines) {
     for (const a of l.allocations) {
       const lot = mustFind(ctx.db.lots, a.lotId, "lô hàng");

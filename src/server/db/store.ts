@@ -58,6 +58,7 @@ export class JsonFileStore implements DataStore {
       this.cache.handovers ??= [];
       this.cache.layouts ??= [];
       this.cache.roles ??= [];
+      this.cache.recalls ??= [];
     } catch {
       this.cache = buildSeed();
       await this.persist(this.cache);

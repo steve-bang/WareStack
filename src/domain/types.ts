@@ -403,6 +403,37 @@ export interface Lead {
   status: "new" | "contacted" | "closed";
 }
 
+export type RecallStatus = "open" | "closed";
+
+/** Thông báo thu hồi gửi cho một khách đã nhận hàng của lô. */
+export interface RecallNotice {
+  customerId: string;
+  /** Số lượng khách còn giữ tại thời điểm mở đợt (đã trừ hàng khách trả trước đó). */
+  delivered: number;
+  issueNos: string[];
+  acknowledgedAt: string | null;
+  acknowledgedBy: string | null;
+  /** Đã nhận lại vào kho qua đợt thu hồi này. */
+  returned: number;
+  note: string;
+}
+
+/** Đợt thu hồi một lô hàng (sản phẩm và số lô). */
+export interface Recall {
+  id: string;
+  no: string;
+  productId: string;
+  lotNo: string;
+  reason: string;
+  status: RecallStatus;
+  notices: RecallNotice[];
+  createdBy: string;
+  createdAt: string;
+  closedBy?: string;
+  closedAt?: string;
+  closeNote?: string;
+}
+
 export interface Db {
   schemaVersion: number;
   company: Company;
@@ -431,4 +462,5 @@ export interface Db {
   handovers: Handover[];
   layouts: RowSpec[];
   roles: CustomRole[];
+  recalls: Recall[];
 }

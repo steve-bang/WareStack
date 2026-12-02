@@ -27,10 +27,11 @@ const ACTION_LABEL: Record<string, string> = {
   "transfer.create": "tạo phiếu chuyển kho", "transfer.send": "xuất chuyển kho", "transfer.receive": "nhận hàng chuyển kho", "transfer.cancel": "hủy chuyển kho", "transfer.close": "đóng phiếu chuyển kho",
   "trip.create": "tạo chuyến giao", "trip.depart": "xuất phát chuyến giao", "trip.complete": "hoàn tất chuyến giao", "trip.fail": "báo giao thất bại", "trip.cancel": "hủy chuyến giao",
   "user.create": "thêm người dùng", "user.role": "đổi vai trò người dùng", "user.activate": "mở lại tài khoản", "user.deactivate": "khóa tài khoản", "user.password_reset": "đặt lại mật khẩu",
+  "recall.create": "mở đợt thu hồi", "recall.ack": "ghi nhận khách xác nhận thu hồi", "recall.receive": "nhận lại hàng thu hồi", "recall.close": "đóng đợt thu hồi",
   "wave.create": "tạo đợt lấy hàng", "wave.complete": "hoàn tất đợt lấy hàng", "wave.cancel": "hủy đợt lấy hàng",
 };
 
-const TAG_ICON: Record<string, IconName> = { "Hết hạn": "hourglass", "Trễ giao": "truck", "Tạm giữ": "shield", "Thiếu hàng": "box", "Tồn thấp": "trend", "Chờ duyệt": "check", "Chờ nhận": "swap" };
+const TAG_ICON: Record<string, IconName> = { "Hết hạn": "hourglass", "Trễ giao": "truck", "Tạm giữ": "shield", "Thiếu hàng": "box", "Tồn thấp": "trend", "Chờ duyệt": "check", "Chờ nhận": "swap", "Thu hồi": "shield" };
 
 function greeting(now: Date) {
   const h = (now.getUTCHours() + 7) % 24;

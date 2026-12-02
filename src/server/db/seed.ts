@@ -20,7 +20,7 @@ const emptyDb = (): Db => ({
     policy: { poThreshold: 50_000_000, poApprovalEnabled: true, receiptApprovalEnabled: true, expiryWarnDays: 60 },
   },
   users: [], warehouses: [], categories: [], products: [], suppliers: [], customers: [], lots: [],
-  purchaseOrders: [], receipts: [], salesOrders: [], issues: [], movements: [], audit: [], counters: {}, leads: [], counts: [], waves: [], returns: [], trips: [], periods: [], whTransfers: [], handovers: [], layouts: [], roles: [],
+  purchaseOrders: [], receipts: [], salesOrders: [], issues: [], movements: [], audit: [], counters: {}, leads: [], counts: [], waves: [], returns: [], trips: [], periods: [], whTransfers: [], handovers: [], layouts: [], roles: [], recalls: [],
 });
 
 /** Dữ liệu mẫu cho demo. Ngày hết hạn tính từ hôm nay để cảnh báo luôn có ý nghĩa. */

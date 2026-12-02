@@ -23,6 +23,7 @@ const GROUPS: { title?: string; items: Item[] }[] = [
       { href: "/app/transfers", label: "Chuyển kho", icon: "swap" },
       { href: "/app/inventory/counts", label: "Kiểm kê", icon: "check" },
       { href: "/app/inventory", label: "Tồn kho", icon: "box" },
+      { href: "/app/inventory/trace", label: "Truy xuất và thu hồi", icon: "shield" },
       { href: "/app/scan", label: "Quét mã", icon: "search" },
     ],
   },
@@ -35,7 +36,8 @@ export function Sidebar({ taskCount, canSettings, company }: { taskCount: number
   const path = usePathname();
   const { setNavOpen, toggleCollapsed } = useFrame();
   useEffect(() => { setNavOpen(false); }, [path, setNavOpen]);
-  const active = (href: string) => (href === "/app" ? path === "/app" : href === "/app/inventory" ? path === href || (path.startsWith(href + "/") && !path.startsWith("/app/inventory/counts")) : path === href || path.startsWith(href + "/"));
+  const active = (href: string) => (href === "/app" ? path === "/app" : href === "/app/inventory" ? path === href || (path.startsWith(href + "/") && !path.startsWith("/app/inventory/counts") && !path.startsWith("/app/inventory/trace") && !path.startsWith("/app/inventory/recalls"))
+    : href === "/app/inventory/trace" ? path.startsWith("/app/inventory/trace") || path.startsWith("/app/inventory/recalls") : path === href || path.startsWith(href + "/"));
   return (
     <aside className="side" aria-label="Điều hướng">
       <Link href="/app" className="logo" style={{ textDecoration: "none" }}>

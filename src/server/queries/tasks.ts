@@ -21,6 +21,19 @@ export async function getTasks(role: Role): Promise<Task[]> {
   const out: Task[] = [];
   const policy = s.db.company.policy;
 
+  if (can(role, "recall.manage")) {
+    for (const rc of s.db.recalls.filter((x) => x.status === "open")) {
+      const unack = rc.notices.filter((n) => !n.acknowledgedAt).length;
+      const left = rc.notices.reduce((t, n) => t + n.delivered - n.returned, 0);
+      const p = s.product(rc.productId);
+      out.push({
+        id: `recall-${rc.id}`, tone: "danger", tag: "Thu hồi", title: `${rc.no}: ${p.name}, lô ${rc.lotNo}`,
+        detail: unack > 0 ? `Còn ${unack} khách chưa xác nhận, ${fmtNum(left)} ${p.unit.toLowerCase()} chưa thu hồi. Hàng có thể đang được bán.` : `Đã liên lạc đủ khách, còn ${fmtNum(left)} ${p.unit.toLowerCase()} chưa thu hồi.`,
+        href: `/app/inventory/recalls/${rc.id}`, cta: "Mở đợt thu hồi",
+      });
+    }
+  }
+
   for (const lot of s.db.lots) {
     if (lot.onHand <= 0) continue;
     const info = expiryInfo(lot.expiry, s.today, policy.expiryWarnDays);

@@ -39,6 +39,7 @@ export class PostgresStore implements DataStore {
     db.handovers ??= [];
     db.layouts ??= [];
     db.roles ??= [];
+    db.recalls ??= [];
     return db;
   }
 

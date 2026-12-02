@@ -31,6 +31,7 @@ export default async function LotPage({ params }: { params: Promise<{ lotId: str
       {e.tone === "expired" ? <Notice tone="danger">Lô đã hết hạn nên tự loại khỏi tồn khả dụng, không xuất được. Lập phiếu hủy hoặc trả nhà cung cấp.</Notice> : null}
       <dl className="doc-sum">
         <div><dt>Sản phẩm</dt><dd><Link className="link" href={`/app/products/${p.id}`}>{p.sku}</Link> {p.name}</dd></div>
+        <div><dt>Truy xuất</dt><dd><Link className="link" href={`/app/inventory/trace?p=${p.id}&lot=${encodeURIComponent(lot.lotNo)}`}>Lô này đã giao cho ai</Link></dd></div>
         <div><dt>Vị trí</dt><dd>{s.warehouseName(lot.warehouseId)}, {lot.locationCode}</dd></div>
         <div><dt>Hạn dùng</dt><dd><LifeBar label={e.label} tone={e.tone} percent={e.percent} sub={lot.expiry?.split("-").reverse().join("/")} /></dd></div>
         <div><dt>Tồn</dt><dd className="big">{fmtNum(lot.onHand)}</dd></div>

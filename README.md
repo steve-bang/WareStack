@@ -92,4 +92,6 @@ Các trang giới thiệu nằm ở `src/app/(marketing)`, nội dung HTML ở `
 
 ## Tài liệu và thiết kế
 
-Xem `docs/README.md` (hướng dẫn sử dụng, ảnh giao diện) và thư mục `design/` (thiết kế gốc).
+Xem `docs/README.md` (hướng dẫn sử dụng, ảnh giao diện), `docs/design-next/` (thiết kế giai đoạn tiếp theo: truy xuất, thu hồi, kết nối sàn, vận chuyển, kế toán...) và thư mục `design/` (thiết kế gốc và mới).
+
+Bản 1.4.0 đã làm thật phần Truy xuất lô và Thu hồi (`/app/inventory/trace`, `/app/inventory/recalls`). Các màn kết nối sàn, vận chuyển, kế toán mới chỉ có thiết kế.

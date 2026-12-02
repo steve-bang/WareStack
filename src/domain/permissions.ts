@@ -24,14 +24,15 @@ export type Permission =
   | "return.create"
   | "return.approve"
   | "period.lock"
-  | "layout.manage";
+  | "layout.manage"
+  | "recall.manage";
 
 const ALL: Permission[] = [
   "inventory.view", "cost.view", "cost.edit", "catalog.manage", "partner.manage", "po.create", "po.approve",
   "receipt.create", "receipt.approve", "issue.create", "issue.process", "stock.dispose", "settings.manage",
   "audit.view", "report.view", "lead.view",
   "stock.transfer", "stock.import", "count.create", "count.approve",
-  "return.create", "return.approve", "period.lock", "layout.manage",
+  "return.create", "return.approve", "period.lock", "layout.manage", "recall.manage",
 ];
 
 /** Ma trận quyền theo 5 vai trò mặc định (khớp màn Phân quyền theo vai trò). */
@@ -41,7 +42,7 @@ export const ROLE_PERMISSIONS: Record<BaseRole, ReadonlySet<Permission>> = {
   warehouse_manager: new Set<Permission>([
     "inventory.view", "catalog.manage", "partner.manage", "po.create", "receipt.create", "receipt.approve",
     "issue.create", "issue.process", "stock.dispose", "audit.view", "report.view",
-    "stock.transfer", "stock.import", "count.create", "count.approve", "return.create", "return.approve", "layout.manage",
+    "stock.transfer", "stock.import", "count.create", "count.approve", "return.create", "return.approve", "layout.manage", "recall.manage",
   ]),
   accountant: new Set<Permission>(["inventory.view", "cost.view", "cost.edit", "catalog.manage", "partner.manage", "report.view", "audit.view", "return.approve", "period.lock"]),
   warehouse_staff: new Set<Permission>(["inventory.view", "receipt.create", "issue.process", "count.create", "return.create"]),
