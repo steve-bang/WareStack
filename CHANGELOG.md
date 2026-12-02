@@ -1,5 +1,11 @@
 # Changelog
 
+## 1.4.1
+
+- Xuất hồ sơ truy xuất lô và biên bản thu hồi ra CSV (Excel mở đúng tiếng Việt, chặn công thức độc hại): `/api/export/trace`, `/api/export/recall`, cần quyền xem tồn kho.
+- Bản in PDF của hai trang này có tên công ty, ngày in và ô ký (Người lập, Thủ kho, Giám đốc).
+- Gom hàm CSV dùng chung vào `src/lib/csv.ts`.
+
 ## 1.4.0 (2026-12-02) - Truy xuất và thu hồi lô hàng
 
 - Truy xuất lô (`/app/inventory/trace`): tìm theo số lô, SKU hoặc tên sản phẩm, xem lô nhận từ nhà cung cấp nào, đang ở vị trí nào, đã giao cho khách nào (trừ hàng khách đã trả).

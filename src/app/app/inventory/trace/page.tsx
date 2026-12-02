@@ -42,6 +42,8 @@ export default async function TracePage({ searchParams }: { searchParams: Promis
 
       {t && p ? (
         <>
+          <div className="print-only"><b>{s.db.company.name}</b><br />Hồ sơ truy xuất lô {t.lotNo}, in ngày {fmtDate(s.today)}</div>
+          <div className="toolbar"><a className="ws-btn" data-variant="secondary" href={`/api/export/trace?p=${t.productId}&lot=${encodeURIComponent(t.lotNo)}`}>Tải Excel (CSV)</a></div>
           {open ? <Notice tone="danger">Lô này đang có đợt thu hồi <Link className="link" href={`/app/inventory/recalls/${open.id}`}>{open.no}</Link>. Hàng trong kho đã tạm giữ, không xuất được.</Notice> : null}
           <dl className="doc-sum">
             <div><dt>Sản phẩm</dt><dd>{p.sku} {p.name}</dd></div>
@@ -72,6 +74,7 @@ export default async function TracePage({ searchParams }: { searchParams: Promis
             )}
             {t.pendingIssues.length > 0 ? <p className="sub" style={{ marginTop: 12 }}>Đang giữ cho {t.pendingIssues.length} phiếu xuất chưa giao: {t.pendingIssues.map((x) => `${x.issue.no} (${fmtNum(x.qty)})`).join(", ")}. Các phiếu này không đóng gói hoặc giao được khi lô tạm giữ.</p> : null}
           </Card>
+          <div className="print-only sign"><div>Người lập</div><div>Thủ kho</div><div>Giám đốc</div></div>
           {can(user.role, "recall.manage") && !open ? (
             <Card title="Thu hồi lô này" sub="Dùng khi nhà cung cấp, cơ quan quản lý hoặc kiểm tra chất lượng báo lô có vấn đề.">
               <CreateRecallForm productId={t.productId} lotNo={t.lotNo} />

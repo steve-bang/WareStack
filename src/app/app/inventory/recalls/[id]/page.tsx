@@ -7,7 +7,7 @@ import { Card, DocHeader, Notice } from "@/components/ui/page";
 import { recallProgress } from "@/domain/commands/recalls";
 import { can } from "@/domain/permissions";
 import { traceLot } from "@/domain/trace";
-import { fmtDateTime, fmtNum } from "@/lib/format";
+import { fmtDate, fmtDateTime, fmtNum } from "@/lib/format";
 import { requireUser } from "@/server/auth/current-user";
 import { snapshot } from "@/server/queries/shared";
 
@@ -30,6 +30,8 @@ export default async function RecallPage({ params }: { params: Promise<{ id: str
       <DocHeader crumbs={[{ label: "Tồn kho", href: "/app/inventory" }, { label: "Thu hồi", href: "/app/inventory/recalls" }, { label: r.no }]} title={`${r.no}: ${p.name}, lô ${r.lotNo}`}
         status={r.status === "open" ? <Badge tone="danger">Đang thu hồi</Badge> : <Badge tone="success">Đã đóng</Badge>}
         actions={<Link className="ws-btn" data-variant="secondary" href={`/app/inventory/trace?p=${r.productId}&lot=${encodeURIComponent(r.lotNo)}`}>Hồ sơ truy xuất</Link>} />
+      <div className="print-only"><b>{s.db.company.name}</b><br />Biên bản thu hồi {r.no}, in ngày {fmtDate(s.today)}</div>
+      <div className="toolbar"><a className="ws-btn" data-variant="secondary" href={`/api/export/recall?id=${r.id}`}>Tải Excel (CSV)</a></div>
       {r.status === "open" && pr.unacknowledged > 0 ? <Notice tone="danger">Còn {pr.unacknowledged} khách chưa xác nhận đã nhận thông báo. Liên hệ trực tiếp vì hàng có thể đang được bán.</Notice> : null}
       {r.status === "open" && t && t.pendingIssues.length > 0 ? <Notice>Có {t.pendingIssues.length} phiếu xuất chưa giao đang giữ hàng lô này ({t.pendingIssues.map((x) => x.issue.no).join(", ")}). Chúng không đóng gói hoặc giao được, hãy giữ hàng bù từ lô khác.</Notice> : null}
       <dl className="doc-sum">
@@ -51,6 +53,7 @@ export default async function RecallPage({ params }: { params: Promise<{ id: str
         )}
       </Card>
       {manage ? <Card title="Đóng đợt thu hồi" sub="Chỉ đóng được khi mọi khách đã xác nhận. Hàng vẫn tạm giữ, hủy hoặc trả nhà cung cấp ở từng lô."><CloseRecallForm id={r.id} /></Card> : null}
+      <div className="print-only sign"><div>Người lập</div><div>Thủ kho</div><div>Giám đốc</div></div>
       <Card title="Nhật ký đợt thu hồi">
         <ul className="act">{log.map((a) => (<li key={a.id}><time>{fmtDateTime(a.at)}</time><span><b>{s.userName(a.userId)}</b> {a.detail}</span></li>))}</ul>
       </Card>
