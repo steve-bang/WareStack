@@ -47,3 +47,8 @@ Cách kết nối với từng sàn, hãng và hệ thống truy xuất của nh
 | PrintTrace | Hồ sơ truy xuất lô: nguồn gốc và khách đã nhận |
 | PrintRecall | Biên bản thu hồi, khách ký xác nhận |
 | PrintQuarantine | Tem dán hàng thu hồi ở khu biệt trữ |
+
+## Đợt 6: nối vào menu và tổng quan
+
+- Menu bên trái của 168 bảng có thêm "Truy xuất và thu hồi" và "Dự báo và đặt hàng".
+- Màn Tổng quan có việc "Thu hồi" ở đầu danh sách cần xử lý (ảnh: Main-moi.png).
