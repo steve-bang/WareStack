@@ -2072,6 +2072,27 @@
    "w": 390,
    "h": 844,
    "title": "Tra serial (điện thoại)"
+  },
+  "PrintTrace.dc.html": {
+   "x": 0,
+   "y": 187450,
+   "w": 860,
+   "h": 1180,
+   "title": "In hồ sơ truy xuất lô"
+  },
+  "PrintRecall.dc.html": {
+   "x": 980,
+   "y": 187450,
+   "w": 860,
+   "h": 1180,
+   "title": "In biên bản thu hồi"
+  },
+  "PrintQuarantine.dc.html": {
+   "x": 1960,
+   "y": 187450,
+   "w": 860,
+   "h": 1180,
+   "title": "In tem biệt trữ"
   }
  },
  "createdOnFiles": {

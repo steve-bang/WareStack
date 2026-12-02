@@ -39,3 +39,11 @@ Cách kết nối với từng sàn, hãng và hệ thống truy xuất của nh
 | StatesIntegrations | Trạng thái rỗng, đang tải và lỗi của các màn kết nối |
 | MarketplaceConnect | Các bước kết nối gian hàng sàn lần đầu |
 | MobileSerial | Tra serial và bảo hành trên điện thoại |
+
+## Đợt 5: bản in
+
+| Bảng | Mục đích |
+| --- | --- |
+| PrintTrace | Hồ sơ truy xuất lô: nguồn gốc và khách đã nhận |
+| PrintRecall | Biên bản thu hồi, khách ký xác nhận |
+| PrintQuarantine | Tem dán hàng thu hồi ở khu biệt trữ |
