@@ -2044,6 +2044,34 @@
    "w": 1440,
    "h": 1010,
    "title": "Kho nhiều chủ hàng 3PL (1440)"
+  },
+  "ScheduledReports.dc.html": {
+   "x": 0,
+   "y": 186210,
+   "w": 1440,
+   "h": 1040,
+   "title": "Báo cáo định kỳ (1440)"
+  },
+  "StatesIntegrations.dc.html": {
+   "x": 1560,
+   "y": 186210,
+   "w": 1440,
+   "h": 960,
+   "title": "Trạng thái các màn kết nối (1440)"
+  },
+  "MarketplaceConnect.dc.html": {
+   "x": 3120,
+   "y": 186210,
+   "w": 1440,
+   "h": 1040,
+   "title": "Kết nối Shopee, bước 2 (1440)"
+  },
+  "MobileSerial.dc.html": {
+   "x": 4680,
+   "y": 186210,
+   "w": 390,
+   "h": 844,
+   "title": "Tra serial (điện thoại)"
   }
  },
  "createdOnFiles": {

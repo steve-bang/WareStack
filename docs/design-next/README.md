@@ -30,3 +30,12 @@ Cách kết nối với từng sàn, hãng và hệ thống truy xuất của nh
 | Portal | Cổng nhà cung cấp: xác nhận đơn, hẹn giao, nộp chứng từ |
 | Entities | Nhiều pháp nhân và đăng nhập một lần (SSO) |
 | ThreePL | Kho nhiều chủ hàng: tồn và phí dịch vụ tách riêng |
+
+## Đợt 4: hoàn thiện
+
+| Bảng | Mục đích |
+| --- | --- |
+| ScheduledReports | Báo cáo tự gửi qua email, bộ lọc đã lưu |
+| StatesIntegrations | Trạng thái rỗng, đang tải và lỗi của các màn kết nối |
+| MarketplaceConnect | Các bước kết nối gian hàng sàn lần đầu |
+| MobileSerial | Tra serial và bảo hành trên điện thoại |
