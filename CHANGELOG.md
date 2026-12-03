@@ -1,5 +1,9 @@
 # Changelog
 
+## 1.7.2
+
+- Thêm Content-Security-Policy: chỉ nạp tài nguyên từ chính site (cộng Google Fonts), không plugin, không nhúng khung, form chỉ gửi về site, mạng chỉ gọi về site. Chưa dùng nonce nên vẫn cho script nội tuyến mà Next cần; siết thêm sau nếu muốn.
+
 ## 1.7.1
 
 - Thêm lệnh `npm run tenant -- verify`: đối chiếu dữ liệu kho cũ (`ws_state`) với các bảng mới sau khi chuyển, theo số dòng và mã băm nội dung từng loại, cộng thông tin công ty và bộ đếm số chứng từ. Có lệch thì thoát với mã 2.
