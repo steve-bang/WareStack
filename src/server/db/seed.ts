@@ -23,6 +23,16 @@ const emptyDb = (): Db => ({
   purchaseOrders: [], receipts: [], salesOrders: [], issues: [], movements: [], audit: [], counters: {}, leads: [], counts: [], waves: [], returns: [], trips: [], periods: [], whTransfers: [], handovers: [], layouts: [], roles: [], recalls: [],
 });
 
+/** Dữ liệu khởi tạo cho một công ty mới: một chủ tài khoản, một kho, chưa có hàng hay chứng từ. */
+export function buildBlank(input: { companyName: string; ownerName: string; ownerEmail: string; ownerPassword: string }): Db {
+  const db = emptyDb();
+  db.company.name = input.companyName.trim();
+  const initials = input.ownerName.trim().split(/\s+/).slice(-2).map((w) => w[0]?.toUpperCase() ?? "").join("") || "CH";
+  db.users = [{ id: "u_owner", name: input.ownerName.trim(), email: input.ownerEmail.trim().toLowerCase(), role: "owner", initials, passwordHash: hashPassword(input.ownerPassword), active: true }];
+  db.warehouses = [{ id: "wh_1", code: "KC", name: "Kho chính", address: "" }];
+  return db;
+}
+
 /** Dữ liệu mẫu cho demo. Ngày hết hạn tính từ hôm nay để cảnh báo luôn có ý nghĩa. */
 export function buildSeed(now: Date = new Date()): Db {
   const db = emptyDb();

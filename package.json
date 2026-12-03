@@ -1,6 +1,6 @@
 {
   "name": "warestack",
-  "version": "1.5.0",
+  "version": "1.6.0",
   "private": true,
   "type": "module",
   "scripts": {
@@ -10,7 +10,8 @@
     "lint": "eslint .",
     "typecheck": "tsc --noEmit",
     "test": "vitest run",
-    "seed": "tsx scripts/seed.ts"
+    "seed": "tsx --conditions=react-server scripts/seed.ts",
+    "tenant": "tsx --conditions=react-server scripts/tenant.ts"
   },
   "dependencies": {
     "next": "15.5.29",

@@ -61,8 +61,17 @@ export class PgRowStore implements DataStore {
   private snap: Map<string, Map<string, { s: string; pos: number }>> | null = null;
   lastWrite: WriteStats = { inserted: 0, updated: 0, deleted: 0, appended: 0 };
 
-  constructor(url: string) {
-    this.pool = new Pool({ connectionString: url, max: 5 });
+  /** `initial`: dữ liệu khởi tạo khi cơ sở dữ liệu còn trống (mặc định là dữ liệu mẫu). Công ty mới dùng bản trống. */
+  constructor(url: string, private readonly opts: { initial?: () => Db; poolSize?: number } = {}) {
+    this.pool = new Pool({ connectionString: url, max: opts.poolSize ?? 5 });
+    // Kết nối nhàn rỗi bị máy chủ ngắt (khởi động lại, xóa cơ sở) không được làm sập tiến trình; lần truy vấn sau tự nối lại.
+    this.pool.on("error", (e) => console.error("[pg-row-store] kết nối nhàn rỗi lỗi:", e.message));
+  }
+
+  /** Đóng các kết nối. Dùng khi bỏ một kho khỏi bộ nhớ đệm. */
+  async close(): Promise<void> {
+    await this.queue.catch(() => undefined);
+    await this.pool.end();
   }
 
   private init(): Promise<void> {
@@ -87,8 +96,9 @@ export class PgRowStore implements DataStore {
               for (const [k] of COLLECTIONS) (db as unknown as Record<string, unknown>)[k] ??= [];
             }
           }
-          await this.writeAll(c, db ?? buildSeed());
-          await c.query(`INSERT INTO ws_meta (key, data, version) VALUES ('core', $1, 1)`, [coreOf(db ?? buildSeed())]);
+          db ??= (this.opts.initial ?? buildSeed)();
+          await this.writeAll(c, db);
+          await c.query(`INSERT INTO ws_meta (key, data, version) VALUES ('core', $1, 1)`, [coreOf(db)]);
         }
         await c.query("COMMIT");
       } catch (e) {

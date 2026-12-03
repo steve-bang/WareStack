@@ -3,13 +3,15 @@ import { DocHeader, Empty } from "@/components/ui/page";
 import { LeadStatus } from "@/components/features/lead-status";
 import { fmtDateTime } from "@/lib/format";
 import { requirePageAccess } from "@/server/auth/current-user";
-import { getStore } from "@/server/db/store";
+import { notFound } from "next/navigation";
+import { isOperatorSession, operatorStore } from "@/server/db/current";
 
 export const metadata: Metadata = { title: "Khách đăng ký" };
 
 export default async function LeadsPage() {
   await requirePageAccess("lead.view");
-  const db = await getStore().read();
+  if (!(await isOperatorSession())) notFound(); // khách đăng ký từ website thuộc bên vận hành, không thuộc công ty khách
+  const db = await (await operatorStore()).read();
   const rows = [...db.leads].sort((a, b) => b.at.localeCompare(a.at));
   return (
     <>

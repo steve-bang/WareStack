@@ -2,7 +2,7 @@
 
 import { headers } from "next/headers";
 import { newId } from "@/domain/commands/context";
-import { getStore } from "@/server/db/store";
+import { isOperatorSession, operatorStore } from "@/server/db/current";
 import { rateLimit } from "@/server/security/rate-limit";
 import { requirePermission } from "@/server/auth/current-user";
 import { leadSchema } from "@/domain/lead";
@@ -22,7 +22,7 @@ export async function submitLeadAction(source: string, _prev: ActionResult | nul
   const slot = String(form.get("slot") ?? "").slice(0, 60);
   const note = [slot && `Khung giờ: ${slot}`, parsed.data.note].filter(Boolean).join("\n") || undefined;
   try {
-    await getStore().mutate((db) => {
+    await (await operatorStore()).mutate((db) => {
       db.leads.push({ id: newId("ld"), at: new Date().toISOString(), source, status: "new", ...parsed.data, note });
     });
   } catch (e) {
@@ -35,7 +35,8 @@ export async function submitLeadAction(source: string, _prev: ActionResult | nul
 export async function setLeadStatusAction(id: string, status: "new" | "contacted" | "closed"): Promise<ActionResult> {
   return safe(async () => {
     await requirePermission("lead.view");
-    await getStore().mutate((db) => {
+    if (!(await isOperatorSession())) throw new Error("Không có quyền.");
+    await (await operatorStore()).mutate((db) => {
       const l = db.leads.find((x) => x.id === id);
       if (l) l.status = status;
     });

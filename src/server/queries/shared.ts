@@ -5,7 +5,7 @@ import { cache } from "react";
 import { WH_COOKIE } from "@/lib/warehouse";
 import { availableQty, vnToday } from "@/domain/rules";
 import type { Db, Product } from "@/domain/types";
-import { getStore } from "@/server/db/store";
+import { currentStore } from "@/server/db/current";
 
 export interface Snapshot {
   db: Readonly<Db>;
@@ -20,7 +20,7 @@ export interface Snapshot {
 
 /** Ảnh chụp dữ liệu cho một request, kèm các hàm tra cứu tên. */
 export const snapshot = cache(async (): Promise<Snapshot> => {
-  const db = await getStore().read();
+  const db = await (await currentStore()).read();
   setCustomRoles(db.roles);
   const now = new Date();
   const byId = <T extends { id: string }>(list: readonly T[]) => new Map(list.map((x) => [x.id, x]));

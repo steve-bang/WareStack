@@ -3,6 +3,8 @@ export interface SessionPayload {
   uid: string;
   exp: number;
   pv?: number;
+  /** Mã công ty (tenant). Thiếu nghĩa là công ty mặc định. */
+  tid?: string;
 }
 
 const enc = new TextEncoder();

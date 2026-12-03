@@ -1,7 +1,8 @@
 import type { Metadata } from "next";
 import { redirect } from "next/navigation";
 import { getCurrentUser } from "@/server/auth/current-user";
-import { getStore } from "@/server/db/store";
+import { operatorStore } from "@/server/db/current";
+import { controlPlane } from "@/server/db/tenants";
 import { DEMO_PASSWORD } from "@/server/db/seed";
 import { roleLabel, setCustomRoles } from "@/domain/permissions";
 import { LogoMark } from "@/components/ui/logo";
@@ -14,7 +15,9 @@ export default async function LoginPage({ searchParams }: { searchParams: Promis
   if (await getCurrentUser()) redirect("/app");
   const { next } = await searchParams;
   const demo = process.env.DEMO_MODE !== "0";
-  const accounts = demo ? await (async () => { const d = await getStore().read(); setCustomRoles(d.roles); return d.users.map((u) => ({ email: u.email, name: u.name, role: roleLabel(u.role) })); })() : [];
+  const cp = controlPlane();
+  const askCompany = cp ? (await cp.countActive()) > 1 : false; // chỉ hỏi mã công ty khi hệ thống có nhiều công ty
+  const accounts = demo ? await (async () => { const d = await (await operatorStore()).read(); setCustomRoles(d.roles); return d.users.map((u) => ({ email: u.email, name: u.name, role: roleLabel(u.role) })); })() : [];
   return (
     <div className="auth">
       <div className="auth-brand">
@@ -46,7 +49,7 @@ export default async function LoginPage({ searchParams }: { searchParams: Promis
             <h1>Đăng nhập</h1>
             <p className="ws-muted" style={{ margin: "4px 0 0" }}>Dùng email công việc bạn đã đăng ký.</p>
           </div>
-          <LoginForm next={next} demoAccounts={accounts} demoPassword={demo ? DEMO_PASSWORD : null} />
+          <LoginForm next={next} askCompany={askCompany} demoAccounts={accounts} demoPassword={demo ? DEMO_PASSWORD : null} />
         </div>
       </div>
     </div>

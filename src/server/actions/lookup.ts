@@ -4,7 +4,7 @@ import { vnToday } from "@/domain/rules";
 import { findByCode, type CodeHit } from "@/domain/lookup";
 import { rateLimit } from "@/server/security/rate-limit";
 import { requirePermission } from "@/server/auth/current-user";
-import { getStore } from "@/server/db/store";
+import { currentStore } from "@/server/db/current";
 
 export type LookupResult = { ok: true; hits: CodeHit[] } | { ok: false; error: string };
 
@@ -13,7 +13,7 @@ export async function lookupCodeAction(code: string): Promise<LookupResult> {
   try {
     const user = await requirePermission("inventory.view");
     if (!rateLimit(`lookup:${user.id}`, 120, 60_000)) return { ok: false, error: "Tra cứu quá nhanh, thử lại sau ít giây." };
-    const db = await getStore().read();
+    const db = await (await currentStore()).read();
     return { ok: true, hits: findByCode(db, String(code).slice(0, 64), vnToday(new Date())) };
   } catch {
     return { ok: false, error: "Phiên đăng nhập đã hết hoặc bạn không có quyền xem tồn kho." };

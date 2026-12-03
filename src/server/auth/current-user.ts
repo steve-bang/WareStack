@@ -6,7 +6,7 @@ import { can, setCustomRoles, type Permission } from "@/domain/permissions";
 import { DomainError } from "@/domain/errors";
 import type { User } from "@/domain/types";
 import { SESSION_COOKIE, verifySession } from "@/lib/session-token";
-import { getStore } from "@/server/db/store";
+import { currentStore } from "@/server/db/current";
 
 export type SessionUser = Omit<User, "passwordHash">;
 
@@ -15,7 +15,8 @@ export const getCurrentUser = cache(async (): Promise<SessionUser | null> => {
   const jar = await cookies();
   const payload = await verifySession(jar.get(SESSION_COOKIE)?.value);
   if (!payload) return null;
-  const db = await getStore().read();
+  let db;
+  try { db = await (await currentStore()).read(); } catch { return null; } // công ty không còn hoặc đang tạm dừng
   setCustomRoles(db.roles);
   const user = db.users.find((u) => u.id === payload.uid && u.active);
   if (!user || (payload.pv ?? 0) !== (user.pwv ?? 0)) return null;

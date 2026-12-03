@@ -1,5 +1,15 @@
 # Changelog
 
+## 1.6.0
+
+- Mỗi công ty một cơ sở dữ liệu riêng (PostgreSQL): bảng `ws_tenants` giữ danh sách công ty, công ty mới nhận cơ sở `ws_t_<mã>`. Xem `docs/tenants.md`.
+- Đăng nhập có ô Mã công ty khi hệ thống có nhiều công ty. Phiên đăng nhập mang mã công ty (có ký). Giới hạn đăng nhập sai tính theo từng công ty.
+- Lệnh `npm run tenant` để tạo, liệt kê, tạm dừng, mở lại, nâng cấp và xóa công ty. Tạo công ty mới là một cơ sở trống có một chủ tài khoản và một kho.
+- Công ty bị tạm dừng: người dùng bị thoát trong tối đa 15 giây và không đăng nhập lại được.
+- Khách đăng ký từ website chỉ hiện ở công ty mặc định (bên vận hành), công ty khách không thấy.
+- Kết nối nhàn rỗi bị máy chủ ngắt không còn làm sập tiến trình.
+- Thêm 10 test (mã công ty, URL, cách ly dữ liệu giữa hai công ty, tạo lỗi không xóa nhầm, tạm dừng, xóa).
+
 ## 1.5.0
 
 - Kho PostgreSQL mới lưu theo bảng (`ws_users`, `ws_products`, `ws_lots`, `ws_movements`, ...): mỗi giao dịch chỉ ghi các dòng đã đổi thay vì ghi lại toàn bộ dữ liệu. Ở 250.000 dòng chuyển động, ghi nhỏ từ 3,9 giây xuống 5 ms.

@@ -7,11 +7,12 @@ import { loginAction } from "@/server/actions/auth";
 
 interface Props {
   next?: string;
+  askCompany?: boolean;
   demoAccounts: { email: string; name: string; role: string }[];
   demoPassword: string | null;
 }
 
-export function LoginForm({ next, demoAccounts, demoPassword }: Props) {
+export function LoginForm({ next, askCompany, demoAccounts, demoPassword }: Props) {
   const formRef = useRef<HTMLDivElement>(null);
   function fill(email: string) {
     const root = formRef.current;
@@ -24,6 +25,11 @@ export function LoginForm({ next, demoAccounts, demoPassword }: Props) {
     <div ref={formRef} className="stack">
       <ActionForm action={loginAction}>
         <input type="hidden" name="next" value={next ?? ""} />
+        {askCompany ? (
+          <Field label="Mã công ty" hint="Mã do WareStack gửi khi mở tài khoản. Để trống nếu bạn dùng tài khoản mặc định.">
+            <input className="input" name="company" autoComplete="organization" autoCapitalize="none" spellCheck={false} placeholder="vi-du-congty" />
+          </Field>
+        ) : null}
         <Field label="Email">
           <input className="input" name="email" type="email" autoComplete="username" required placeholder="ten@congty.vn" />
         </Field>

@@ -7,7 +7,7 @@ import { THEMES, THEME_COOKIE } from "@/lib/theme";
 import { SESSION_COOKIE, SESSION_TTL_MS, signSession } from "@/lib/session-token";
 import { requireUser } from "@/server/auth/current-user";
 import { hashPassword, verifyPassword } from "@/server/auth/password";
-import { getStore } from "@/server/db/store";
+import { currentStore } from "@/server/db/current";
 import type { ActionResult } from "./result";
 
 
@@ -19,9 +19,9 @@ export async function changeOwnPasswordAction(_prev: ActionResult | null, form: 
   if (next.length < 8) return { ok: false, error: "Mật khẩu mới cần ít nhất 8 ký tự." };
   if (next !== String(form.get("confirm") ?? "")) return { ok: false, error: "Hai lần nhập mật khẩu mới chưa khớp." };
   if (next === cur) return { ok: false, error: "Mật khẩu mới cần khác mật khẩu hiện tại." };
-  const stored = (await getStore().read()).users.find((u) => u.id === me.id);
+  const stored = (await (await currentStore()).read()).users.find((u) => u.id === me.id);
   if (!stored || !verifyPassword(cur, stored.passwordHash)) return { ok: false, error: "Mật khẩu hiện tại chưa đúng." };
-  const pv = await getStore().mutate((db) => {
+  const pv = await (await currentStore()).mutate((db) => {
     const u = db.users.find((x) => x.id === me.id)!;
     u.passwordHash = hashPassword(next);
     u.pwv = (u.pwv ?? 0) + 1;
