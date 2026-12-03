@@ -7,11 +7,13 @@
  *   npm run tenant -- activate <ma>
  *   npm run tenant -- migrate           chạy nâng cấp bảng cho mọi công ty
  *   npm run tenant -- verify            đối chiếu dữ liệu kho cũ (ws_state) với bảng mới của cơ sở chính
+ *   npm run tenant -- backup [--dir ./backups] [--keep 14]   sao lưu mọi công ty bằng pg_dump, giữ N bản mới nhất mỗi công ty
  *   npm run tenant -- destroy <ma> --yes   xóa hẳn công ty và cơ sở dữ liệu của nó
  */
 import { randomBytes } from "node:crypto";
 import { PgRowStore } from "../src/server/db/pg-row-store";
 import { ControlPlane, tenantUrl } from "../src/server/db/tenants";
+import { backupOne } from "../src/server/db/backup";
 import { verifyAgainstLegacy } from "../src/server/db/verify";
 
 const url = process.env.DATABASE_URL;
@@ -60,6 +62,20 @@ try {
       if (!r.ok) process.exitCode = 2;
       break;
     }
+    case "backup": {
+      const dir = flag("dir") ?? process.env.BACKUP_DIR ?? "./backups";
+      const keep = Number(flag("keep") ?? process.env.BACKUP_KEEP ?? 14);
+      if (!Number.isInteger(keep) || keep < 1) throw new Error("--keep phải là số nguyên từ 1.");
+      let failed = 0;
+      for (const t of await cp.list()) {
+        try {
+          const r = await backupOne({ name: t.slug, url: tenantUrl(t) }, dir, keep);
+          console.log(`OK   ${t.slug.padEnd(24)} ${(r.bytes / 1048576).toFixed(1)} MB  ${r.file}${r.pruned ? `  (xóa ${r.pruned} bản cũ)` : ""}`);
+        } catch (e) { failed++; console.error(`LỖI ${t.slug.padEnd(24)} ${(e as Error).message}`); }
+      }
+      if (failed) process.exitCode = 3;
+      break;
+    }
     case "destroy": {
       if (!slug) throw new Error("Thiếu mã công ty.");
       if (!rest.includes("--yes")) throw new Error("Xóa công ty không hoàn tác được. Thêm --yes để xác nhận.");
@@ -68,7 +84,7 @@ try {
       break;
     }
     default:
-      console.log("Lệnh: list | create | suspend | activate | migrate | verify | destroy. Xem đầu tệp scripts/tenant.ts.");
+      console.log("Lệnh: list | create | suspend | activate | migrate | verify | backup | destroy. Xem đầu tệp scripts/tenant.ts.");
   }
 } catch (e) {
   console.error(`Lỗi: ${(e as Error).message}`);

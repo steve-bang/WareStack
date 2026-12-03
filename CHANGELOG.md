@@ -1,5 +1,10 @@
 # Changelog
 
+## 1.8.0
+
+- Thêm `npm run tenant -- backup`: sao lưu mọi công ty bằng `pg_dump`, kiểm tra đọc lại được, giữ N bản mới nhất mỗi công ty, thoát mã 3 nếu có công ty lỗi. Hướng dẫn cron, đẩy ra ngoài máy chủ và khôi phục ở `docs/tenants.md`.
+- Thêm test sao lưu: tách mật khẩu khỏi URL, giữ đúng số bản, không để tệp dở khi lỗi.
+
 ## 1.7.2
 
 - Thêm Content-Security-Policy: chỉ nạp tài nguyên từ chính site (cộng Google Fonts), không plugin, không nhúng khung, form chỉ gửi về site, mạng chỉ gọi về site. Chưa dùng nonce nên vẫn cho script nội tuyến mà Next cần; siết thêm sau nếu muốn.

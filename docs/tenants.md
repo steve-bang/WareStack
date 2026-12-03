@@ -32,12 +32,28 @@ Tài khoản trong `DATABASE_URL` cần quyền tạo cơ sở dữ liệu:
 
 ## Sao lưu
 
-Sao lưu theo từng công ty, nên khôi phục một công ty không đụng tới công ty khác:
+Lệnh sao lưu mọi công ty (kể cả cơ sở chính, nơi giữ `ws_tenants` và công ty `default`), mỗi công ty một tệp:
 
-    pg_dump -Fc -d ws_t_acme -f acme-$(date +%F).dump
-    pg_restore -d ws_t_acme --clean --if-exists acme-2026-12-03.dump
+    npm run tenant -- backup --dir /var/backups/warestack --keep 14
 
-Nhớ sao lưu cả cơ sở dữ liệu chính (chứa `ws_tenants` và công ty `default`).
+- Dùng `pg_dump -Fc`, nên máy chạy lệnh cần `postgresql-client` cùng phiên bản với máy chủ.
+- Ghi ra tệp `.part`, đọc lại bằng `pg_restore --list`, đạt mới đổi thành `<mã>-<ngày>-<giờ UTC>.dump`. Lỗi giữa chừng không để lại tệp dở.
+- Chỉ giữ `--keep` bản mới nhất của từng công ty (mặc định 14, hoặc `BACKUP_KEEP`). Thư mục mặc định `./backups` hoặc `BACKUP_DIR`.
+- Một công ty lỗi không chặn các công ty còn lại; lệnh thoát với mã 3 để cron/giám sát báo động.
+- Mật khẩu trong `DATABASE_URL` được chuyển sang `PGPASSWORD`, không hiện trong danh sách tiến trình.
+
+Chạy hằng đêm bằng cron (ví dụ 02:30, giờ máy chủ):
+
+    30 2 * * * cd /opt/warestack && npm run tenant -- backup --dir /var/backups/warestack --keep 14 >> /var/log/warestack-backup.log 2>&1
+
+**Bản sao lưu nằm cùng máy chủ thì chưa phải sao lưu thật.** Đẩy thư mục đó ra nơi khác (đối tượng lưu trữ, máy khác) bằng `rclone`/`rsync` sau lệnh trên, và thử khôi phục định kỳ.
+
+Khôi phục một công ty, không đụng công ty khác:
+
+    createdb ws_t_acme_moi
+    pg_restore --no-owner -d ws_t_acme_moi acme-20261203-0230.dump
+
+Kiểm tra dữ liệu ở `ws_t_acme_moi`, rồi mới đổi tên cơ sở (hoặc đổi `database` trong `ws_tenants`). Đã thử khôi phục thật trong test: số sản phẩm và biến động khớp bản gốc.
 
 ## Giới hạn hiện tại
 
