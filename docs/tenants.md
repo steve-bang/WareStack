@@ -43,5 +43,23 @@ Nhớ sao lưu cả cơ sở dữ liệu chính (chứa `ws_tenants` và công t
 
 - Chưa có trang quản trị trên web để tạo công ty; dùng lệnh `npm run tenant`.
 - Chưa tách theo tên miền phụ (acme.warestack.vn). Hiện chọn công ty bằng ô mã công ty.
-- Giới hạn đăng nhập sai vẫn đếm trong bộ nhớ từng tiến trình (xem giai đoạn 5 của kế hoạch).
 - Quên mật khẩu và các thư thông báo chưa gửi email thật.
+
+## Giới hạn đăng nhập sai
+
+Khi có `DATABASE_URL`, bộ đếm nằm ở bảng `ws_rate` trong cơ sở dữ liệu chính và dùng chung cho mọi bản sao (không có `DATABASE_URL` thì đếm trong bộ nhớ).
+
+- Theo cặp công ty, email và IP: 5 lần sai trong 15 phút thì phải chờ 1 phút, rồi 2, 5 và 15 phút nếu tiếp tục sai. Người ở IP khác vẫn đăng nhập được vào cùng tài khoản đó.
+- Theo IP: 30 lần sai trong 15 phút (mọi email cộng lại) thì IP đó chờ 15 phút.
+- Khi một cặp bắt đầu bị chặn, nhật ký của công ty có một dòng `auth.locked`. Không ghi từng lần sai.
+- Form khách đăng ký và tra cứu cũng dùng bộ đếm này. Nếu bảng đếm lỗi, hai chỗ này cho qua (có ghi log); đăng nhập báo "Hệ thống đang bận".
+
+### Đặt TRUSTED_PROXY_HOPS khi chạy sau proxy
+
+IP người dùng lấy từ header `X-Forwarded-For`, nhưng chỉ tin theo số lớp proxy của bạn, vì header này kẻ xấu tự điền được. Đặt `TRUSTED_PROXY_HOPS` bằng số lớp proxy tin cậy đứng trước ứng dụng:
+
+- Nginx hoặc một load balancer: `TRUSTED_PROXY_HOPS=1`.
+- Cloudflare rồi Nginx: `TRUSTED_PROXY_HOPS=2`.
+- Không có proxy, hoặc không đặt: ứng dụng bỏ qua header và coi mọi người dùng là một IP không rõ. Khi đó chỉ còn giới hạn theo cặp công ty và email (không còn giới hạn theo IP), và người ngoài có thể cố ý đăng nhập sai để khóa tài khoản của người khác trong vài phút.
+
+Proxy của bạn phải nối IP máy gọi vào cuối `X-Forwarded-For` (Nginx: `proxy_set_header X-Forwarded-For $proxy_add_x_forwarded_for;`).

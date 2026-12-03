@@ -3,7 +3,8 @@
 import { headers } from "next/headers";
 import { newId } from "@/domain/commands/context";
 import { isOperatorSession, operatorStore } from "@/server/db/current";
-import { rateLimit } from "@/server/security/rate-limit";
+import { clientIp, UNKNOWN_IP } from "@/server/security/client-ip";
+import { allowHit } from "@/server/security/limiter";
 import { requirePermission } from "@/server/auth/current-user";
 import { leadSchema } from "@/domain/lead";
 import { safe, type ActionResult } from "./result";
@@ -12,8 +13,9 @@ import { safe, type ActionResult } from "./result";
 export async function submitLeadAction(source: string, _prev: ActionResult | null, form: FormData): Promise<ActionResult> {
   if (String(form.get("website") ?? "") !== "") return { ok: true, message: "Đã nhận thông tin." }; // honeypot: bot điền ô ẩn
   const h = await headers();
-  const ip = h.get("x-forwarded-for")?.split(",")[0]?.trim() || "local";
-  if (!rateLimit(`lead:${ip}`, 5, 10 * 60_000)) {
+  const ip = clientIp(h);
+  // Không biết IP thì mọi khách chung một nhóm, nên nới ngưỡng để không chặn nhầm người thật.
+  if (!(await allowHit(`lead:${ip}`, ip === UNKNOWN_IP ? 100 : 5, 10 * 60_000))) {
     return { ok: false, error: "Bạn gửi hơi nhiều lần. Chờ ít phút rồi thử lại, hoặc nhắn Zalo cho chúng tôi." };
   }
   const parsed = leadSchema.safeParse(Object.fromEntries([...form.entries()].map(([k, v]) => [k, typeof v === "string" && v === "" ? undefined : v])));

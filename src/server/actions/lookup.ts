@@ -2,7 +2,7 @@
 
 import { vnToday } from "@/domain/rules";
 import { findByCode, type CodeHit } from "@/domain/lookup";
-import { rateLimit } from "@/server/security/rate-limit";
+import { allowHit } from "@/server/security/limiter";
 import { requirePermission } from "@/server/auth/current-user";
 import { currentStore } from "@/server/db/current";
 
@@ -12,7 +12,7 @@ export type LookupResult = { ok: true; hits: CodeHit[] } | { ok: false; error: s
 export async function lookupCodeAction(code: string): Promise<LookupResult> {
   try {
     const user = await requirePermission("inventory.view");
-    if (!rateLimit(`lookup:${user.id}`, 120, 60_000)) return { ok: false, error: "Tra cứu quá nhanh, thử lại sau ít giây." };
+    if (!(await allowHit(`lookup:${user.id}`, 120, 60_000))) return { ok: false, error: "Tra cứu quá nhanh, thử lại sau ít giây." };
     const db = await (await currentStore()).read();
     return { ok: true, hits: findByCode(db, String(code).slice(0, 64), vnToday(new Date())) };
   } catch {

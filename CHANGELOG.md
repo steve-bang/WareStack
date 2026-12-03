@@ -1,5 +1,14 @@
 # Changelog
 
+## 1.7.0
+
+- Giới hạn đăng nhập sai dùng chung giữa các bản sao (bảng `ws_rate` trong cơ sở dữ liệu chính). Trước đây mỗi bản sao đếm riêng.
+- Khóa theo cặp công ty, email và IP: 5 lần sai trong 15 phút thì chờ 1, 2, 5 rồi 15 phút. Người ở IP khác không bị khóa theo. Thêm giới hạn theo IP: 30 lần sai trong 15 phút.
+- IP chỉ lấy từ `X-Forwarded-For` theo số lớp proxy tin cậy (`TRUSTED_PROXY_HOPS`). Trước đây form khách đăng ký tin giá trị đầu tiên của header, kẻ xấu tự điền được.
+- Ghi `auth.locked` vào nhật ký công ty khi một cặp bắt đầu bị chặn (không ghi từng lần sai).
+- Form khách đăng ký và tra cứu dùng chung bộ giới hạn mới; bảng đếm lỗi thì hai chỗ này cho qua và ghi log.
+- Thêm 20 test: IP giả, thời gian chờ tăng dần, hai bản sao dùng chung bộ đếm, 20 lần sai đồng thời chỉ báo đúng một đợt chặn.
+
 ## 1.6.0
 
 - Mỗi công ty một cơ sở dữ liệu riêng (PostgreSQL): bảng `ws_tenants` giữ danh sách công ty, công ty mới nhận cơ sở `ws_t_<mã>`. Xem `docs/tenants.md`.
