@@ -8,6 +8,7 @@ import { verifyPassword } from "@/server/auth/password";
 import { getStore } from "@/server/db/store";
 import type { ActionResult } from "./result";
 
+const DUMMY_HASH = "00000000000000000000000000000000:0000000000000000000000000000000000000000000000000000000000000000";
 const LoginSchema = z.object({ email: z.string().trim().toLowerCase().email(), password: z.string().min(1), next: z.string().optional() });
 
 // Giới hạn thử sai trong bộ nhớ: đủ để chặn dò mật khẩu thô sơ ở bản demo. Production nên đưa vào Redis.
@@ -32,7 +33,10 @@ export async function loginAction(_prev: ActionResult | null, form: FormData): P
   }
   const db = await getStore().read();
   const user = db.users.find((u) => u.email === email && u.active);
-  if (!user || !verifyPassword(password, user.passwordHash)) {
+  // Luôn băm một lần dù không có tài khoản, để thời gian phản hồi không lộ email nào tồn tại.
+  const okPass = verifyPassword(password, user?.passwordHash ?? DUMMY_HASH);
+  if (!user || !okPass) {
+    if (attempts.size > 5000) attempts.clear();
     const n = (state && state.until > Date.now() ? state.n : 0) + 1;
     attempts.set(email, { n, until: Date.now() + LOCK_MS });
     return { ok: false, error: BAD };
