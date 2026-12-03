@@ -6,7 +6,7 @@
 - Dữ liệu cũ (một dòng JSONB trong `ws_state`) tự chuyển sang bảng mới ở lần chạy đầu và giữ nguyên bảng cũ. Đặt `WS_STORE=blob` để quay về cách lưu cũ.
 - Bản ghi chuyển động kho và nhật ký kiểm toán chỉ được thêm trong giao dịch ghi (đọc được, không sửa hoặc xóa được).
 - Trong cùng một tiến trình, các giao dịch ghi xếp hàng để bộ nhớ đệm luôn khớp.
-- Thêm 21 test cho kho theo bảng, gồm chuyển dữ liệu từ kho cũ, hai tiến trình ghi xen kẽ và chạy lệnh thu hồi thật.
+- Thêm 15 test cho kho theo bảng, gồm chuyển dữ liệu từ kho cũ, hai tiến trình ghi xen kẽ và chạy lệnh thu hồi thật.
 
 ## 1.4.2
 
