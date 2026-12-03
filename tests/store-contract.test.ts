@@ -3,6 +3,7 @@ import os from "node:os";
 import path from "node:path";
 import { afterAll, describe, expect, it } from "vitest";
 import type { Db } from "@/domain/types";
+import { PgRowStore } from "@/server/db/pg-row-store";
 import { PostgresStore } from "@/server/db/postgres-store";
 import { JsonFileStore, type DataStore } from "@/server/db/store";
 
@@ -16,6 +17,7 @@ afterAll(() => dirs.forEach((d) => rmSync(d, { recursive: true, force: true })))
 
 const makers: { name: string; skip: boolean; make: () => DataStore; same: (a: DataStore) => DataStore }[] = [
   { name: "JsonFileStore", skip: false, make: () => { const d = mkdtempSync(path.join(os.tmpdir(), "ws-contract-")); dirs.push(d); return new JsonFileStore(d); }, same: () => { throw new Error("n/a"); } },
+  { name: "PgRowStore", skip: !url, make: () => new PgRowStore(url!), same: () => new PgRowStore(url!) },
   { name: "PostgresStore", skip: !url, make: () => new PostgresStore(url!), same: () => new PostgresStore(url!) },
 ];
 
@@ -32,11 +34,11 @@ for (const m of makers) {
 
     it("giao dịch lỗi thì không lưu gì", async () => {
       const s = await fresh();
-      const before = (await s.read()).movements.length;
-      await expect(s.mutate((db) => { db.counters["X"] = 99; db.movements.pop(); throw new Error("hỏng giữa chừng"); })).rejects.toThrow("hỏng giữa chừng");
+      const before = (await s.read()).lots.length;
+      await expect(s.mutate((db) => { db.counters["X"] = 99; db.lots.pop(); throw new Error("hỏng giữa chừng"); })).rejects.toThrow("hỏng giữa chừng");
       const after = await s.read();
       expect(after.counters["X"]).toBeUndefined();
-      expect(after.movements.length).toBe(before);
+      expect(after.lots.length).toBe(before);
     });
 
     it("nhiều giao dịch chạy song song không mất cập nhật", async () => {
@@ -71,7 +73,7 @@ for (const m of makers) {
       const s = await fresh();
       await s.mutate((db) => { db.counters["rt"] = 1; });
       const a = JSON.parse(JSON.stringify(await s.read())) as Db;
-      if (m.name === "PostgresStore") {
+      if (m.name !== "JsonFileStore") {
         const other = m.same(s);
         expect(JSON.parse(JSON.stringify(await other.read()))).toEqual(a);
       } else {

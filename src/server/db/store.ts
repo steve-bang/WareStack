@@ -3,6 +3,7 @@ import { promises as fs } from "node:fs";
 import os from "node:os";
 import path from "node:path";
 import type { Db } from "@/domain/types";
+import { PgRowStore } from "./pg-row-store";
 import { PostgresStore } from "./postgres-store";
 import { buildSeed } from "./seed";
 
@@ -106,7 +107,8 @@ export function getStore(): DataStore {
   if (!globalForStore.__wsStore) {
     const url = process.env.DATABASE_URL;
     if (url) {
-      globalForStore.__wsStore = new PostgresStore(url);
+      // WS_STORE=blob giữ cách lưu cũ (một dòng JSONB) để quay lại khi cần; mặc định lưu theo bảng.
+      globalForStore.__wsStore = process.env.WS_STORE === "blob" ? new PostgresStore(url) : new PgRowStore(url);
     } else {
       globalForStore.__wsStore = new JsonFileStore(process.env.DATA_DIR ?? path.join(process.cwd(), "data"));
     }
