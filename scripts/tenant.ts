@@ -6,11 +6,13 @@
  *   npm run tenant -- suspend <ma>      tạm dừng: người dùng không đăng nhập được, dữ liệu giữ nguyên
  *   npm run tenant -- activate <ma>
  *   npm run tenant -- migrate           chạy nâng cấp bảng cho mọi công ty
+ *   npm run tenant -- verify            đối chiếu dữ liệu kho cũ (ws_state) với bảng mới của cơ sở chính
  *   npm run tenant -- destroy <ma> --yes   xóa hẳn công ty và cơ sở dữ liệu của nó
  */
 import { randomBytes } from "node:crypto";
 import { PgRowStore } from "../src/server/db/pg-row-store";
 import { ControlPlane, tenantUrl } from "../src/server/db/tenants";
+import { verifyAgainstLegacy } from "../src/server/db/verify";
 
 const url = process.env.DATABASE_URL;
 if (!url) { console.error("Thiếu DATABASE_URL."); process.exit(1); }
@@ -50,6 +52,14 @@ try {
       }
       break;
     }
+    case "verify": {
+      const r = await verifyAgainstLegacy(url);
+      if (!r.hasLegacy) { console.log("Không có kho cũ (ws_state) để đối chiếu."); break; }
+      for (const c of r.checks) console.log(`${c.same ? "KHỚP " : "LỆCH "} ${c.name.padEnd(18)} cũ ${String(c.legacy).padStart(8)}  mới ${String(c.migrated).padStart(8)}`);
+      console.log(r.ok ? "Tất cả khớp." : "Có loại dữ liệu lệch. Nếu đã ghi dữ liệu mới vào bảng mới thì lệch là bình thường; nếu chưa, đừng cắt sang.");
+      if (!r.ok) process.exitCode = 2;
+      break;
+    }
     case "destroy": {
       if (!slug) throw new Error("Thiếu mã công ty.");
       if (!rest.includes("--yes")) throw new Error("Xóa công ty không hoàn tác được. Thêm --yes để xác nhận.");
@@ -58,7 +68,7 @@ try {
       break;
     }
     default:
-      console.log("Lệnh: list | create | suspend | activate | migrate | destroy. Xem đầu tệp scripts/tenant.ts.");
+      console.log("Lệnh: list | create | suspend | activate | migrate | verify | destroy. Xem đầu tệp scripts/tenant.ts.");
   }
 } catch (e) {
   console.error(`Lỗi: ${(e as Error).message}`);

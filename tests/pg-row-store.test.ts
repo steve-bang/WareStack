@@ -121,3 +121,35 @@ describe.skipIf(!url)("PgRowStore", () => {
     await admin.end();
   });
 });
+
+describe.skipIf(!url)("đối chiếu dữ liệu sau khi chuyển từ kho cũ", () => {
+  it("khớp ngay sau khi chuyển; lệch đúng loại dữ liệu khi có thay đổi", async () => {
+    const { verifyAgainstLegacy } = await import("@/server/db/verify");
+    const admin = new pg.Pool({ connectionString: url! });
+    const seeded = new PgRowStore(url!);
+    await seeded.reset();
+    const doc = JSON.parse(JSON.stringify(await seeded.read()));
+    await seeded.close();
+    await admin.query(`DROP TABLE IF EXISTS ws_meta, ws_users, ws_warehouses, ws_categories, ws_products, ws_suppliers, ws_customers, ws_lots, ws_purchase_orders, ws_receipts, ws_sales_orders, ws_issues, ws_movements, ws_audit, ws_leads, ws_counts, ws_waves, ws_returns, ws_trips, ws_periods, ws_wh_transfers, ws_handovers, ws_layouts, ws_roles, ws_recalls`);
+    await admin.query(`CREATE TABLE IF NOT EXISTS ws_state (id int PRIMARY KEY, version bigint NOT NULL DEFAULT 1, data jsonb NOT NULL)`);
+    await admin.query(`INSERT INTO ws_state (id, data) VALUES (1, $1) ON CONFLICT (id) DO UPDATE SET data = EXCLUDED.data`, [JSON.stringify(doc)]);
+
+    const first = await verifyAgainstLegacy(url!); // lần đọc đầu tự chuyển dữ liệu
+    expect(first.hasLegacy).toBe(true);
+    expect(first.ok).toBe(true);
+    expect(first.checks.every((c) => c.same)).toBe(true);
+    expect(first.checks.find((c) => c.name === "products")!.legacy).toBe(doc.products.length);
+
+    const s = new PgRowStore(url!);
+    await s.mutate((db) => { db.products[0]!.name = "Đã đổi sau khi chuyển"; db.movements.push({ ...doc.movements[0], id: "verify-extra" }); });
+    await s.close();
+    const after = await verifyAgainstLegacy(url!);
+    expect(after.ok).toBe(false);
+    expect(after.checks.filter((c) => !c.same).map((c) => c.name).sort()).toEqual(["movements", "products"]);
+
+    await admin.query(`DROP TABLE ws_state`);
+    expect((await verifyAgainstLegacy(url!)).hasLegacy).toBe(false);
+    await admin.end();
+    await new PgRowStore(url!).reset();
+  });
+});

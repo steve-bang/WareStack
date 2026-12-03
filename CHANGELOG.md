@@ -1,5 +1,11 @@
 # Changelog
 
+## 1.7.1
+
+- Thêm lệnh `npm run tenant -- verify`: đối chiếu dữ liệu kho cũ (`ws_state`) với các bảng mới sau khi chuyển, theo số dòng và mã băm nội dung từng loại, cộng thông tin công ty và bộ đếm số chứng từ. Có lệch thì thoát với mã 2.
+- Thêm `docs/migration-runbook.md`: sao lưu, thử trên bản sao, chuyển, đối chiếu, cho người dùng vào, cách quay lại (`WS_STORE=blob`, chỉ an toàn trước khi có ghi mới) và khi nào dọn `ws_state`.
+- Thêm test đối chiếu: khớp ngay sau khi chuyển, lệch đúng hai loại dữ liệu khi có thay đổi.
+
 ## 1.7.0
 
 - Giới hạn đăng nhập sai dùng chung giữa các bản sao (bảng `ws_rate` trong cơ sở dữ liệu chính). Trước đây mỗi bản sao đếm riêng.
