@@ -5,3 +5,4 @@ data/*.lock
 .env*.local
 *.tsbuildinfo
 next-env.d.ts
+backups/
