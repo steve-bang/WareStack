@@ -1,5 +1,10 @@
 # Changelog
 
+## 1.4.2
+
+- Giai đoạn 0 của kế hoạch tách dữ liệu: đo tốc độ kho hiện tại (`docs/perf/README.md`) và thêm bộ test chung `tests/store-contract.test.ts` cho mọi cách lưu dữ liệu.
+- Số đo gốc: ở 100.000 dòng chuyển động và 100.000 dòng nhật ký, mỗi lần ghi mất khoảng 1,25 giây; ở 250.000 dòng mất khoảng 4 giây.
+
 ## 1.4.1
 
 - Xuất hồ sơ truy xuất lô và biên bản thu hồi ra CSV (Excel mở đúng tiếng Việt, chặn công thức độc hại): `/api/export/trace`, `/api/export/recall`, cần quyền xem tồn kho.
