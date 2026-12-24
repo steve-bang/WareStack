@@ -68,7 +68,7 @@ export function Scanner() {
         <button className="ws-btn" type="submit" disabled={pending} style={{ minHeight: 52 }}>{pending ? "Đang tra…" : "Tra cứu"}</button>
         {canCamera ? <button className="ws-btn" data-variant="secondary" type="button" style={{ minHeight: 52 }} onClick={() => setCamera((v) => !v)}>{camera ? "Tắt camera" : "Quét bằng camera"}</button> : null}
       </form>
-      {camera ? <video ref={video} playsInline muted style={{ width: "100%", borderRadius: 12, background: "#000" }} /> : null}
+      {camera ? <video ref={video} playsInline muted style={{ width: "100%", borderRadius: 12, background: "var(--media-bg)" }} /> : null}
       {error ? <p role="alert" style={{ color: "var(--danger-fg)", margin: 0 }}>{error}</p> : null}
       <div aria-live="polite" className="stack">
         {hits?.length === 0 ? <p className="ws-muted">Không có sản phẩm hoặc lô nào khớp mã này. Kiểm tra lại mã, hoặc sản phẩm chưa có trong Danh mục.</p> : null}

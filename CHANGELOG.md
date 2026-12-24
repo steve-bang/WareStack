@@ -1,5 +1,15 @@
 # Changelog
 
+## 1.8.1
+
+Dọn hệ thống giao diện. Đã so từng phần tử của 136 lượt xem (46 trang × 3 giao diện sáng, tối, tương phản; cộng 7 trang công khai): bước gộp không làm đổi gì, bước thang chữ chỉ đổi đúng những thứ nêu dưới.
+
+- Gộp `components.css`, `app.css`, `ui.css` thành một `app.css`. Gỡ 182 khai báo bị ghi đè chắc chắn (cùng selector, khai báo sau thắng) và 142 selector không còn được dùng ở đâu (`.ws-steps`, `.ws-qty`, `.ws-sidebar`, `.x-*`, `.m-*`...; còn trong git nếu cần lại).
+- Thang chữ 9 cỡ: `--fs-xs/sm/base/md/lg/xl/2xl/3xl/display` (12, 13, 14, 16, 18, 22, 28, 32, 40). Cỡ lẻ (12,5; 13,5; 14,5; 15; 16,5; 17; 19; 20; 23...) được đưa về cỡ gần nhất. Cỡ nền của ứng dụng từ 14,5 xuống 14.
+- Bo góc theo token (`--radius-xs/sm/md/lg/xl/pill`); khoảng cách đúng bậc 4/8/12/16/24/32/48 dùng `--space-*`.
+- Màu cố định thành token: `--on-brand`, `--on-brand-soft`, `--on-brand-muted`, `--brand-2`, `--scrim`, `--side-thumb`, `--shadow-up`, `--media-bg`. Màu bản in (tem nhãn, chữ ký) giữ nguyên có chủ đích.
+- Định nghĩa `--font-mono` (trước đây được gọi mà chưa có). Bỏ `--touch-web`, `--touch-mobile` không dùng.
+
 ## 1.8.0
 
 - Thêm `npm run tenant -- backup`: sao lưu mọi công ty bằng `pg_dump`, kiểm tra đọc lại được, giữ N bản mới nhất mỗi công ty, thoát mã 3 nếu có công ty lỗi. Hướng dẫn cron, đẩy ra ngoài máy chủ và khôi phục ở `docs/tenants.md`.

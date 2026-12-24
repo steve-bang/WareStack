@@ -21,7 +21,7 @@ export default async function LoginPage({ searchParams }: { searchParams: Promis
   return (
     <div className="auth">
       <div className="auth-brand">
-        <div className="logo" style={{ color: "#fff", display: "flex", alignItems: "center" }}>
+        <div className="logo" style={{ color: "var(--on-brand)", display: "flex", alignItems: "center" }}>
           <LogoMark size={34} />
           WareStack
         </div>
@@ -41,7 +41,7 @@ export default async function LoginPage({ searchParams }: { searchParams: Promis
           </g>
           <circle cx="330" cy="46" r="10" fill="#12c79a" />
         </svg>
-        <small style={{ color: "#9fb3c8", position: "relative", zIndex: 1 }}>© 2026 WareStack</small>
+        <small style={{ color: "var(--on-brand-muted)", position: "relative", zIndex: 1 }}>© 2026 WareStack</small>
       </div>
       <div className="auth-form">
         <div className="auth-card">
