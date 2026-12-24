@@ -1,5 +1,12 @@
 # Changelog
 
+## 1.9.1
+
+- Thêm `docs/design-system.md`: nguồn chuẩn cho giao diện (giao diện sáng, tối, tương phản và theo hệ thống; bảng màu và vai trò; thang chữ; khoảng cách, bo góc, kích thước; thành phần và cách dùng; truy cập; cách thêm token; giới hạn đã biết).
+- Thêm `tests/design-system.test.ts`: bảng màu trong tài liệu phải khớp `tokens.css`; 15 cặp chữ và nền, viền và vòng focus phải đạt tương phản tối thiểu (4,5:1 và 3:1) ở cả ba giao diện.
+- Các lớp chữ `.h1` đến `.scan-qty` trong `tokens.css` dùng token `--fs-*` (giá trị không đổi).
+- Sửa nhãn thẻ KPI bị biểu tượng bên phải che (ví dụ "Lô sắp hết hạn (60 ngày)" ở màn hình 1280px): nhãn chừa chỗ cho biểu tượng và xuống dòng.
+
 ## 1.9.0
 
 - Giao diện có thêm lựa chọn "Theo hệ thống" và là mặc định cho người chưa từng chọn: máy ở chế độ tối thì ứng dụng tối, máy bật tương phản cao (`prefers-contrast`) thì dùng bộ màu tương phản cao. Người đã chọn Sáng, Tối hoặc Tương phản cao vẫn giữ lựa chọn đó (lưu trong cookie `ws_theme`).
