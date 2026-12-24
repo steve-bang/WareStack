@@ -1,5 +1,13 @@
 # Changelog
 
+## 1.9.0
+
+- Giao diện có thêm lựa chọn "Theo hệ thống" và là mặc định cho người chưa từng chọn: máy ở chế độ tối thì ứng dụng tối, máy bật tương phản cao (`prefers-contrast`) thì dùng bộ màu tương phản cao. Người đã chọn Sáng, Tối hoặc Tương phản cao vẫn giữ lựa chọn đó (lưu trong cookie `ws_theme`).
+- Trang đăng nhập và quên mật khẩu theo cùng giao diện (trước đây luôn sáng).
+- Mỗi bộ màu khai báo `color-scheme`, nên ô chọn, thanh cuộn và hộp thoại của trình duyệt cũng đổi theo ở giao diện tối.
+- Thêm `tests/theme.test.ts`: bộ màu "theo hệ thống" phải khớp từng giá trị với bộ màu tối và tương phản, để hai bản không lệch nhau khi sửa token.
+- Trang giới thiệu (marketing) chưa có giao diện tối; vẫn luôn sáng.
+
 ## 1.8.1
 
 Dọn hệ thống giao diện. Đã so từng phần tử của 136 lượt xem (46 trang × 3 giao diện sáng, tối, tương phản; cộng 7 trang công khai): bước gộp không làm đổi gì, bước thang chữ chỉ đổi đúng những thứ nêu dưới.

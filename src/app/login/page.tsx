@@ -6,6 +6,8 @@ import { controlPlane } from "@/server/db/tenants";
 import { DEMO_PASSWORD } from "@/server/db/seed";
 import { roleLabel, setCustomRoles } from "@/domain/permissions";
 import { LogoMark } from "@/components/ui/logo";
+import { cookies } from "next/headers";
+import { THEME_COOKIE, parseTheme } from "@/lib/theme";
 import { LoginForm } from "./login-form";
 
 export const metadata: Metadata = { title: "Đăng nhập" };
@@ -19,7 +21,7 @@ export default async function LoginPage({ searchParams }: { searchParams: Promis
   const askCompany = cp ? (await cp.countActive()) > 1 : false; // chỉ hỏi mã công ty khi hệ thống có nhiều công ty
   const accounts = demo ? await (async () => { const d = await (await operatorStore()).read(); setCustomRoles(d.roles); return d.users.map((u) => ({ email: u.email, name: u.name, role: roleLabel(u.role) })); })() : [];
   return (
-    <div className="auth">
+    <div className="auth" data-theme={parseTheme((await cookies()).get(THEME_COOKIE)?.value)}>
       <div className="auth-brand">
         <div className="logo" style={{ color: "var(--on-brand)", display: "flex", alignItems: "center" }}>
           <LogoMark size={34} />
